@@ -1,0 +1,33 @@
+{
+  "actualizado_utc": "2026-11-27T18:01:36Z",
+  "deportes": {
+    "futbol": {
+      "proximos_y_en_vivo": 0,
+      "resultados_guardados": 0
+    },
+    "baloncesto": {
+      "proximos_y_en_vivo": 0,
+      "resultados_guardados": 0
+    },
+    "tenis": {
+      "proximos_y_en_vivo": 10,
+      "resultados_guardados": 32
+    },
+    "mma": {
+      "proximos_y_en_vivo": 0,
+      "resultados_guardados": 0
+    },
+    "futbol_americano": {
+      "proximos_y_en_vivo": 0,
+      "resultados_guardados": 0
+    },
+    "beisbol": {
+      "proximos_y_en_vivo": 0,
+      "resultados_guardados": 0
+    },
+    "hockey": {
+      "proximos_y_en_vivo": 0,
+      "resultados_guardados": 0
+    }
+  }
+}

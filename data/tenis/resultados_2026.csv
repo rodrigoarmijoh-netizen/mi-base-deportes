@@ -1,0 +1,33 @@
+event_id,deporte,liga,fecha_utc,estado,detalle_estado,local,visitante,marcador_local,marcador_visitante,cuotas_casas,mejor_cuota_local,mejor_cuota_empate,mejor_cuota_visitante,linea_totales,actualizado_utc
+186844,tenis,WTA Tour - IEB+ Argentina Open,2026-11-26T23:05Z,finalizado,Final,Ayana Akli / Abigail Rencheli,Sofia Costoulas / Despina Papamichail,6-6,3-4,[],,,,,2026-11-27T18:01:40Z
+186835,tenis,WTA Tour - IEB+ Argentina Open,2026-11-26T21:50Z,finalizado,Final,Maria Lourdes Carle,Nadia Podoroska,6-7,4-6,[],,,,,2026-11-27T18:01:39Z
+186845,tenis,WTA Tour - IEB+ Argentina Open,2026-11-26T21:45Z,finalizado,Retired,Zhibek Kulambayeva / Carole Monnet,Nuria Brancaccio / Ipek Oz,0,1,[],,,,,2026-11-27T18:01:40Z
+186833,tenis,WTA Tour - IEB+ Argentina Open,2026-11-26T20:05Z,finalizado,Final,Irene Burillo,Laura Samson,3-3,6-6,[],,,,,2026-11-27T18:01:39Z
+186836,tenis,WTA Tour - IEB+ Argentina Open,2026-11-26T18:05Z,finalizado,Final,Guiomar Maristany Zuleta De Reales,Nuria Brancaccio,1-6-6,6-3-1,[],,,,,2026-11-27T18:01:39Z
+186834,tenis,WTA Tour - IEB+ Argentina Open,2026-11-26T18:05Z,finalizado,Final,Sofia Costoulas,Varvara Lepchenko,3-7-5,6-6-7,[],,,,,2026-11-27T18:01:39Z
+186850,tenis,WTA Tour - IEB+ Argentina Open,2026-11-25T23:20Z,finalizado,Final,Tenika McGiffin / Alexandra Osborne,Maria Lourdes Carle / Julia Riera,6-6,3-4,[],,,,,2026-11-27T18:01:40Z
+186840,tenis,WTA Tour - IEB+ Argentina Open,2026-11-25T22:05Z,finalizado,Final,Solana Sierra,Carole Monnet,4-3,6-6,[],,,,,2026-11-27T18:01:39Z
+186846,tenis,WTA Tour - IEB+ Argentina Open,2026-11-25T21:10Z,finalizado,Final,Lourdes Ayala / Sol Ailin Larraya Guidi,Varvara Lepchenko / Anastasia Zolotareva,6-4-1,4-6-0,[],,,,,2026-11-27T18:01:40Z
+186837,tenis,WTA Tour - IEB+ Argentina Open,2026-11-25T19:35Z,finalizado,Final,Ipek Oz,Julia Riera,7-3-2,5-6-6,[],,,,,2026-11-27T18:01:39Z
+186838,tenis,WTA Tour - IEB+ Argentina Open,2026-11-25T19:00Z,finalizado,Final,Alicia Herrero Linana,Ariana Geerlings,7-7,5-5,[],,,,,2026-11-27T18:01:39Z
+186828,tenis,WTA Tour - IEB+ Argentina Open,2026-11-25T18:05Z,finalizado,Final,Sol Ailin Larraya Guidi,Maria Lourdes Carle,3-1,6-6,[],,,,,2026-11-27T18:01:39Z
+186839,tenis,WTA Tour - IEB+ Argentina Open,2026-11-25T18:00Z,finalizado,Retired,Martina Trevisan,Veronika Erjavec,0-1,6-3,[],,,,,2026-11-27T18:01:39Z
+186827,tenis,WTA Tour - IEB+ Argentina Open,2026-11-24T20:30Z,finalizado,Final,Nadia Podoroska,Leyre Romero Gormaz,7-6,6-0,[],,,,,2026-11-27T18:01:39Z
+186825,tenis,WTA Tour - IEB+ Argentina Open,2026-11-24T19:45Z,finalizado,Retired,Polona Hercog,Sofia Costoulas,2-2,6-4,[],,,,,2026-11-27T18:01:39Z
+186821,tenis,WTA Tour - IEB+ Argentina Open,2026-11-24T18:05Z,finalizado,Final,Lourdes Ayala,Irene Burillo,2-2,6-6,[],,,,,2026-11-27T18:01:39Z
+186826,tenis,WTA Tour - IEB+ Argentina Open,2026-11-24T18:05Z,finalizado,Retired,Solana Sierra,Victoria Jimenez Kasintseva,1-7-2,6-6-0,[],,,,,2026-11-27T18:01:39Z
+186818,tenis,WTA Tour - IEB+ Argentina Open,2026-11-24T15:55Z,finalizado,Final,Lucia Bronzetti,Alicia Herrero Linana,1-2,6-6,[],,,,,2026-11-27T18:01:39Z
+186814,tenis,WTA Tour - IEB+ Argentina Open,2026-11-24T15:45Z,finalizado,Final,Guiomar Maristany Zuleta De Reales,Luna Maria Cinalli,6-6,1-1,[],,,,,2026-11-27T18:01:39Z
+186819,tenis,WTA Tour - IEB+ Argentina Open,2026-11-24T14:05Z,finalizado,Final,Victoria Bosio,Laura Samson,4-2,6-6,[],,,,,2026-11-27T18:01:39Z
+186820,tenis,WTA Tour - IEB+ Argentina Open,2026-11-24T14:05Z,finalizado,Final,Zhibek Kulambayeva,Veronika Erjavec,2-4,6-6,[],,,,,2026-11-27T18:01:39Z
+186815,tenis,WTA Tour - IEB+ Argentina Open,2026-11-23T19:05Z,finalizado,Final,Despina Papamichail,Julia Riera,2-5,6-7,[],,,,,2026-11-27T18:01:39Z
+186823,tenis,WTA Tour - IEB+ Argentina Open,2026-11-23T17:05Z,finalizado,Final,Varvara Lepchenko,Abigail Rencheli,6-6,3-2,[],,,,,2026-11-27T18:01:39Z
+186813,tenis,WTA Tour - IEB+ Argentina Open,2026-11-23T16:40Z,finalizado,Final,Nuria Brancaccio,Anastasia Zolotareva,6-6,1-2,[],,,,,2026-11-27T18:01:39Z
+186816,tenis,WTA Tour - IEB+ Argentina Open,2026-11-23T15:25Z,finalizado,Final,Alexandra Osborne,Ipek Oz,4-3,6-6,[],,,,,2026-11-27T18:01:39Z
+186817,tenis,WTA Tour - IEB+ Argentina Open,2026-11-23T15:20Z,finalizado,Final,Josefina Estevez,Ariana Geerlings,2-2,6-6,[],,,,,2026-11-27T18:01:39Z
+186824,tenis,WTA Tour - IEB+ Argentina Open,2026-11-23T14:05Z,finalizado,Final,Berta Bonardi,Carole Monnet,2-0,6-6,[],,,,,2026-11-27T18:01:39Z
+186822,tenis,WTA Tour - IEB+ Argentina Open,2026-11-23T14:00Z,finalizado,Final,Martina Trevisan,Ayana Akli,6-6,1-2,[],,,,,2026-11-27T18:01:39Z
+187578,tenis,WTA Tour - IEB+ Argentina Open,2026-11-22T17:05Z,finalizado,Final,Zhibek Kulambayeva,Guadalupe Rondinoni,6-6,1-0,[],,,,,2026-11-27T18:01:39Z
+187577,tenis,WTA Tour - IEB+ Argentina Open,2026-11-22T16:35Z,finalizado,Final,Lourdes Ayala,Marina Bulbarella,6-6,2-3,[],,,,,2026-11-27T18:01:39Z
+187580,tenis,WTA Tour - IEB+ Argentina Open,2026-11-22T15:05Z,finalizado,Final,Josefina Estevez,Camila Markus,6-6,1-0,[],,,,,2026-11-27T18:01:39Z
+187579,tenis,WTA Tour - IEB+ Argentina Open,2026-11-22T15:05Z,finalizado,Final,Abigail Rencheli,Alexandra Osborne,6-6,4-4,[],,,,,2026-11-27T18:01:39Z
