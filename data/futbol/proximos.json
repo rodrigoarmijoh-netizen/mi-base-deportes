@@ -1,5 +1,59 @@
 [
   {
+    "event_id": "oldb_83707",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-11-27T17:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "1. FC Heidenheim 1846",
+    "visitante": "1. FC Nürnberg",
+    "marcador_local": 3,
+    "marcador_visitante": 1,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83709",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-11-27T17:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "VfL Bochum",
+    "visitante": "SV Darmstadt 98",
+    "marcador_local": 1,
+    "marcador_visitante": 0,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83253",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-11-27T19:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "SV Werder Bremen",
+    "visitante": "Borussia Mönchengladbach",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
     "event_id": "401884720",
     "deporte": "futbol",
     "liga": "Bundesliga",
@@ -10,15 +64,7 @@
     "visitante": "Borussia Mönchengladbach",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.69,
-        "empate": 4.0,
-        "visitante": 4.2,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.69, \"empate\": 4.0, \"visitante\": 4.2, \"totales\": 3.5}]",
     "mejor_cuota_local": 1.69,
     "mejor_cuota_empate": 4.0,
     "mejor_cuota_visitante": 4.2,
@@ -36,15 +82,7 @@
     "visitante": "Bologna",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.9,
-        "empate": 3.1,
-        "visitante": 2.45,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.9, \"empate\": 3.1, \"visitante\": 2.45, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.9,
     "mejor_cuota_empate": 3.1,
     "mejor_cuota_visitante": 2.45,
@@ -62,15 +100,7 @@
     "visitante": "Paris FC",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 3.45,
-        "empate": 3.4,
-        "visitante": 2.15,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 3.45, \"empate\": 3.4, \"visitante\": 2.15, \"totales\": 2.5}]",
     "mejor_cuota_local": 3.45,
     "mejor_cuota_empate": 3.4,
     "mejor_cuota_visitante": 2.15,
@@ -88,15 +118,7 @@
     "visitante": "Racing Santander",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.0,
-        "empate": 3.95,
-        "visitante": 3.4,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.0, \"empate\": 3.95, \"visitante\": 3.4, \"totales\": 3.5}]",
     "mejor_cuota_local": 2.0,
     "mejor_cuota_empate": 3.95,
     "mejor_cuota_visitante": 3.4,
@@ -114,15 +136,7 @@
     "visitante": "Chelsea",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.45,
-        "empate": 3.45,
-        "visitante": 2.85,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.45, \"empate\": 3.45, \"visitante\": 2.85, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.45,
     "mejor_cuota_empate": 3.45,
     "mejor_cuota_visitante": 2.85,
@@ -140,15 +154,7 @@
     "visitante": "Cruzeiro",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.909,
-        "empate": 3.5,
-        "visitante": 3.95,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.909, \"empate\": 3.5, \"visitante\": 3.95, \"totales\": 2.5}]",
     "mejor_cuota_local": 1.909,
     "mejor_cuota_empate": 3.5,
     "mejor_cuota_visitante": 3.95,
@@ -166,15 +172,7 @@
     "visitante": "Inter Miami CF",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.25,
-        "empate": 3.8,
-        "visitante": 2.7,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.25, \"empate\": 3.8, \"visitante\": 2.7, \"totales\": 3.5}]",
     "mejor_cuota_local": 2.25,
     "mejor_cuota_empate": 3.8,
     "mejor_cuota_visitante": 2.7,
@@ -192,20 +190,66 @@
     "visitante": "Vancouver Whitecaps",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.7,
-        "empate": 3.45,
-        "visitante": 2.35,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.7, \"empate\": 3.45, \"visitante\": 2.35, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.7,
     "mejor_cuota_empate": 3.45,
     "mejor_cuota_visitante": 2.35,
     "linea_totales": 2.5,
     "actualizado_utc": "2026-11-27T18:38:47Z"
+  },
+  {
+    "event_id": "oldb_83708",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-11-28T12:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Hertha BSC",
+    "visitante": "Karlsruher SC",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83710",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-11-28T12:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Dynamo Dresden",
+    "visitante": "FC St. Pauli",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83712",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-11-28T12:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Holstein Kiel",
+    "visitante": "1. FC Kaiserslautern",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
   },
   {
     "event_id": "401882796",
@@ -218,15 +262,7 @@
     "visitante": "Rayo Vallecano",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.606,
-        "empate": 4.4,
-        "visitante": 5.0,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.606, \"empate\": 4.4, \"visitante\": 5.0, \"totales\": 2.5}]",
     "mejor_cuota_local": 1.606,
     "mejor_cuota_empate": 4.4,
     "mejor_cuota_visitante": 5.0,
@@ -244,20 +280,84 @@
     "visitante": "Parma",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.465,
-        "empate": 4.8,
-        "visitante": 5.25,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.465, \"empate\": 4.8, \"visitante\": 5.25, \"totales\": 3.5}]",
     "mejor_cuota_local": 1.465,
     "mejor_cuota_empate": 4.8,
     "mejor_cuota_visitante": 5.25,
     "linea_totales": 3.5,
     "actualizado_utc": "2026-11-27T18:38:05Z"
+  },
+  {
+    "event_id": "oldb_83250",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-11-28T14:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "1. FSV Mainz 05",
+    "visitante": "1. FC Union Berlin",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83251",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-11-28T14:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Hamburger SV",
+    "visitante": "FC Bayern München",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83252",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-11-28T14:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "1. FC Köln",
+    "visitante": "SV 07 Elversberg",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83254",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-11-28T14:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "SC Paderborn 07",
+    "visitante": "FC Schalke 04",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
   },
   {
     "event_id": "401884721",
@@ -270,15 +370,7 @@
     "visitante": "SV Elversberg",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.0,
-        "empate": 3.7,
-        "visitante": 3.3,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.0, \"empate\": 3.7, \"visitante\": 3.3, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.0,
     "mejor_cuota_empate": 3.7,
     "mejor_cuota_visitante": 3.3,
@@ -296,11 +388,11 @@
     "visitante": "Bayern Munich",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [],
-    "mejor_cuota_local": "",
-    "mejor_cuota_empate": "",
-    "mejor_cuota_visitante": "",
-    "linea_totales": "",
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
     "actualizado_utc": "2026-11-27T18:38:13Z"
   },
   {
@@ -314,15 +406,7 @@
     "visitante": "1. FC Union Berlin",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.455,
-        "empate": 4.5,
-        "visitante": 5.75,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.455, \"empate\": 4.5, \"visitante\": 5.75, \"totales\": 3.5}]",
     "mejor_cuota_local": 1.455,
     "mejor_cuota_empate": 4.5,
     "mejor_cuota_visitante": 5.75,
@@ -340,15 +424,7 @@
     "visitante": "Schalke 04",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.45,
-        "empate": 3.35,
-        "visitante": 2.65,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.45, \"empate\": 3.35, \"visitante\": 2.65, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.45,
     "mejor_cuota_empate": 3.35,
     "mejor_cuota_visitante": 2.65,
@@ -366,15 +442,7 @@
     "visitante": "Coventry City",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.488,
-        "empate": 4.6,
-        "visitante": 6.5,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.488, \"empate\": 4.6, \"visitante\": 6.5, \"totales\": 2.5}]",
     "mejor_cuota_local": 1.488,
     "mejor_cuota_empate": 4.6,
     "mejor_cuota_visitante": 6.5,
@@ -392,15 +460,7 @@
     "visitante": "Brentford",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.2,
-        "empate": 3.75,
-        "visitante": 3.05,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.2, \"empate\": 3.75, \"visitante\": 3.05, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.2,
     "mejor_cuota_empate": 3.75,
     "mejor_cuota_visitante": 3.05,
@@ -418,15 +478,7 @@
     "visitante": "Athletic Club",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 4.7,
-        "empate": 3.85,
-        "visitante": 1.741,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 4.7, \"empate\": 3.85, \"visitante\": 1.741, \"totales\": 2.5}]",
     "mejor_cuota_local": 4.7,
     "mejor_cuota_empate": 3.85,
     "mejor_cuota_visitante": 1.741,
@@ -444,15 +496,7 @@
     "visitante": "Lens",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 4.7,
-        "empate": 4.1,
-        "visitante": 1.69,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 4.7, \"empate\": 4.1, \"visitante\": 1.69, \"totales\": 2.5}]",
     "mejor_cuota_local": 4.7,
     "mejor_cuota_empate": 4.1,
     "mejor_cuota_visitante": 1.69,
@@ -470,20 +514,30 @@
     "visitante": "Lazio",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 3.25,
-        "empate": 3.3,
-        "visitante": 2.1,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 3.25, \"empate\": 3.3, \"visitante\": 2.1, \"totales\": 2.5}]",
     "mejor_cuota_local": 3.25,
     "mejor_cuota_empate": 3.3,
     "mejor_cuota_visitante": 2.1,
     "linea_totales": 2.5,
     "actualizado_utc": "2026-11-27T18:38:05Z"
+  },
+  {
+    "event_id": "oldb_83247",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-11-28T17:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "VfB Stuttgart",
+    "visitante": "Eintracht Frankfurt",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
   },
   {
     "event_id": "401882793",
@@ -496,15 +550,7 @@
     "visitante": "Atlético Madrid",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 6.5,
-        "empate": 4.8,
-        "visitante": 1.465,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 6.5, \"empate\": 4.8, \"visitante\": 1.465, \"totales\": 2.5}]",
     "mejor_cuota_local": 6.5,
     "mejor_cuota_empate": 4.8,
     "mejor_cuota_visitante": 1.465,
@@ -522,15 +568,7 @@
     "visitante": "Aston Villa",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 3.5,
-        "empate": 3.8,
-        "visitante": 2.0,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 3.5, \"empate\": 3.8, \"visitante\": 2.0, \"totales\": 2.5}]",
     "mejor_cuota_local": 3.5,
     "mejor_cuota_empate": 3.8,
     "mejor_cuota_visitante": 2.0,
@@ -548,15 +586,7 @@
     "visitante": "Eintracht Frankfurt",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.8,
-        "empate": 4.3,
-        "visitante": 3.35,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.8, \"empate\": 4.3, \"visitante\": 3.35, \"totales\": 3.5}]",
     "mejor_cuota_local": 1.8,
     "mejor_cuota_empate": 4.3,
     "mejor_cuota_visitante": 3.35,
@@ -574,20 +604,30 @@
     "visitante": "Chicago Fire FC",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.6,
-        "empate": 3.7,
-        "visitante": 2.35,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.6, \"empate\": 3.7, \"visitante\": 2.35, \"totales\": 3.5}]",
     "mejor_cuota_local": 2.6,
     "mejor_cuota_empate": 3.7,
     "mejor_cuota_visitante": 2.35,
     "linea_totales": 3.5,
     "actualizado_utc": "2026-11-27T18:38:47Z"
+  },
+  {
+    "event_id": "oldb_83722",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-11-28T19:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "VfL Osnabrück",
+    "visitante": "Hannover 96",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
   },
   {
     "event_id": "401933724",
@@ -600,15 +640,7 @@
     "visitante": "San Jose Earthquakes",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.952,
-        "empate": 3.65,
-        "visitante": 3.4,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.952, \"empate\": 3.65, \"visitante\": 3.4, \"totales\": 2.5}]",
     "mejor_cuota_local": 1.952,
     "mejor_cuota_empate": 3.65,
     "mejor_cuota_visitante": 3.4,
@@ -626,15 +658,7 @@
     "visitante": "Genoa",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.286,
-        "empate": 5.5,
-        "visitante": 8.5,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.286, \"empate\": 5.5, \"visitante\": 8.5, \"totales\": 3.5}]",
     "mejor_cuota_local": 1.286,
     "mejor_cuota_empate": 5.5,
     "mejor_cuota_visitante": 8.5,
@@ -652,15 +676,7 @@
     "visitante": "Strasbourg",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 3.15,
-        "empate": 3.55,
-        "visitante": 2.2,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 3.15, \"empate\": 3.55, \"visitante\": 2.2, \"totales\": 2.5}]",
     "mejor_cuota_local": 3.15,
     "mejor_cuota_empate": 3.55,
     "mejor_cuota_visitante": 2.2,
@@ -678,15 +694,7 @@
     "visitante": "Lille",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 3.7,
-        "empate": 3.4,
-        "visitante": 2.05,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 3.7, \"empate\": 3.4, \"visitante\": 2.05, \"totales\": 2.5}]",
     "mejor_cuota_local": 3.7,
     "mejor_cuota_empate": 3.4,
     "mejor_cuota_visitante": 2.05,
@@ -704,15 +712,7 @@
     "visitante": "Troyes",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.667,
-        "empate": 4.1,
-        "visitante": 4.9,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.667, \"empate\": 4.1, \"visitante\": 4.9, \"totales\": 2.5}]",
     "mejor_cuota_local": 1.667,
     "mejor_cuota_empate": 4.1,
     "mejor_cuota_visitante": 4.9,
@@ -730,15 +730,7 @@
     "visitante": "Lorient",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.211,
-        "empate": 7.5,
-        "visitante": 12.0,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.211, \"empate\": 7.5, \"visitante\": 12.0, \"totales\": 3.5}]",
     "mejor_cuota_local": 1.211,
     "mejor_cuota_empate": 7.5,
     "mejor_cuota_visitante": 12.0,
@@ -756,15 +748,7 @@
     "visitante": "Estudiantes de La Plata",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.05,
-        "empate": 2.9,
-        "visitante": 4.2,
-        "totales": 1.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.05, \"empate\": 2.9, \"visitante\": 4.2, \"totales\": 1.5}]",
     "mejor_cuota_local": 2.05,
     "mejor_cuota_empate": 2.9,
     "mejor_cuota_visitante": 4.2,
@@ -782,15 +766,7 @@
     "visitante": "Alavés",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.125,
-        "empate": 10.0,
-        "visitante": 18.0,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.125, \"empate\": 10.0, \"visitante\": 18.0, \"totales\": 3.5}]",
     "mejor_cuota_local": 1.125,
     "mejor_cuota_empate": 10.0,
     "mejor_cuota_visitante": 18.0,
@@ -808,15 +784,7 @@
     "visitante": "Deportes Limache",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.769,
-        "empate": 3.85,
-        "visitante": 3.95,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.769, \"empate\": 3.85, \"visitante\": 3.95, \"totales\": 2.5}]",
     "mejor_cuota_local": 1.769,
     "mejor_cuota_empate": 3.85,
     "mejor_cuota_visitante": 3.95,
@@ -834,15 +802,7 @@
     "visitante": "New England Revolution",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.526,
-        "empate": 4.5,
-        "visitante": 5.0,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.526, \"empate\": 4.5, \"visitante\": 5.0, \"totales\": 3.5}]",
     "mejor_cuota_local": 1.526,
     "mejor_cuota_empate": 4.5,
     "mejor_cuota_visitante": 5.0,
@@ -860,15 +820,7 @@
     "visitante": "Independiente",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.05,
-        "empate": 3.1,
-        "visitante": 3.8,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.05, \"empate\": 3.1, \"visitante\": 3.8, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.05,
     "mejor_cuota_empate": 3.1,
     "mejor_cuota_visitante": 3.8,
@@ -886,15 +838,7 @@
     "visitante": "La Serena",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.556,
-        "empate": 4.7,
-        "visitante": 4.6,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.556, \"empate\": 4.7, \"visitante\": 4.6, \"totales\": 3.5}]",
     "mejor_cuota_local": 1.556,
     "mejor_cuota_empate": 4.7,
     "mejor_cuota_visitante": 4.6,
@@ -912,15 +856,7 @@
     "visitante": "Nashville SC",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 3.15,
-        "empate": 3.65,
-        "visitante": 2.05,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 3.15, \"empate\": 3.65, \"visitante\": 2.05, \"totales\": 3.5}]",
     "mejor_cuota_local": 3.15,
     "mejor_cuota_empate": 3.65,
     "mejor_cuota_visitante": 2.05,
@@ -938,15 +874,7 @@
     "visitante": "Bahia",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.0,
-        "empate": 3.75,
-        "visitante": 3.25,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.0, \"empate\": 3.75, \"visitante\": 3.25, \"totales\": 3.5}]",
     "mejor_cuota_local": 2.0,
     "mejor_cuota_empate": 3.75,
     "mejor_cuota_visitante": 3.25,
@@ -964,15 +892,7 @@
     "visitante": "River Plate",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 3.65,
-        "empate": 2.95,
-        "visitante": 2.2,
-        "totales": 1.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 3.65, \"empate\": 2.95, \"visitante\": 2.2, \"totales\": 1.5}]",
     "mejor_cuota_local": 3.65,
     "mejor_cuota_empate": 2.95,
     "mejor_cuota_visitante": 2.2,
@@ -990,15 +910,7 @@
     "visitante": "Toluca",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.95,
-        "empate": 3.8,
-        "visitante": 2.15,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.95, \"empate\": 3.8, \"visitante\": 2.15, \"totales\": 3.5}]",
     "mejor_cuota_local": 2.95,
     "mejor_cuota_empate": 3.8,
     "mejor_cuota_visitante": 2.15,
@@ -1016,15 +928,7 @@
     "visitante": "St. Louis CITY SC",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.571,
-        "empate": 4.3,
-        "visitante": 4.7,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.571, \"empate\": 4.3, \"visitante\": 4.7, \"totales\": 3.5}]",
     "mejor_cuota_local": 1.571,
     "mejor_cuota_empate": 4.3,
     "mejor_cuota_visitante": 4.7,
@@ -1042,15 +946,7 @@
     "visitante": "Monterrey",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.2,
-        "empate": 3.05,
-        "visitante": 3.5,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.2, \"empate\": 3.05, \"visitante\": 3.5, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.2,
     "mejor_cuota_empate": 3.05,
     "mejor_cuota_visitante": 3.5,
@@ -1068,15 +964,7 @@
     "visitante": "FC Dallas",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.1,
-        "empate": 3.85,
-        "visitante": 2.9,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.1, \"empate\": 3.85, \"visitante\": 2.9, \"totales\": 3.5}]",
     "mejor_cuota_local": 2.1,
     "mejor_cuota_empate": 3.85,
     "mejor_cuota_visitante": 2.9,
@@ -1094,15 +982,7 @@
     "visitante": "Fiorentina",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 3.0,
-        "empate": 3.4,
-        "visitante": 2.2,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 3.0, \"empate\": 3.4, \"visitante\": 2.2, \"totales\": 2.5}]",
     "mejor_cuota_local": 3.0,
     "mejor_cuota_empate": 3.4,
     "mejor_cuota_visitante": 2.2,
@@ -1120,20 +1000,66 @@
     "visitante": "Liverpool",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 4.6,
-        "empate": 3.85,
-        "visitante": 1.741,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 4.6, \"empate\": 3.85, \"visitante\": 1.741, \"totales\": 2.5}]",
     "mejor_cuota_local": 4.6,
     "mejor_cuota_empate": 3.85,
     "mejor_cuota_visitante": 1.741,
     "linea_totales": 2.5,
     "actualizado_utc": "2026-11-27T18:37:57Z"
+  },
+  {
+    "event_id": "oldb_83715",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-11-29T12:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "1. FC Magdeburg",
+    "visitante": "Energie Cottbus",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83717",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-11-29T12:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Eintracht Braunschweig",
+    "visitante": "VfL Wolfsburg",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83719",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-11-29T12:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "SpVgg Greuther Fürth",
+    "visitante": "DSC Arminia Bielefeld",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
   },
   {
     "event_id": "401882787",
@@ -1146,15 +1072,7 @@
     "visitante": "Osasuna",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.15,
-        "empate": 3.2,
-        "visitante": 3.6,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.15, \"empate\": 3.2, \"visitante\": 3.6, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.15,
     "mejor_cuota_empate": 3.2,
     "mejor_cuota_visitante": 3.6,
@@ -1172,15 +1090,7 @@
     "visitante": "Napoli",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 4.4,
-        "empate": 4.2,
-        "visitante": 1.625,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 4.4, \"empate\": 4.2, \"visitante\": 1.625, \"totales\": 2.5}]",
     "mejor_cuota_local": 4.4,
     "mejor_cuota_empate": 4.2,
     "mejor_cuota_visitante": 1.625,
@@ -1198,15 +1108,7 @@
     "visitante": "Marseille",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 3.55,
-        "empate": 3.85,
-        "visitante": 1.952,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 3.55, \"empate\": 3.85, \"visitante\": 1.952, \"totales\": 2.5}]",
     "mejor_cuota_local": 3.55,
     "mejor_cuota_empate": 3.85,
     "mejor_cuota_visitante": 1.952,
@@ -1224,15 +1126,7 @@
     "visitante": "Newcastle United",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.556,
-        "empate": 4.5,
-        "visitante": 5.5,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.556, \"empate\": 4.5, \"visitante\": 5.5, \"totales\": 3.5}]",
     "mejor_cuota_local": 1.556,
     "mejor_cuota_empate": 4.5,
     "mejor_cuota_visitante": 5.5,
@@ -1250,15 +1144,7 @@
     "visitante": "Hull City",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.909,
-        "empate": 3.75,
-        "visitante": 3.85,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.909, \"empate\": 3.75, \"visitante\": 3.85, \"totales\": 2.5}]",
     "mejor_cuota_local": 1.909,
     "mejor_cuota_empate": 3.75,
     "mejor_cuota_visitante": 3.85,
@@ -1276,15 +1162,7 @@
     "visitante": "AFC Bournemouth",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.8,
-        "empate": 3.5,
-        "visitante": 2.5,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.8, \"empate\": 3.5, \"visitante\": 2.5, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.8,
     "mejor_cuota_empate": 3.5,
     "mejor_cuota_visitante": 2.5,
@@ -1302,20 +1180,30 @@
     "visitante": "Tottenham Hotspur",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 3.9,
-        "empate": 3.4,
-        "visitante": 2.0,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 3.9, \"empate\": 3.4, \"visitante\": 2.0, \"totales\": 2.5}]",
     "mejor_cuota_local": 3.9,
     "mejor_cuota_empate": 3.4,
     "mejor_cuota_visitante": 2.0,
     "linea_totales": 2.5,
     "actualizado_utc": "2026-11-27T18:37:57Z"
+  },
+  {
+    "event_id": "oldb_83249",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-11-29T14:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "SC Freiburg",
+    "visitante": "RB Leipzig",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
   },
   {
     "event_id": "401884724",
@@ -1328,15 +1216,7 @@
     "visitante": "RB Leipzig",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.65,
-        "empate": 3.7,
-        "visitante": 2.3,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.65, \"empate\": 3.7, \"visitante\": 2.3, \"totales\": 3.5}]",
     "mejor_cuota_local": 2.65,
     "mejor_cuota_empate": 3.7,
     "mejor_cuota_visitante": 2.3,
@@ -1354,15 +1234,7 @@
     "visitante": "Barcelona",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 10.0,
-        "empate": 7.5,
-        "visitante": 1.222,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 10.0, \"empate\": 7.5, \"visitante\": 1.222, \"totales\": 3.5}]",
     "mejor_cuota_local": 10.0,
     "mejor_cuota_empate": 7.5,
     "mejor_cuota_visitante": 1.222,
@@ -1380,20 +1252,30 @@
     "visitante": "Stade Rennais",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.5,
-        "empate": 3.6,
-        "visitante": 2.7,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.5, \"empate\": 3.6, \"visitante\": 2.7, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.5,
     "mejor_cuota_empate": 3.6,
     "mejor_cuota_visitante": 2.7,
     "linea_totales": 2.5,
     "actualizado_utc": "2026-11-27T18:38:22Z"
+  },
+  {
+    "event_id": "oldb_83248",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-11-29T16:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "TSG Hoffenheim",
+    "visitante": "FC Augsburg",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
   },
   {
     "event_id": "401878753",
@@ -1406,15 +1288,7 @@
     "visitante": "Manchester City",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.0,
-        "empate": 3.7,
-        "visitante": 3.6,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.0, \"empate\": 3.7, \"visitante\": 3.6, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.0,
     "mejor_cuota_empate": 3.7,
     "mejor_cuota_visitante": 3.6,
@@ -1432,15 +1306,7 @@
     "visitante": "FC Augsburg",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.667,
-        "empate": 4.5,
-        "visitante": 3.9,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.667, \"empate\": 4.5, \"visitante\": 3.9, \"totales\": 3.5}]",
     "mejor_cuota_local": 1.667,
     "mejor_cuota_empate": 4.5,
     "mejor_cuota_visitante": 3.9,
@@ -1458,15 +1324,7 @@
     "visitante": "Monza",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.2,
-        "empate": 6.5,
-        "visitante": 10.0,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.2, \"empate\": 6.5, \"visitante\": 10.0, \"totales\": 3.5}]",
     "mejor_cuota_local": 1.2,
     "mejor_cuota_empate": 6.5,
     "mejor_cuota_visitante": 10.0,
@@ -1484,20 +1342,30 @@
     "visitante": "Villarreal",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.75,
-        "empate": 3.55,
-        "visitante": 2.5,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.75, \"empate\": 3.55, \"visitante\": 2.5, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.75,
     "mejor_cuota_empate": 3.55,
     "mejor_cuota_visitante": 2.5,
     "linea_totales": 2.5,
     "actualizado_utc": "2026-11-27T18:37:49Z"
+  },
+  {
+    "event_id": "oldb_83246",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-11-29T18:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Borussia Dortmund",
+    "visitante": "Bayer 04 Leverkusen",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
   },
   {
     "event_id": "401884727",
@@ -1510,15 +1378,7 @@
     "visitante": "Bayer Leverkusen",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.05,
-        "empate": 3.8,
-        "visitante": 3.0,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.05, \"empate\": 3.8, \"visitante\": 3.0, \"totales\": 3.5}]",
     "mejor_cuota_local": 2.05,
     "mejor_cuota_empate": 3.8,
     "mejor_cuota_visitante": 3.0,
@@ -1536,15 +1396,7 @@
     "visitante": "Flamengo",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 4.0,
-        "empate": 4.2,
-        "visitante": 1.714,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 4.0, \"empate\": 4.2, \"visitante\": 1.714, \"totales\": 2.5}]",
     "mejor_cuota_local": 4.0,
     "mejor_cuota_empate": 4.2,
     "mejor_cuota_visitante": 1.714,
@@ -1562,15 +1414,7 @@
     "visitante": "Santos",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 3.05,
-        "empate": 3.4,
-        "visitante": 2.25,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 3.05, \"empate\": 3.4, \"visitante\": 2.25, \"totales\": 2.5}]",
     "mejor_cuota_local": 3.05,
     "mejor_cuota_empate": 3.4,
     "mejor_cuota_visitante": 2.25,
@@ -1588,15 +1432,7 @@
     "visitante": "Juventus",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.952,
-        "empate": 3.45,
-        "visitante": 3.65,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.952, \"empate\": 3.45, \"visitante\": 3.65, \"totales\": 2.5}]",
     "mejor_cuota_local": 1.952,
     "mejor_cuota_empate": 3.45,
     "mejor_cuota_visitante": 3.65,
@@ -1614,15 +1450,7 @@
     "visitante": "AS Monaco",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.4,
-        "empate": 3.35,
-        "visitante": 3.05,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.4, \"empate\": 3.35, \"visitante\": 3.05, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.4,
     "mejor_cuota_empate": 3.35,
     "mejor_cuota_visitante": 3.05,
@@ -1640,15 +1468,7 @@
     "visitante": "Barracas Central",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.465,
-        "empate": 4.1,
-        "visitante": 7.0,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.465, \"empate\": 4.1, \"visitante\": 7.0, \"totales\": 2.5}]",
     "mejor_cuota_local": 1.465,
     "mejor_cuota_empate": 4.1,
     "mejor_cuota_visitante": 7.0,
@@ -1666,15 +1486,7 @@
     "visitante": "Sevilla",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.15,
-        "empate": 3.7,
-        "visitante": 3.2,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.15, \"empate\": 3.7, \"visitante\": 3.2, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.15,
     "mejor_cuota_empate": 3.7,
     "mejor_cuota_visitante": 3.2,
@@ -1692,15 +1504,7 @@
     "visitante": "Universidad de Chile",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 3.95,
-        "empate": 3.6,
-        "visitante": 1.833,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 3.95, \"empate\": 3.6, \"visitante\": 1.833, \"totales\": 2.5}]",
     "mejor_cuota_local": 3.95,
     "mejor_cuota_empate": 3.6,
     "mejor_cuota_visitante": 1.833,
@@ -1718,15 +1522,7 @@
     "visitante": "Huachipato",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.455,
-        "empate": 4.6,
-        "visitante": 6.0,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.455, \"empate\": 4.6, \"visitante\": 6.0, \"totales\": 3.5}]",
     "mejor_cuota_local": 1.455,
     "mejor_cuota_empate": 4.6,
     "mejor_cuota_visitante": 6.0,
@@ -1744,15 +1540,7 @@
     "visitante": "Grêmio",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.606,
-        "empate": 3.9,
-        "visitante": 5.25,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.606, \"empate\": 3.9, \"visitante\": 5.25, \"totales\": 2.5}]",
     "mejor_cuota_local": 1.606,
     "mejor_cuota_empate": 3.9,
     "mejor_cuota_visitante": 5.25,
@@ -1770,15 +1558,7 @@
     "visitante": "Red Bull Bragantino",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.952,
-        "empate": 3.55,
-        "visitante": 3.6,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.952, \"empate\": 3.55, \"visitante\": 3.6, \"totales\": 2.5}]",
     "mejor_cuota_local": 1.952,
     "mejor_cuota_empate": 3.55,
     "mejor_cuota_visitante": 3.6,
@@ -1796,15 +1576,7 @@
     "visitante": "Athletico-PR",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.0,
-        "empate": 3.55,
-        "visitante": 3.5,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.0, \"empate\": 3.55, \"visitante\": 3.5, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.0,
     "mejor_cuota_empate": 3.55,
     "mejor_cuota_visitante": 3.5,
@@ -1822,15 +1594,7 @@
     "visitante": "Vasco da Gama",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.6,
-        "empate": 3.35,
-        "visitante": 2.6,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.6, \"empate\": 3.35, \"visitante\": 2.6, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.6,
     "mejor_cuota_empate": 3.35,
     "mejor_cuota_visitante": 2.6,
@@ -1848,15 +1612,7 @@
     "visitante": "Palestino",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.3,
-        "empate": 3.35,
-        "visitante": 2.9,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.3, \"empate\": 3.35, \"visitante\": 2.9, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.3,
     "mejor_cuota_empate": 3.35,
     "mejor_cuota_visitante": 2.9,
@@ -1874,15 +1630,7 @@
     "visitante": "O'Higgins",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.833,
-        "empate": 3.65,
-        "visitante": 3.9,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.833, \"empate\": 3.65, \"visitante\": 3.9, \"totales\": 2.5}]",
     "mejor_cuota_local": 1.833,
     "mejor_cuota_empate": 3.65,
     "mejor_cuota_visitante": 3.9,
@@ -1900,15 +1648,7 @@
     "visitante": "Cobresal",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.69,
-        "empate": 4.0,
-        "visitante": 4.3,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.69, \"empate\": 4.0, \"visitante\": 4.3, \"totales\": 2.5}]",
     "mejor_cuota_local": 1.69,
     "mejor_cuota_empate": 4.0,
     "mejor_cuota_visitante": 4.3,
@@ -1926,15 +1666,7 @@
     "visitante": "Universidad de Concepción",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.8,
-        "empate": 3.55,
-        "visitante": 4.1,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.8, \"empate\": 3.55, \"visitante\": 4.1, \"totales\": 2.5}]",
     "mejor_cuota_local": 1.8,
     "mejor_cuota_empate": 3.55,
     "mejor_cuota_visitante": 4.1,
@@ -1952,20 +1684,30 @@
     "visitante": "Gimnasia La Plata",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.435,
-        "empate": 4.4,
-        "visitante": 7.0,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.435, \"empate\": 4.4, \"visitante\": 7.0, \"totales\": 2.5}]",
     "mejor_cuota_local": 1.435,
     "mejor_cuota_empate": 4.4,
     "mejor_cuota_visitante": 7.0,
     "linea_totales": 2.5,
     "actualizado_utc": "2026-11-27T18:37:18Z"
+  },
+  {
+    "event_id": "401931983",
+    "deporte": "futbol",
+    "liga": "Liga MX",
+    "fecha_utc": "2026-11-30T01:07Z",
+    "estado": "proximo",
+    "detalle_estado": "Scheduled",
+    "local": "Guadalajara",
+    "visitante": "Pachuca",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.645, \"empate\": 3.95, \"visitante\": 4.7, \"totales\": 2.5}]",
+    "mejor_cuota_local": 1.645,
+    "mejor_cuota_empate": 3.95,
+    "mejor_cuota_visitante": 4.7,
+    "linea_totales": 2.5,
+    "actualizado_utc": "2026-11-27T18:09:09Z"
   },
   {
     "event_id": "401875095",
@@ -1978,15 +1720,7 @@
     "visitante": "Atalanta",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 3.75,
-        "empate": 3.75,
-        "visitante": 1.833,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 3.75, \"empate\": 3.75, \"visitante\": 1.833, \"totales\": 2.5}]",
     "mejor_cuota_local": 3.75,
     "mejor_cuota_empate": 3.75,
     "mejor_cuota_visitante": 1.833,
@@ -2004,15 +1738,7 @@
     "visitante": "AC Milan",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 4.5,
-        "empate": 3.7,
-        "visitante": 1.667,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 4.5, \"empate\": 3.7, \"visitante\": 1.667, \"totales\": 2.5}]",
     "mejor_cuota_local": 4.5,
     "mejor_cuota_empate": 3.7,
     "mejor_cuota_visitante": 1.667,
@@ -2030,15 +1756,7 @@
     "visitante": "Getafe",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.05,
-        "empate": 3.2,
-        "visitante": 3.85,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.05, \"empate\": 3.2, \"visitante\": 3.85, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.05,
     "mejor_cuota_empate": 3.2,
     "mejor_cuota_visitante": 3.85,
@@ -2056,15 +1774,7 @@
     "visitante": "Ipswich Town",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.25,
-        "empate": 3.6,
-        "visitante": 3.0,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.25, \"empate\": 3.6, \"visitante\": 3.0, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.25,
     "mejor_cuota_empate": 3.6,
     "mejor_cuota_visitante": 3.0,
@@ -2082,15 +1792,7 @@
     "visitante": "Real Madrid",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 6.5,
-        "empate": 5.25,
-        "visitante": 1.4,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 6.5, \"empate\": 5.25, \"visitante\": 1.4, \"totales\": 3.5}]",
     "mejor_cuota_local": 6.5,
     "mejor_cuota_empate": 5.25,
     "mejor_cuota_visitante": 1.4,
@@ -2108,15 +1810,7 @@
     "visitante": "Crystal Palace",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.645,
-        "empate": 4.3,
-        "visitante": 4.6,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.645, \"empate\": 4.3, \"visitante\": 4.6, \"totales\": 3.5}]",
     "mejor_cuota_local": 1.645,
     "mejor_cuota_empate": 4.3,
     "mejor_cuota_visitante": 4.6,
@@ -2134,15 +1828,7 @@
     "visitante": "Nottingham Forest",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 4.0,
-        "empate": 3.55,
-        "visitante": 1.87,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 4.0, \"empate\": 3.55, \"visitante\": 1.87, \"totales\": 2.5}]",
     "mejor_cuota_local": 4.0,
     "mejor_cuota_empate": 3.55,
     "mejor_cuota_visitante": 1.87,
@@ -2160,15 +1846,7 @@
     "visitante": "Sunderland",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.444,
-        "empate": 4.7,
-        "visitante": 6.5,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.444, \"empate\": 4.7, \"visitante\": 6.5, \"totales\": 2.5}]",
     "mejor_cuota_local": 1.444,
     "mejor_cuota_empate": 4.7,
     "mejor_cuota_visitante": 6.5,
@@ -2186,15 +1864,7 @@
     "visitante": "Leeds United",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.571,
-        "empate": 4.4,
-        "visitante": 5.25,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.571, \"empate\": 4.4, \"visitante\": 5.25, \"totales\": 2.5}]",
     "mejor_cuota_local": 1.571,
     "mejor_cuota_empate": 4.4,
     "mejor_cuota_visitante": 5.25,
@@ -2212,15 +1882,7 @@
     "visitante": "Brighton & Hove Albion",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.45,
-        "empate": 3.55,
-        "visitante": 2.75,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.45, \"empate\": 3.55, \"visitante\": 2.75, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.45,
     "mejor_cuota_empate": 3.55,
     "mejor_cuota_visitante": 2.75,
@@ -2238,15 +1900,7 @@
     "visitante": "Everton",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.0,
-        "empate": 3.6,
-        "visitante": 3.55,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.0, \"empate\": 3.6, \"visitante\": 3.55, \"totales\": 2.5}]",
     "mejor_cuota_local": 2.0,
     "mejor_cuota_empate": 3.6,
     "mejor_cuota_visitante": 3.55,
@@ -2264,15 +1918,7 @@
     "visitante": "Arsenal",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 4.2,
-        "empate": 3.7,
-        "visitante": 1.833,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 4.2, \"empate\": 3.7, \"visitante\": 1.833, \"totales\": 2.5}]",
     "mejor_cuota_local": 4.2,
     "mejor_cuota_empate": 3.7,
     "mejor_cuota_visitante": 1.833,
@@ -2290,15 +1936,7 @@
     "visitante": "Manchester United",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 2.55,
-        "empate": 3.8,
-        "visitante": 2.5,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 2.55, \"empate\": 3.8, \"visitante\": 2.5, \"totales\": 3.5}]",
     "mejor_cuota_local": 2.55,
     "mejor_cuota_empate": 3.8,
     "mejor_cuota_visitante": 2.5,
@@ -2316,15 +1954,7 @@
     "visitante": "Atlético Madrid",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.377,
-        "empate": 5.5,
-        "visitante": 6.5,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.377, \"empate\": 5.5, \"visitante\": 6.5, \"totales\": 3.5}]",
     "mejor_cuota_local": 1.377,
     "mejor_cuota_empate": 5.5,
     "mejor_cuota_visitante": 6.5,
@@ -2342,20 +1972,66 @@
     "visitante": "Fulham",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.87,
-        "empate": 3.75,
-        "visitante": 4.0,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.87, \"empate\": 3.75, \"visitante\": 4.0, \"totales\": 2.5}]",
     "mejor_cuota_local": 1.87,
     "mejor_cuota_empate": 3.75,
     "mejor_cuota_visitante": 4.0,
     "linea_totales": 2.5,
     "actualizado_utc": "2026-11-27T18:37:58Z"
+  },
+  {
+    "event_id": "oldb_83741",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-04T17:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "DSC Arminia Bielefeld",
+    "visitante": "Dynamo Dresden",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83742",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-04T17:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Energie Cottbus",
+    "visitante": "VfL Osnabrück",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83255",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-04T19:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "FC Bayern München",
+    "visitante": "SC Paderborn 07",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
   },
   {
     "event_id": "401884718",
@@ -2368,15 +2044,7 @@
     "visitante": "SC Paderborn 07",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.056,
-        "empate": 12.0,
-        "visitante": 16.0,
-        "totales": 4.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.056, \"empate\": 12.0, \"visitante\": 16.0, \"totales\": 4.5}]",
     "mejor_cuota_local": 1.056,
     "mejor_cuota_empate": 12.0,
     "mejor_cuota_visitante": 16.0,
@@ -2394,15 +2062,7 @@
     "visitante": "AS Roma",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 3.8,
-        "empate": 3.65,
-        "visitante": 1.8,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 3.8, \"empate\": 3.65, \"visitante\": 1.8, \"totales\": 2.5}]",
     "mejor_cuota_local": 3.8,
     "mejor_cuota_empate": 3.65,
     "mejor_cuota_visitante": 1.8,
@@ -2420,15 +2080,7 @@
     "visitante": "Paris Saint-Germain",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 5.5,
-        "empate": 4.9,
-        "visitante": 1.476,
-        "totales": 3.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 5.5, \"empate\": 4.9, \"visitante\": 1.476, \"totales\": 3.5}]",
     "mejor_cuota_local": 5.5,
     "mejor_cuota_empate": 4.9,
     "mejor_cuota_visitante": 1.476,
@@ -2446,19 +2098,1253 @@
     "visitante": "Espanyol",
     "marcador_local": "0",
     "marcador_visitante": "0",
-    "cuotas_casas": [
-      {
-        "casa": "DraftKings",
-        "local": 1.909,
-        "empate": 3.45,
-        "visitante": 4.1,
-        "totales": 2.5
-      }
-    ],
+    "cuotas_casas": "[{\"casa\": \"DraftKings\", \"local\": 1.909, \"empate\": 3.45, \"visitante\": 4.1, \"totales\": 2.5}]",
     "mejor_cuota_local": 1.909,
     "mejor_cuota_empate": 3.45,
     "mejor_cuota_visitante": 4.1,
     "linea_totales": 2.5,
     "actualizado_utc": "2026-11-27T18:37:50Z"
+  },
+  {
+    "event_id": "oldb_83733",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-05T12:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "1. FC Kaiserslautern",
+    "visitante": "SpVgg Greuther Fürth",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83735",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-05T12:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "1. FC Nürnberg",
+    "visitante": "VfL Bochum",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83738",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-05T12:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Karlsruher SC",
+    "visitante": "Holstein Kiel",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83256",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-05T14:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "RB Leipzig",
+    "visitante": "1. FSV Mainz 05",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83257",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-05T14:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Bayer 04 Leverkusen",
+    "visitante": "Borussia Mönchengladbach",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83258",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-05T14:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "SC Freiburg",
+    "visitante": "TSG Hoffenheim",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83260",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-05T14:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "FC Augsburg",
+    "visitante": "1. FC Köln",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83261",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-05T14:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "1. FC Union Berlin",
+    "visitante": "Hamburger SV",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83259",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-05T17:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Eintracht Frankfurt",
+    "visitante": "SV Werder Bremen",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83731",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-05T19:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Hannover 96",
+    "visitante": "Hertha BSC",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83726",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-06T12:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "VfL Wolfsburg",
+    "visitante": "1. FC Magdeburg",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83729",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-06T12:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "FC St. Pauli",
+    "visitante": "1. FC Heidenheim 1846",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83732",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-06T12:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "SV Darmstadt 98",
+    "visitante": "Eintracht Braunschweig",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83262",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-06T14:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "FC Schalke 04",
+    "visitante": "Borussia Dortmund",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83263",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-06T16:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "SV 07 Elversberg",
+    "visitante": "VfB Stuttgart",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_87478",
+    "deporte": "futbol",
+    "liga": "UEFA Champions League",
+    "fecha_utc": "2026-12-08T17:45:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Villarreal CF",
+    "visitante": "Sabah",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_87479",
+    "deporte": "futbol",
+    "liga": "UEFA Champions League",
+    "fecha_utc": "2026-12-08T17:45:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Viking",
+    "visitante": "Feyenoord Rotterdam",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_87480",
+    "deporte": "futbol",
+    "liga": "UEFA Champions League",
+    "fecha_utc": "2026-12-08T20:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "FC Barcelona",
+    "visitante": "Manchester City",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_87481",
+    "deporte": "futbol",
+    "liga": "UEFA Champions League",
+    "fecha_utc": "2026-12-08T20:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Aston Villa",
+    "visitante": "Paris St. Germain",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_87482",
+    "deporte": "futbol",
+    "liga": "UEFA Champions League",
+    "fecha_utc": "2026-12-08T20:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "FC Bayern München",
+    "visitante": "Slavia Prag",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_87483",
+    "deporte": "futbol",
+    "liga": "UEFA Champions League",
+    "fecha_utc": "2026-12-08T20:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "SSC Napoli",
+    "visitante": "FC Brügge",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_87484",
+    "deporte": "futbol",
+    "liga": "UEFA Champions League",
+    "fecha_utc": "2026-12-08T20:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "AS Rom",
+    "visitante": "Sporting CP",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_87485",
+    "deporte": "futbol",
+    "liga": "UEFA Champions League",
+    "fecha_utc": "2026-12-08T20:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Manchester United FC",
+    "visitante": "RB Leipzig",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_87486",
+    "deporte": "futbol",
+    "liga": "UEFA Champions League",
+    "fecha_utc": "2026-12-08T20:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "AEK Athen",
+    "visitante": "Galatasaray Istanbul",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_87487",
+    "deporte": "futbol",
+    "liga": "UEFA Champions League",
+    "fecha_utc": "2026-12-09T17:45:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Real Betis",
+    "visitante": "Como 1907",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_87488",
+    "deporte": "futbol",
+    "liga": "UEFA Champions League",
+    "fecha_utc": "2026-12-09T17:45:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Slovan Bratislava",
+    "visitante": "Shakhtar Donetsk",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_87489",
+    "deporte": "futbol",
+    "liga": "UEFA Champions League",
+    "fecha_utc": "2026-12-09T20:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "FC Arsenal",
+    "visitante": "Real Madrid",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_87490",
+    "deporte": "futbol",
+    "liga": "UEFA Champions League",
+    "fecha_utc": "2026-12-09T20:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Borussia Dortmund",
+    "visitante": "Inter Mailand",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_87491",
+    "deporte": "futbol",
+    "liga": "UEFA Champions League",
+    "fecha_utc": "2026-12-09T20:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "PSV Eindhoven",
+    "visitante": "Atletico Madrid",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_87492",
+    "deporte": "futbol",
+    "liga": "UEFA Champions League",
+    "fecha_utc": "2026-12-09T20:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "FC Liverpool",
+    "visitante": "FC Porto",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_87493",
+    "deporte": "futbol",
+    "liga": "UEFA Champions League",
+    "fecha_utc": "2026-12-09T20:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "RC Lens",
+    "visitante": "FK Bodö/Glimt",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_87494",
+    "deporte": "futbol",
+    "liga": "UEFA Champions League",
+    "fecha_utc": "2026-12-09T20:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "LASK",
+    "visitante": "Fenerbahçe SK",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_87495",
+    "deporte": "futbol",
+    "liga": "UEFA Champions League",
+    "fecha_utc": "2026-12-09T20:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "VfB Stuttgart",
+    "visitante": "Lille OSC",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83747",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-11T17:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "DSC Arminia Bielefeld",
+    "visitante": "1. FC Kaiserslautern",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83748",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-11T17:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "1. FC Magdeburg",
+    "visitante": "1. FC Nürnberg",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83269",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-11T19:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Hamburger SV",
+    "visitante": "FC Schalke 04",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83743",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-12T12:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Hertha BSC",
+    "visitante": "SV Darmstadt 98",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83746",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-12T12:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Holstein Kiel",
+    "visitante": "Hannover 96",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83749",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-12T12:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Eintracht Braunschweig",
+    "visitante": "Karlsruher SC",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83264",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-12T14:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Borussia Dortmund",
+    "visitante": "FC Augsburg",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83265",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-12T14:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "VfB Stuttgart",
+    "visitante": "1. FC Union Berlin",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83270",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-12T14:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "1. FC Köln",
+    "visitante": "RB Leipzig",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83272",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-12T14:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "SC Paderborn 07",
+    "visitante": "SV 07 Elversberg",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83268",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-12T17:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Borussia Mönchengladbach",
+    "visitante": "Eintracht Frankfurt",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83745",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-12T19:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Dynamo Dresden",
+    "visitante": "Energie Cottbus",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83744",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-13T12:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "VfL Bochum",
+    "visitante": "1. FC Heidenheim 1846",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83750",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-13T12:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "SpVgg Greuther Fürth",
+    "visitante": "VfL Wolfsburg",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83751",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-13T12:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "VfL Osnabrück",
+    "visitante": "FC St. Pauli",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83267",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-13T14:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "1. FSV Mainz 05",
+    "visitante": "SC Freiburg",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83266",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-13T16:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "TSG Hoffenheim",
+    "visitante": "FC Bayern München",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83271",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-13T18:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "SV Werder Bremen",
+    "visitante": "Bayer 04 Leverkusen",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83760",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-18T17:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "1. FC Nürnberg",
+    "visitante": "VfL Osnabrück",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83766",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-18T17:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Energie Cottbus",
+    "visitante": "Holstein Kiel",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83273",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-18T19:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "FC Bayern München",
+    "visitante": "SV Werder Bremen",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83752",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-19T12:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "VfL Wolfsburg",
+    "visitante": "DSC Arminia Bielefeld",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83753",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-19T12:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "FC St. Pauli",
+    "visitante": "Hertha BSC",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83765",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-19T12:00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Karlsruher SC",
+    "visitante": "Dynamo Dresden",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83275",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-19T14:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Bayer 04 Leverkusen",
+    "visitante": "Eintracht Frankfurt",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83277",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-19T14:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "FC Augsburg",
+    "visitante": "SC Paderborn 07",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83278",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-19T14:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "1. FSV Mainz 05",
+    "visitante": "1. FC Köln",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83281",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-19T14:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "SV 07 Elversberg",
+    "visitante": "Hamburger SV",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83274",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-19T17:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "RB Leipzig",
+    "visitante": "Borussia Dortmund",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83762",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-19T19:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "VfL Bochum",
+    "visitante": "1. FC Magdeburg",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83755",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-20T12:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "1. FC Heidenheim 1846",
+    "visitante": "Eintracht Braunschweig",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83756",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-20T12:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "Hannover 96",
+    "visitante": "1. FC Kaiserslautern",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83757",
+    "deporte": "futbol",
+    "liga": "2. Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-20T12:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "SV Darmstadt 98",
+    "visitante": "SpVgg Greuther Fürth",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83276",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-20T14:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "SC Freiburg",
+    "visitante": "VfB Stuttgart",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83279",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-20T16:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "1. FC Union Berlin",
+    "visitante": "TSG Hoffenheim",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
+  },
+  {
+    "event_id": "oldb_83280",
+    "deporte": "futbol",
+    "liga": "Bundesliga (Alemania)",
+    "fecha_utc": "2026-12-20T18:30:00Z",
+    "estado": "proximo",
+    "detalle_estado": "Programado",
+    "local": "FC Schalke 04",
+    "visitante": "Borussia Mönchengladbach",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-27T19:22:42Z"
   }
 ]
