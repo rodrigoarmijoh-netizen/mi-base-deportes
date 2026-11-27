@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Base de Datos Deportiva & Cuotas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Scrollbar sutil para pestañas en móvil */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen font-sans antialiased">
+
+  <!-- Barra superior -->
+  <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur sticky top-0 z-20">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+      <div>
+        <div class="flex items-center gap-2.5">
+          <span class="inline-block w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          <h1 class="text-xl font-bold tracking-tight text-white">OpenSports Odds DB</h1>
+        </div>
+        <p id="last-updated" class="text-xs text-slate-400 mt-0.5">Cargando estado de la base de datos...</p>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2 text-xs">
+        <a id="btn-json" href="data/futbol/proximos.json" target="_blank"
+           class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition">
+          JSON API
+        </a>
+        <a id="btn-csv" href="data/futbol/proximos.csv" target="_blank"
+           class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition">
+          CSV
+        </a>
+        <a href="data/deportes.db" download
+           class="px-3 py-1.5 rounded-lg bg-emerald-600/20 hover:bg-emerald-600/30 text-emerald-300 border border-emerald-700/50 transition font-medium">
+          Descargar SQLite (.db)
+        </a>
+      </div>
+    </div>
+
+    <!-- Pestañas de deportes -->
+    <div class="max-w-6xl mx-auto px-4">
+      <nav id="sport-tabs" class="flex gap-2 overflow-x-auto no-scrollbar pb-3"></nav>
+    </div>
+  </header>
+
+  <!-- Contenido principal -->
+  <main class="max-w-6xl mx-auto px-4 py-6">
+    <!-- Controles y filtros -->
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-4 mb-6 flex flex-col md:flex-row gap-3 items-stretch md:items-center justify-between">
+      <!-- Selector Próximos vs Resultados -->
+      <div class="inline-flex rounded-lg bg-slate-950 p-1 border border-slate-800 self-start">
+        <button id="mode-proximos" onclick="cambiarModo('proximos')"
+                class="px-4 py-1.5 rounded-md text-sm font-medium bg-emerald-600 text-white transition">
+          Próximos y En Vivo
+        </button>
+        <button id="mode-resultados" onclick="cambiarModo('resultados')"
+                class="px-4 py-1.5 rounded-md text-sm font-medium text-slate-400 hover:text-white transition">
+          Resultados
+        </button>
+      </div>
+
+      <!-- Filtros de liga, búsqueda y cuotas -->
+      <div class="flex flex-col sm:flex-row gap-2.5 flex-1 md:justify-end">
+        <select id="league-filter" onchange="renderizarPartidos()"
+                class="bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:border-emerald-500">
+          <option value="">Todas las ligas</option>
+        </select>
+
+        <input id="search-input" type="text" oninput="renderizarPartidos()"
+               placeholder="Buscar equipo o jugador..."
+               class="bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-slate-200 placeholder-slate-500 focus:outline-none focus:border-emerald-500" />
+
+        <label class="inline-flex items-center gap-2 text-xs text-slate-300 bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 cursor-pointer select-none">
+          <input id="only-odds" type="checkbox" onchange="renderizarPartidos()" class="accent-emerald-500 rounded" />
+          Solo con cuotas
+        </label>
+      </div>
+    </div>
+
+    <!-- Contador de resultados -->
+    <div class="flex items-center justify-between mb-3 text-xs text-slate-400">
+      <span id="results-count">0 eventos</span>
+      <span>Hora local de tu navegador</span>
+    </div>
+
+    <!-- Lista de partidos -->
+    <div id="matches-container" class="space-y-3"></div>
+  </main>
+
+  <script>
+    const NOMBRES_DEPORTES = {
+      futbol: "Fútbol",
+      baloncesto: "Baloncesto",
+      tenis: "Tenis",
+      mma: "MMA / UFC",
+      futbol_americano: "Fútbol Americano",
+      beisbol: "Béisbol",
+      hockey: "Hockey"
+    };
+
+    let estadoApp = {
+      deporteActual: "futbol",
+      modo: "proximos", // 'proximos' | 'resultados'
+      anioDatos: new Date().getUTCFullYear().toString(),
+      resumen: null,
+      partidos: []
+    };
+
+    function formatoCuota(val) {
+      if (val === "" || val === null || val === undefined || isNaN(Number(val))) return "-";
+      return Number(val).toFixed(2);
+    }
+
+    function formatoFechaLocal(isoStr) {
+      if (!isoStr) return "";
+      const fecha = new Date(isoStr);
+      if (isNaN(fecha.getTime())) return isoStr;
+      return fecha.toLocaleString(undefined, {
+        weekday: "short",
+        day: "2-digit",
+        month: "short",
+        hour: "2-digit",
+        minute: "2-digit"
+      });
+    }
+
+    // Parser CSV compatible con campos JSON entrecomillados
+    function parsearCSV(texto) {
+      const filas = [];
+      let fila = [];
+      let campo = "";
+      let enComillas = false;
+
+      for (let i = 0; i < texto.length; i++) {
+        const c = texto[i];
+        const sig = texto[i + 1];
+
+        if (enComillas) {
+          if (c === '"' && sig === '"') {
+            campo += '"';
+            i++;
+          } else if (c === '"') {
+            enComillas = false;
+          } else {
+            campo += c;
+          }
+        } else {
+          if (c === '"') {
+            enComillas = true;
+          } else if (c === ",") {
+            fila.push(campo);
+            campo = "";
+          } else if (c === "\r" && sig === "\n") {
+            fila.push(campo);
+            filas.push(fila);
+            fila = [];
+            campo = "";
+            i++;
+          } else if (c === "\n" || c === "\r") {
+            fila.push(campo);
+            filas.push(fila);
+            fila = [];
+            campo = "";
+          } else {
+            campo += c;
+          }
+        }
+      }
+      if (campo.length > 0 || fila.length > 0) {
+        fila.push(campo);
+        filas.push(fila);
+      }
+
+      if (filas.length < 2) return [];
+      const cabeceras = filas[0];
+      return filas.slice(1).filter(r => r.length === cabeceras.length).map(r => {
+        const obj = {};
+        cabeceras.forEach((h, idx) => { obj[h] = r[idx]; });
+        try {
+          obj.cuotas_casas = obj.cuotas_casas ? JSON.parse(obj.cuotas_casas) : [];
+        } catch {
+          obj.cuotas_casas = [];
+        }
+        return obj;
+      });
+    }
+
+    async function inicializar() {
+      try {
+        const resp = await fetch(`data/resumen.json?t=${Date.now()}`);
+        if (!resp.ok) throw new Error("No se encontró data/resumen.json");
+        estadoApp.resumen = await resp.json();
+
+        if (estadoApp.resumen.actualizado_utc) {
+          estadoApp.anioDatos = estadoApp.resumen.actualizado_utc.slice(0, 4);
+          document.getElementById("last-updated").textContent =
+            `Última actualización: ${formatoFechaLocal(estadoApp.resumen.actualizado_utc)}`;
+        }
+
+        const deportesDisponibles = Object.keys(estadoApp.resumen.deportes || {});
+        if (deportesDisponibles.length > 0 && !deportesDisponibles.includes(estadoApp.deporteActual)) {
+          estadoApp.deporteActual = deportesDisponibles[0];
+        }
+
+        renderizarTabs(deportesDisponibles);
+        await cargarDatosDeporte();
+      } catch (err) {
+        document.getElementById("last-updated").textContent = "Sin datos generados todavía";
+        document.getElementById("matches-container").innerHTML = `
+          <div class="bg-slate-900 border border-amber-700/50 rounded-xl p-6 text-center">
+            <p class="text-amber-300 font-semibold mb-1">Aún no se han generado archivos en <code>data/</code></p>
+            <p class="text-sm text-slate-400">Ve a la pestaña <strong>Actions</strong> de tu repositorio en GitHub y ejecuta manualmente el flujo <em>Actualizar Base de Datos Deportiva</em> por primera vez.</p>
+          </div>`;
+      }
+    }
+
+    function renderizarTabs(deportes) {
+      const nav = document.getElementById("sport-tabs");
+      nav.innerHTML = deportes.map(dep => {
+        const activo = dep === estadoApp.deporteActual;
+        const info = estadoApp.resumen?.deportes?.[dep] || {};
+        const count = estadoApp.modo === "proximos"
+          ? (info.proximos_y_en_vivo ?? 0)
+          : (info.resultados_guardados ?? 0);
+
+        return `
+          <button onclick="seleccionarDeporte('${dep}')"
+            class="px-3.5 py-2 rounded-lg text-sm font-medium whitespace-nowrap flex items-center gap-2 transition ${
+              activo
+                ? "bg-slate-800 text-emerald-400 border border-emerald-500/40"
+                : "text-slate-400 hover:text-slate-200 hover:bg-slate-800/50 border border-transparent"
+            }">
+            <span>${NOMBRES_DEPORTES[dep] || dep}</span>
+            <span class="text-xs px-1.5 py-0.5 rounded bg-slate-950 text-slate-300">${count}</span>
+          </button>`;
+      }).join("");
+    }
+
+    async function seleccionarDeporte(dep) {
+      estadoApp.deporteActual = dep;
+      renderizarTabs(Object.keys(estadoApp.resumen?.deportes || {}));
+      await cargarDatosDeporte();
+    }
+
+    async function cambiarModo(nuevoModo) {
+      estadoApp.modo = nuevoModo;
+      const btnProx = document.getElementById("mode-proximos");
+      const btnRes = document.getElementById("mode-resultados");
+
+      if (nuevoModo === "proximos") {
+        btnProx.className = "px-4 py-1.5 rounded-md text-sm font-medium bg-emerald-600 text-white transition";
+        btnRes.className = "px-4 py-1.5 rounded-md text-sm font-medium text-slate-400 hover:text-white transition";
+      } else {
+        btnRes.className = "px-4 py-1.5 rounded-md text-sm font-medium bg-emerald-600 text-white transition";
+        btnProx.className = "px-4 py-1.5 rounded-md text-sm font-medium text-slate-400 hover:text-white transition";
+      }
+
+      renderizarTabs(Object.keys(estadoApp.resumen?.deportes || {}));
+      await cargarDatosDeporte();
+    }
+
+    async function cargarDatosDeporte() {
+      const dep = estadoApp.deporteActual;
+      const container = document.getElementById("matches-container");
+      container.innerHTML = `<div class="text-center py-12 text-slate-400 text-sm">Cargando eventos...</div>`;
+
+      // Actualizar enlaces directos de descarga
+      document.getElementById("btn-json").href = `data/${dep}/proximos.json`;
+      document.getElementById("btn-csv").href = estadoApp.modo === "proximos"
+        ? `data/${dep}/proximos.csv`
+        : `data/${dep}/resultados_${estadoApp.anioDatos}.csv`;
+
+      try {
+        if (estadoApp.modo === "proximos") {
+          const resp = await fetch(`data/${dep}/proximos.json?t=${Date.now()}`);
+          estadoApp.partidos = resp.ok ? await resp.json() : [];
+        } else {
+          const resp = await fetch(`data/${dep}/resultados_${estadoApp.anioDatos}.csv?t=${Date.now()}`);
+          const texto = resp.ok ? await resp.text() : "";
+          estadoApp.partidos = texto ? parsearCSV(texto) : [];
+        }
+      } catch {
+        estadoApp.partidos = [];
+      }
+
+      actualizarSelectorLigas();
+      renderizarPartidos();
+    }
+
+    function actualizarSelectorLigas() {
+      const select = document.getElementById("league-filter");
+      const ligas = [...new Set(estadoApp.partidos.map(p => p.liga).filter(Boolean))].sort();
+      select.innerHTML = `<option value="">Todas las ligas (${ligas.length})</option>` +
+        ligas.map(l => `<option value="${l}">${l}</option>`).join("");
+    }
+
+    function toggleDetalles(id) {
+      const el = document.getElementById(`casas-${id}`);
+      if (el) el.classList.toggle("hidden");
+    }
+
+    function renderizarPartidos() {
+      const ligaFiltro = document.getElementById("league-filter").value;
+      const textoFiltro = document.getElementById("search-input").value.trim().toLowerCase();
+      const soloCuotas = document.getElementById("only-odds").checked;
+
+      const filtrados = estadoApp.partidos.filter(p => {
+        if (ligaFiltro && p.liga !== ligaFiltro) return false;
+        if (textoFiltro) {
+          const matchTexto = `${p.local} ${p.visitante} ${p.liga}`.toLowerCase();
+          if (!matchTexto.includes(textoFiltro)) return false;
+        }
+        if (soloCuotas) {
+          const tieneCuota = p.mejor_cuota_local !== "" || p.mejor_cuota_visitante !== "";
+          if (!tieneCuota) return false;
+        }
+        return true;
+      });
+
+      document.getElementById("results-count").textContent = `${filtrados.length} eventos mostrados`;
+      const container = document.getElementById("matches-container");
+
+      if (filtrados.length === 0) {
+        container.innerHTML = `
+          <div class="bg-slate-900 border border-slate-800 rounded-xl p-8 text-center text-slate-400 text-sm">
+            No hay partidos que coincidan con los filtros seleccionados.
+          </div>`;
+        return;
+      }
+
+      container.innerHTML = filtrados.map(p => {
+        const esVivo = p.estado === "en_vivo";
+        const esFin = p.estado === "finalizado";
+        const casas = Array.isArray(p.cuotas_casas) ? p.cuotas_casas : [];
+
+        const badgeEstado = esVivo
+          ? `<span class="px-2 py-0.5 rounded text-xs font-semibold bg-rose-500/20 text-rose-400 border border-rose-500/40 animate-pulse">EN VIVO · ${p.detalle_estado || ""}</span>`
+          : esFin
+            ? `<span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-800 text-slate-300">${p.detalle_estado || "Finalizado"}</span>`
+            : `<span class="text-xs text-slate-400">${formatoFechaLocal(p.fecha_utc)}</span>`;
+
+        const mostrarMarcador = esVivo || esFin;
+
+        return `
+          <article class="bg-slate-900 border border-slate-800 hover:border-slate-700 rounded-xl p-4 transition">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-slate-800/80">
+              <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">${p.liga}</span>
+              ${badgeEstado}
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-center">
+              <!-- Equipos y marcadores -->
+              <div class="lg:col-span-6 space-y-2">
+                <div class="flex items-center justify-between gap-3">
+                  <span class="font-semibold text-slate-100 text-base">${p.local}</span>
+                  ${mostrarMarcador ? `<span class="font-mono text-lg font-bold text-white px-2.5 py-0.5 rounded bg-slate-950 border border-slate-800">${p.marcador_local || "0"}</span>` : ""}
+                </div>
+                <div class="flex items-center justify-between gap-3">
+                  <span class="font-semibold text-slate-100 text-base">${p.visitante}</span>
+                  ${mostrarMarcador ? `<span class="font-mono text-lg font-bold text-white px-2.5 py-0.5 rounded bg-slate-950 border border-slate-800">${p.marcador_visitante || "0"}</span>` : ""}
+                </div>
+              </div>
+
+              <!-- Mejores cuotas -->
+              <div class="lg:col-span-6 grid grid-cols-4 gap-2 text-center">
+                <div class="bg-slate-950 border border-slate-800 rounded-lg p-2">
+                  <div class="text-[11px] text-slate-400 mb-0.5">1 (Local)</div>
+                  <div class="font-mono font-bold text-sm ${p.mejor_cuota_local ? "text-emerald-400" : "text-slate-600"}">
+                    ${formatoCuota(p.mejor_cuota_local)}
+                  </div>
+                </div>
+
+                <div class="bg-slate-950 border border-slate-800 rounded-lg p-2">
+                  <div class="text-[11px] text-slate-400 mb-0.5">X (Empate)</div>
+                  <div class="font-mono font-bold text-sm ${p.mejor_cuota_empate ? "text-emerald-400" : "text-slate-600"}">
+                    ${formatoCuota(p.mejor_cuota_empate)}
+                  </div>
+                </div>
+
+                <div class="bg-slate-950 border border-slate-800 rounded-lg p-2">
+                  <div class="text-[11px] text-slate-400 mb-0.5">2 (Visita)</div>
+                  <div class="font-mono font-bold text-sm ${p.mejor_cuota_visitante ? "text-emerald-400" : "text-slate-600"}">
+                    ${formatoCuota(p.mejor_cuota_visitante)}
+                  </div>
+                </div>
+
+                <div class="bg-slate-950 border border-slate-800 rounded-lg p-2">
+                  <div class="text-[11px] text-slate-400 mb-0.5">Totales</div>
+                  <div class="font-mono font-semibold text-sm ${p.linea_totales ? "text-sky-400" : "text-slate-600"}">
+                    ${p.linea_totales !== "" && p.linea_totales !== null ? p.linea_totales : "-"}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Desplegable comparativa por casa de apuestas -->
+            ${casas.length > 0 ? `
+              <div class="mt-3 pt-2.5 border-t border-slate-800/60 flex justify-between items-center">
+                <span class="text-xs text-slate-500">${casas.length} ${casas.length === 1 ? "casa disponible" : "casas disponibles"}</span>
+                <button onclick="toggleDetalles('${p.event_id}')" class="text-xs text-emerald-400 hover:text-emerald-300 font-medium">
+                  Comparar casas ▾
+                </button>
+              </div>
+              <div id="casas-${p.event_id}" class="hidden mt-3 overflow-x-auto">
+                <table class="w-full text-xs text-left border-collapse">
+                  <thead>
+                    <tr class="text-slate-400 border-b border-slate-800">
+                      <th class="py-1.5 pr-3">Casa de apuestas</th>
+                      <th class="py-1.5 px-2 text-center">1</th>
+                      <th class="py-1.5 px-2 text-center">X</th>
+                      <th class="py-1.5 px-2 text-center">2</th>
+                      <th class="py-1.5 pl-2 text-center">Línea O/U</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-800/50 font-mono">
+                    ${casas.map(c => `
+                      <tr class="hover:bg-slate-800/30">
+                        <td class="py-1.5 pr-3 font-sans font-medium text-slate-200">${c.casa}</td>
+                        <td class="py-1.5 px-2 text-center ${c.local == p.mejor_cuota_local ? "text-emerald-400 font-bold" : "text-slate-300"}">${formatoCuota(c.local)}</td>
+                        <td class="py-1.5 px-2 text-center ${c.empate == p.mejor_cuota_empate ? "text-emerald-400 font-bold" : "text-slate-300"}">${formatoCuota(c.empate)}</td>
+                        <td class="py-1.5 px-2 text-center ${c.visitante == p.mejor_cuota_visitante ? "text-emerald-400 font-bold" : "text-slate-300"}">${formatoCuota(c.visitante)}</td>
+                        <td class="py-1.5 pl-2 text-center text-slate-400">${c.totales ?? "-"}</td>
+                      </tr>
+                    `).join("")}
+                  </tbody>
+                </table>
+              </div>
+            ` : ""}
+          </article>`;
+      }).join("");
+    }
+
+    inicializar();
+  </script>
+</body>
+</html>
