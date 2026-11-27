@@ -329,4 +329,268 @@
       const anioReciente = estadoApp.temporadasDisponibles[0] || "2026";
       document.getElementById("btn-json").href = `data/${dep}/proximos.json`;
 
-      if (estadoApp.
+      if (estadoApp.modo === "proximos") {
+        document.getElementById("btn-csv").href = `data/${dep}/proximos.csv`;
+        document.getElementById("btn-csv").textContent = "CSV";
+        try {
+          const resp = await fetch(`data/${dep}/proximos.json?t=${Date.now()}`);
+          estadoApp.partidos = resp.ok ? await resp.json() : [];
+        } catch {
+          estadoApp.partidos = [];
+        }
+      } else {
+        const anioDescarga = estadoApp.anioSeleccionado === "todas" ? anioReciente : estadoApp.anioSeleccionado;
+        document.getElementById("btn-csv").href = `data/${dep}/resultados_${anioDescarga}.csv`;
+        document.getElementById("btn-csv").textContent = `CSV (${anioDescarga})`;
+
+        const aniosACargar = estadoApp.anioSeleccionado === "todas"
+          ? estadoApp.temporadasDisponibles
+          : [estadoApp.anioSeleccionado];
+
+        const resultadosPorAnio = await Promise.all(aniosACargar.map(a => cargarCSVAnio(dep, a)));
+        const mapaUnicos = new Map();
+        resultadosPorAnio.flat().forEach(p => {
+          if (p && p.event_id) mapaUnicos.set(p.event_id, p);
+        });
+
+        estadoApp.partidos = Array.from(mapaUnicos.values()).sort((a, b) =>
+          (b.fecha_utc || "").localeCompare(a.fecha_utc || "")
+        );
+      }
+
+      actualizarSelectorLigas();
+      renderizarPartidos();
+    }
+
+    function actualizarSelectorLigas() {
+      const select = document.getElementById("league-filter");
+      const ligas = [...new Set(estadoApp.partidos.map(p => p.liga).filter(Boolean))].sort();
+      select.innerHTML = `<option value="">Todas las ligas (${ligas.length})</option>` +
+        ligas.map(l => `<option value="${l}">${l}</option>`).join("");
+    }
+
+    function toggleDetalles(id) {
+      const el = document.getElementById(`casas-${id}`);
+      if (el) el.classList.toggle("hidden");
+    }
+
+    function toggleColapsarLiga(liga) {
+      if (estadoApp.ligasColapsadas.has(liga)) {
+        estadoApp.ligasColapsadas.delete(liga);
+      } else {
+        estadoApp.ligasColapsadas.add(liga);
+      }
+      renderizarPartidos();
+    }
+
+    function expandirTodosLiga(liga) {
+      estadoApp.ligasExpandidas.add(liga);
+      renderizarPartidos();
+    }
+
+    function renderizarTarjetaPartido(p, mostrarNombreLiga) {
+      const esVivo = p.estado === "en_vivo";
+      const esFin = p.estado === "finalizado";
+      const casas = Array.isArray(p.cuotas_casas) ? p.cuotas_casas : [];
+
+      const badgeEstado = esVivo
+        ? `<span class="px-2 py-0.5 rounded text-xs font-semibold bg-rose-500/20 text-rose-400 border border-rose-500/40 animate-pulse">EN VIVO · ${p.detalle_estado || ""}</span>`
+        : esFin
+          ? `<span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-800 text-slate-300">${formatoFechaLocal(p.fecha_utc)} · ${p.detalle_estado || "Finalizado"}</span>`
+          : `<span class="text-xs text-slate-400">${formatoFechaLocal(p.fecha_utc)}</span>`;
+
+      const mostrarMarcador = esVivo || esFin;
+
+      return `
+        <article class="bg-slate-900 border border-slate-800 hover:border-slate-700 rounded-xl p-4 transition">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3 border-b border-slate-800/80">
+            ${mostrarNombreLiga
+              ? `<span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">${p.liga}</span>`
+              : `<span class="text-[11px] font-mono text-slate-500">ID #${p.event_id}</span>`}
+            ${badgeEstado}
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-center">
+            <!-- Equipos / Participantes y marcadores -->
+            <div class="lg:col-span-6 space-y-2">
+              <div class="flex items-center justify-between gap-3">
+                <span class="font-semibold text-slate-100 text-base">${p.local}</span>
+                ${mostrarMarcador ? `<span class="font-mono text-lg font-bold text-white px-2.5 py-0.5 rounded bg-slate-950 border border-slate-800">${p.marcador_local !== "" ? p.marcador_local : "0"}</span>` : ""}
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <span class="font-semibold text-slate-100 text-base">${p.visitante}</span>
+                ${mostrarMarcador ? `<span class="font-mono text-lg font-bold text-white px-2.5 py-0.5 rounded bg-slate-950 border border-slate-800">${p.marcador_visitante !== "" ? p.marcador_visitante : "0"}</span>` : ""}
+              </div>
+            </div>
+
+            <!-- Mejores cuotas -->
+            <div class="lg:col-span-6 grid grid-cols-4 gap-2 text-center">
+              <div class="bg-slate-950 border border-slate-800 rounded-lg p-2">
+                <div class="text-[11px] text-slate-400 mb-0.5">1 (Local)</div>
+                <div class="font-mono font-bold text-sm ${p.mejor_cuota_local ? "text-emerald-400" : "text-slate-600"}">
+                  ${formatoCuota(p.mejor_cuota_local)}
+                </div>
+              </div>
+
+              <div class="bg-slate-950 border border-slate-800 rounded-lg p-2">
+                <div class="text-[11px] text-slate-400 mb-0.5">X (Empate)</div>
+                <div class="font-mono font-bold text-sm ${p.mejor_cuota_empate ? "text-emerald-400" : "text-slate-600"}">
+                  ${formatoCuota(p.mejor_cuota_empate)}
+                </div>
+              </div>
+
+              <div class="bg-slate-950 border border-slate-800 rounded-lg p-2">
+                <div class="text-[11px] text-slate-400 mb-0.5">2 (Visita)</div>
+                <div class="font-mono font-bold text-sm ${p.mejor_cuota_visitante ? "text-emerald-400" : "text-slate-600"}">
+                  ${formatoCuota(p.mejor_cuota_visitante)}
+                </div>
+              </div>
+
+              <div class="bg-slate-950 border border-slate-800 rounded-lg p-2">
+                <div class="text-[11px] text-slate-400 mb-0.5">Totales</div>
+                <div class="font-mono font-semibold text-sm ${p.linea_totales ? "text-sky-400" : "text-slate-600"}">
+                  ${p.linea_totales !== "" && p.linea_totales !== null ? p.linea_totales : "-"}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Desplegable comparativa por casa -->
+          ${casas.length > 0 ? `
+            <div class="mt-3 pt-2.5 border-t border-slate-800/60 flex justify-between items-center">
+              <span class="text-xs text-slate-500">${casas.length} ${casas.length === 1 ? "casa disponible" : "casas disponibles"}</span>
+              <button onclick="toggleDetalles('${p.event_id}')" class="text-xs text-emerald-400 hover:text-emerald-300 font-medium">
+                Comparar casas ▾
+              </button>
+            </div>
+            <div id="casas-${p.event_id}" class="hidden mt-3 overflow-x-auto">
+              <table class="w-full text-xs text-left border-collapse">
+                <thead>
+                  <tr class="text-slate-400 border-b border-slate-800">
+                    <th class="py-1.5 pr-3">Casa de apuestas</th>
+                    <th class="py-1.5 px-2 text-center">1</th>
+                    <th class="py-1.5 px-2 text-center">X</th>
+                    <th class="py-1.5 px-2 text-center">2</th>
+                    <th class="py-1.5 pl-2 text-center">Línea O/U</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-800/50 font-mono">
+                  ${casas.map(c => `
+                    <tr class="hover:bg-slate-800/30">
+                      <td class="py-1.5 pr-3 font-sans font-medium text-slate-200">${c.casa}</td>
+                      <td class="py-1.5 px-2 text-center ${c.local == p.mejor_cuota_local ? "text-emerald-400 font-bold" : "text-slate-300"}">${formatoCuota(c.local)}</td>
+                      <td class="py-1.5 px-2 text-center ${c.empate == p.mejor_cuota_empate ? "text-emerald-400 font-bold" : "text-slate-300"}">${formatoCuota(c.empate)}</td>
+                      <td class="py-1.5 px-2 text-center ${c.visitante == p.mejor_cuota_visitante ? "text-emerald-400 font-bold" : "text-slate-300"}">${formatoCuota(c.visitante)}</td>
+                      <td class="py-1.5 pl-2 text-center text-slate-400">${c.totales ?? "-"}</td>
+                    </tr>
+                  `).join("")}
+                </tbody>
+              </table>
+            </div>
+          ` : ""}
+        </article>`;
+    }
+
+    function renderizarPartidos() {
+      const ligaFiltro = document.getElementById("league-filter").value;
+      const textoFiltro = document.getElementById("search-input").value.trim().toLowerCase();
+      const soloCuotas = document.getElementById("only-odds").checked;
+      const esColectivo = DEPORTES_COLECTIVOS.has(estadoApp.deporteActual);
+
+      const badgeAgrupado = document.getElementById("grouping-badge");
+      if (esColectivo) {
+        badgeAgrupado.classList.remove("hidden");
+      } else {
+        badgeAgrupado.classList.add("hidden");
+      }
+
+      const filtrados = estadoApp.partidos.filter(p => {
+        if (ligaFiltro && p.liga !== ligaFiltro) return false;
+        if (textoFiltro) {
+          const matchTexto = `${p.local} ${p.visitante} ${p.liga}`.toLowerCase();
+          if (!matchTexto.includes(textoFiltro)) return false;
+        }
+        if (soloCuotas) {
+          const tieneCuota = p.mejor_cuota_local !== "" || p.mejor_cuota_visitante !== "";
+          if (!tieneCuota) return false;
+        }
+        return true;
+      });
+
+      const container = document.getElementById("matches-container");
+
+      if (filtrados.length === 0) {
+        document.getElementById("results-count").textContent = "0 eventos encontrados";
+        container.innerHTML = `
+          <div class="bg-slate-900 border border-slate-800 rounded-xl p-8 text-center text-slate-400 text-sm">
+            No hay partidos que coincidan con los filtros seleccionados.
+          </div>`;
+        return;
+      }
+
+      // VISTA AGRUPADA POR LIGA PARA DEPORTES COLECTIVOS
+      if (esColectivo) {
+        const grupos = new Map();
+        filtrados.forEach(p => {
+          const nombreLiga = p.liga || "Otras competiciones";
+          if (!grupos.has(nombreLiga)) grupos.set(nombreLiga, []);
+          grupos.get(nombreLiga).push(p);
+        });
+
+        const ligasOrdenadas = Array.from(grupos.keys()).sort((a, b) => a.localeCompare(b, "es"));
+        document.getElementById("results-count").textContent =
+          `${filtrados.length} eventos en ${ligasOrdenadas.length} ${ligasOrdenadas.length === 1 ? "liga" : "ligas"}`;
+
+        container.innerHTML = ligasOrdenadas.map(liga => {
+          const partidosLiga = grupos.get(liga);
+          const colapsada = estadoApp.ligasColapsadas.has(liga);
+          const expandida = estadoApp.ligasExpandidas.has(liga) || Boolean(ligaFiltro) || Boolean(textoFiltro);
+          const limiteInicial = 15;
+          const visibles = expandida ? partidosLiga : partidosLiga.slice(0, limiteInicial);
+          const restantes = partidosLiga.length - visibles.length;
+          const ligaEscapada = liga.replace(/'/g, "\\'");
+
+          return `
+            <section class="border border-slate-800/90 rounded-2xl bg-slate-900/40 overflow-hidden">
+              <!-- Cabecera de Liga -->
+              <button onclick="toggleColapsarLiga('${ligaEscapada}')"
+                class="w-full px-4 py-3.5 bg-slate-900 hover:bg-slate-800/80 border-b border-slate-800 flex items-center justify-between gap-3 text-left transition">
+                <div class="flex items-center gap-3">
+                  <span class="w-1.5 h-5 rounded-full bg-emerald-500"></span>
+                  <h2 class="text-sm sm:text-base font-bold uppercase tracking-wide text-white">${liga}</h2>
+                  <span class="text-xs font-mono px-2 py-0.5 rounded-full bg-slate-950 text-emerald-400 border border-slate-800">
+                    ${partidosLiga.length} ${partidosLiga.length === 1 ? "partido" : "partidos"}
+                  </span>
+                </div>
+                <span class="text-xs text-slate-400 font-medium">
+                  ${colapsada ? "Mostrar ▸" : "Ocultar ▾"}
+                </span>
+              </button>
+
+              <!-- Lista de partidos de esta liga -->
+              <div class="${colapsada ? "hidden" : "p-3 sm:p-4 space-y-3"}">
+                ${visibles.map(p => renderizarTarjetaPartido(p, false)).join("")}
+
+                ${restantes > 0 ? `
+                  <div class="pt-1 text-center">
+                    <button onclick="expandirTodosLiga('${ligaEscapada}')"
+                      class="px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-medium text-emerald-300 border border-slate-700 transition">
+                      Mostrar los ${restantes} partidos restantes de ${liga}
+                    </button>
+                  </div>
+                ` : ""}
+              </div>
+            </section>`;
+        }).join("");
+      } else {
+        // VISTA INDIVIDUAL POR TORNEO / EVENTO PARA TENIS Y MMA
+        document.getElementById("results-count").textContent = `${filtrados.length} eventos mostrados`;
+        const visibles = filtrados.slice(0, 250);
+        container.innerHTML = `<div class="space-y-3">${visibles.map(p => renderizarTarjetaPartido(p, true)).join("")}</div>`;
+      }
+    }
+
+    inicializar();
+  </script>
+</body>
+</html>
