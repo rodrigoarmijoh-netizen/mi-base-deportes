@@ -5,7 +5,7 @@
     "liga": "NHL",
     "fecha_utc": "2026-11-27T18:00Z",
     "estado": "en_vivo",
-    "detalle_estado": "19:27 - 1st",
+    "detalle_estado": "13:29 - 1st",
     "local": "Boston Bruins",
     "visitante": "Toronto Maple Leafs",
     "marcador_local": "0",
@@ -17,13 +17,20 @@
         "empate": null,
         "visitante": 2.3,
         "totales": 6.5
+      },
+      {
+        "casa": "DraftKings - Live Odds",
+        "local": 1.69,
+        "empate": null,
+        "visitante": 2.14,
+        "totales": 6.5
       }
     ],
-    "mejor_cuota_local": 1.645,
+    "mejor_cuota_local": 1.69,
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.3,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892796",
@@ -31,7 +38,7 @@
     "liga": "NHL",
     "fecha_utc": "2026-11-27T18:00Z",
     "estado": "en_vivo",
-    "detalle_estado": "19:45 - 1st",
+    "detalle_estado": "12:04 - 1st",
     "local": "New Jersey Devils",
     "visitante": "Calgary Flames",
     "marcador_local": "0",
@@ -43,13 +50,20 @@
         "empate": null,
         "visitante": 2.95,
         "totales": 6.5
+      },
+      {
+        "casa": "DraftKings - Live Odds",
+        "local": 1.435,
+        "empate": null,
+        "visitante": 2.75,
+        "totales": 5.5
       }
     ],
-    "mejor_cuota_local": 1.42,
+    "mejor_cuota_local": 1.435,
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.95,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892797",
@@ -57,10 +71,10 @@
     "liga": "NHL",
     "fecha_utc": "2026-11-27T18:00Z",
     "estado": "en_vivo",
-    "detalle_estado": "20:00 - 1st",
+    "detalle_estado": "13:00 - 1st",
     "local": "Nashville Predators",
     "visitante": "Utah Mammoth",
-    "marcador_local": "0",
+    "marcador_local": "1",
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
@@ -69,13 +83,20 @@
         "empate": null,
         "visitante": 1.847,
         "totales": 6.5
+      },
+      {
+        "casa": "DraftKings - Live Odds",
+        "local": 1.532,
+        "empate": null,
+        "visitante": 2.45,
+        "totales": 7.5
       }
     ],
     "mejor_cuota_local": 1.98,
     "mejor_cuota_empate": "",
-    "mejor_cuota_visitante": 1.847,
+    "mejor_cuota_visitante": 2.45,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892798",
@@ -101,7 +122,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 1.769,
     "linea_totales": 5.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892799",
@@ -127,7 +148,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.2,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892800",
@@ -153,7 +174,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 3.0,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892801",
@@ -179,7 +200,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 1.87,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892802",
@@ -205,7 +226,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.1,
     "linea_totales": 5.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892803",
@@ -231,7 +252,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.05,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892804",
@@ -257,7 +278,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 1.87,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892805",
@@ -283,7 +304,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 1.459,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892806",
@@ -309,7 +330,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 1.571,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892807",
@@ -335,7 +356,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.05,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892808",
@@ -361,7 +382,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.14,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892809",
@@ -387,7 +408,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.8,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892810",
@@ -413,7 +434,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.02,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892811",
@@ -439,7 +460,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 1.952,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892812",
@@ -465,7 +486,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 1.926,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892813",
@@ -491,7 +512,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.6,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892814",
@@ -517,7 +538,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.54,
     "linea_totales": 5.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892815",
@@ -543,7 +564,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.02,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892816",
@@ -569,7 +590,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.95,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892817",
@@ -595,7 +616,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 1.926,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892818",
@@ -621,7 +642,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 1.847,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892819",
@@ -647,7 +668,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.36,
     "linea_totales": 5.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892820",
@@ -673,7 +694,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 3.25,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892821",
@@ -699,7 +720,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.2,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892822",
@@ -725,7 +746,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 1.588,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892823",
@@ -743,7 +764,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892824",
@@ -761,7 +782,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892825",
@@ -779,7 +800,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892826",
@@ -797,7 +818,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892827",
@@ -815,7 +836,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892828",
@@ -833,7 +854,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892829",
@@ -851,7 +872,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892830",
@@ -869,7 +890,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:09:17Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892831",
@@ -887,7 +908,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:09:18Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892833",
@@ -905,7 +926,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:09:18Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892834",
@@ -923,7 +944,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:09:18Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892832",
@@ -941,7 +962,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:09:18Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892835",
@@ -959,7 +980,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:09:18Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892836",
@@ -977,7 +998,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:09:18Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892837",
@@ -995,7 +1016,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:09:18Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892838",
@@ -1013,7 +1034,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:09:18Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   },
   {
     "event_id": "401892839",
@@ -1031,6 +1052,348 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:09:18Z"
+    "actualizado_utc": "2026-11-27T18:19:15Z"
+  },
+  {
+    "event_id": "401892840",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-03T00:30Z",
+    "estado": "proximo",
+    "detalle_estado": "12/2 - 7:30 PM EST",
+    "local": "Montreal Canadiens",
+    "visitante": "Tampa Bay Lightning",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:19:15Z"
+  },
+  {
+    "event_id": "401892841",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-03T01:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/2 - 8:00 PM EST",
+    "local": "St. Louis Blues",
+    "visitante": "Pittsburgh Penguins",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:19:15Z"
+  },
+  {
+    "event_id": "401892842",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-03T02:30Z",
+    "estado": "proximo",
+    "detalle_estado": "12/2 - 9:30 PM EST",
+    "local": "Utah Mammoth",
+    "visitante": "Winnipeg Jets",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:19:15Z"
+  },
+  {
+    "event_id": "401892843",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-04T00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/3 - 7:00 PM EST",
+    "local": "Toronto Maple Leafs",
+    "visitante": "Florida Panthers",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:19:15Z"
+  },
+  {
+    "event_id": "401892844",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-04T00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/3 - 7:00 PM EST",
+    "local": "Ottawa Senators",
+    "visitante": "New Jersey Devils",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:19:15Z"
+  },
+  {
+    "event_id": "401892845",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-04T00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/3 - 7:00 PM EST",
+    "local": "Detroit Red Wings",
+    "visitante": "Colorado Avalanche",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:19:15Z"
+  },
+  {
+    "event_id": "401892846",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-04T00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/3 - 7:00 PM EST",
+    "local": "New York Rangers",
+    "visitante": "San Jose Sharks",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:19:15Z"
+  },
+  {
+    "event_id": "401892848",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-04T00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/3 - 7:00 PM EST",
+    "local": "Carolina Hurricanes",
+    "visitante": "Columbus Blue Jackets",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:19:15Z"
+  },
+  {
+    "event_id": "401892847",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-04T00:30Z",
+    "estado": "proximo",
+    "detalle_estado": "12/3 - 7:30 PM EST",
+    "local": "Philadelphia Flyers",
+    "visitante": "New York Islanders",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:19:15Z"
+  },
+  {
+    "event_id": "401892849",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-04T01:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/3 - 8:00 PM EST",
+    "local": "Nashville Predators",
+    "visitante": "Chicago Blackhawks",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:19:15Z"
+  },
+  {
+    "event_id": "401892850",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-04T01:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/3 - 8:00 PM EST",
+    "local": "Calgary Flames",
+    "visitante": "Buffalo Sabres",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:19:15Z"
+  },
+  {
+    "event_id": "401892851",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-04T01:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/3 - 8:00 PM EST",
+    "local": "Edmonton Oilers",
+    "visitante": "Washington Capitals",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:19:15Z"
+  },
+  {
+    "event_id": "401892852",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-04T03:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/3 - 10:00 PM EST",
+    "local": "Seattle Kraken",
+    "visitante": "Dallas Stars",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:19:15Z"
+  },
+  {
+    "event_id": "401892853",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-04T03:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/3 - 10:00 PM EST",
+    "local": "Vegas Golden Knights",
+    "visitante": "Utah Mammoth",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:19:15Z"
+  },
+  {
+    "event_id": "401892854",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-04T03:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/3 - 10:00 PM EST",
+    "local": "Los Angeles Kings",
+    "visitante": "Minnesota Wild",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:19:15Z"
+  },
+  {
+    "event_id": "401892855",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-05T00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/4 - 7:00 PM EST",
+    "local": "New York Islanders",
+    "visitante": "San Jose Sharks",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:19:15Z"
+  },
+  {
+    "event_id": "401892856",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-05T01:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/4 - 8:00 PM EST",
+    "local": "St. Louis Blues",
+    "visitante": "Chicago Blackhawks",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:19:15Z"
+  },
+  {
+    "event_id": "401892857",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-05T02:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/4 - 9:00 PM EST",
+    "local": "Vancouver Canucks",
+    "visitante": "Buffalo Sabres",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:19:15Z"
+  },
+  {
+    "event_id": "401892858",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-05T03:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/4 - 10:00 PM EST",
+    "local": "Anaheim Ducks",
+    "visitante": "Seattle Kraken",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:19:15Z"
   }
 ]

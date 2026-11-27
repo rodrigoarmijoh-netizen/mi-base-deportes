@@ -1,33 +1,74 @@
 {
-  "actualizado_utc": "2026-11-27T18:08:49Z",
+  "actualizado_utc": "2026-11-27T18:18:06Z",
+  "ventana_activa_dias": "-15 a +7",
+  "temporadas_cubiertas": [
+    "2024",
+    "2025",
+    "2026"
+  ],
   "deportes": {
     "futbol": {
-      "proximos_y_en_vivo": 81,
-      "resultados_guardados": 0
+      "proximos_y_en_vivo": 79,
+      "resultados_guardados": 0,
+      "por_temporada": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 0
+      }
     },
     "baloncesto": {
-      "proximos_y_en_vivo": 41,
-      "resultados_guardados": 9
+      "proximos_y_en_vivo": 0,
+      "resultados_guardados": 9,
+      "por_temporada": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 9
+      }
     },
     "tenis": {
-      "proximos_y_en_vivo": 10,
-      "resultados_guardados": 32
+      "proximos_y_en_vivo": 0,
+      "resultados_guardados": 32,
+      "por_temporada": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 32
+      }
     },
     "mma": {
-      "proximos_y_en_vivo": 14,
-      "resultados_guardados": 0
+      "proximos_y_en_vivo": 0,
+      "resultados_guardados": 0,
+      "por_temporada": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 0
+      }
     },
     "futbol_americano": {
-      "proximos_y_en_vivo": 12,
-      "resultados_guardados": 4
+      "proximos_y_en_vivo": 0,
+      "resultados_guardados": 4,
+      "por_temporada": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 4
+      }
     },
     "beisbol": {
       "proximos_y_en_vivo": 0,
-      "resultados_guardados": 1
+      "resultados_guardados": 1,
+      "por_temporada": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 1
+      }
     },
     "hockey": {
-      "proximos_y_en_vivo": 45,
-      "resultados_guardados": 14
+      "proximos_y_en_vivo": 64,
+      "resultados_guardados": 101,
+      "por_temporada": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 101
+      }
     }
   }
 }

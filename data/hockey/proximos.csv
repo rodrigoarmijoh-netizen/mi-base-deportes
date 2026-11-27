@@ -1,46 +1,65 @@
 event_id,deporte,liga,fecha_utc,estado,detalle_estado,local,visitante,marcador_local,marcador_visitante,cuotas_casas,mejor_cuota_local,mejor_cuota_empate,mejor_cuota_visitante,linea_totales,actualizado_utc
-401892795,hockey,NHL,2026-11-27T18:00Z,en_vivo,19:27 - 1st,Boston Bruins,Toronto Maple Leafs,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.645, ""empate"": null, ""visitante"": 2.3, ""totales"": 6.5}]",1.645,,2.3,6.5,2026-11-27T18:09:17Z
-401892796,hockey,NHL,2026-11-27T18:00Z,en_vivo,19:45 - 1st,New Jersey Devils,Calgary Flames,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.42, ""empate"": null, ""visitante"": 2.95, ""totales"": 6.5}]",1.42,,2.95,6.5,2026-11-27T18:09:17Z
-401892797,hockey,NHL,2026-11-27T18:00Z,en_vivo,20:00 - 1st,Nashville Predators,Utah Mammoth,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.98, ""empate"": null, ""visitante"": 1.847, ""totales"": 6.5}]",1.98,,1.847,6.5,2026-11-27T18:09:17Z
-401892798,hockey,NHL,2026-11-27T19:00Z,proximo,11/27 - 2:00 PM EST,St. Louis Blues,Dallas Stars,0,0,"[{""casa"": ""DraftKings"", ""local"": 2.1, ""empate"": null, ""visitante"": 1.769, ""totales"": 5.5}]",2.1,,1.769,5.5,2026-11-27T18:09:17Z
-401892799,hockey,NHL,2026-11-27T20:00Z,proximo,11/27 - 3:00 PM EST,Tampa Bay Lightning,Ottawa Senators,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.704, ""empate"": null, ""visitante"": 2.2, ""totales"": 6.5}]",1.704,,2.2,6.5,2026-11-27T18:09:17Z
-401892800,hockey,NHL,2026-11-27T20:00Z,proximo,11/27 - 3:00 PM EST,Philadelphia Flyers,Vancouver Canucks,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.408, ""empate"": null, ""visitante"": 3.0, ""totales"": 6.5}]",1.408,,3.0,6.5,2026-11-27T18:09:17Z
-401892801,hockey,NHL,2026-11-27T20:00Z,proximo,11/27 - 3:00 PM EST,Washington Capitals,Florida Panthers,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.952, ""empate"": null, ""visitante"": 1.87, ""totales"": 6.5}]",1.952,,1.87,6.5,2026-11-27T18:09:17Z
-401892802,hockey,NHL,2026-11-27T20:00Z,proximo,11/27 - 3:00 PM EST,Columbus Blue Jackets,Detroit Red Wings,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.769, ""empate"": null, ""visitante"": 2.1, ""totales"": 5.5}]",1.769,,2.1,5.5,2026-11-27T18:09:17Z
-401892803,hockey,NHL,2026-11-27T21:00Z,proximo,11/27 - 4:00 PM EST,Minnesota Wild,Colorado Avalanche,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.8, ""empate"": null, ""visitante"": 2.05, ""totales"": 6.5}]",1.8,,2.05,6.5,2026-11-27T18:09:17Z
-401892804,hockey,NHL,2026-11-27T21:00Z,proximo,11/27 - 4:00 PM EST,Anaheim Ducks,Los Angeles Kings,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.952, ""empate"": null, ""visitante"": 1.87, ""totales"": 6.5}]",1.952,,1.87,6.5,2026-11-27T18:09:17Z
-401892805,hockey,NHL,2026-11-27T21:00Z,proximo,11/27 - 4:00 PM EST,San Jose Sharks,Vegas Golden Knights,0,0,"[{""casa"": ""DraftKings"", ""local"": 2.8, ""empate"": null, ""visitante"": 1.459, ""totales"": 6.5}]",2.8,,1.459,6.5,2026-11-27T18:09:17Z
-401892806,hockey,NHL,2026-11-27T22:30Z,proximo,11/27 - 5:30 PM EST,Chicago Blackhawks,New York Rangers,0,0,"[{""casa"": ""DraftKings"", ""local"": 2.45, ""empate"": null, ""visitante"": 1.571, ""totales"": 6.5}]",2.45,,1.571,6.5,2026-11-27T18:09:17Z
-401892807,hockey,NHL,2026-11-28T00:30Z,proximo,11/27 - 7:30 PM EST,New York Islanders,Winnipeg Jets,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.8, ""empate"": null, ""visitante"": 2.05, ""totales"": 6.5}]",1.8,,2.05,6.5,2026-11-27T18:09:17Z
-401892808,hockey,NHL,2026-11-28T01:00Z,proximo,11/27 - 8:00 PM EST,Buffalo Sabres,Pittsburgh Penguins,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.741, ""empate"": null, ""visitante"": 2.14, ""totales"": 6.5}]",1.741,,2.14,6.5,2026-11-27T18:09:17Z
-401892809,hockey,NHL,2026-11-28T01:00Z,proximo,11/27 - 8:00 PM EST,Edmonton Oilers,Seattle Kraken,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.459, ""empate"": null, ""visitante"": 2.8, ""totales"": 6.5}]",1.459,,2.8,6.5,2026-11-27T18:09:17Z
-401892810,hockey,NHL,2026-11-28T21:00Z,proximo,11/28 - 4:00 PM EST,Vegas Golden Knights,Montreal Canadiens,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.82, ""empate"": null, ""visitante"": 2.02, ""totales"": 6.5}]",1.82,,2.02,6.5,2026-11-27T18:09:17Z
-401892811,hockey,NHL,2026-11-28T23:00Z,proximo,11/28 - 6:00 PM EST,Florida Panthers,Tampa Bay Lightning,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.87, ""empate"": null, ""visitante"": 1.952, ""totales"": 6.5}]",1.87,,1.952,6.5,2026-11-27T18:09:17Z
-401892812,hockey,NHL,2026-11-29T00:00Z,proximo,11/28 - 7:00 PM EST,Detroit Red Wings,Nashville Predators,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.893, ""empate"": null, ""visitante"": 1.926, ""totales"": 6.5}]",1.893,,1.926,6.5,2026-11-27T18:09:17Z
-401892813,hockey,NHL,2026-11-29T00:00Z,proximo,11/28 - 7:00 PM EST,New Jersey Devils,Winnipeg Jets,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.521, ""empate"": null, ""visitante"": 2.6, ""totales"": 6.5}]",1.521,,2.6,6.5,2026-11-27T18:09:17Z
-401892814,hockey,NHL,2026-11-29T00:00Z,proximo,11/28 - 7:00 PM EST,New York Rangers,Calgary Flames,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.541, ""empate"": null, ""visitante"": 2.54, ""totales"": 5.5}]",1.541,,2.54,5.5,2026-11-27T18:09:17Z
-401892815,hockey,NHL,2026-11-29T00:00Z,proximo,11/28 - 7:00 PM EST,Pittsburgh Penguins,Toronto Maple Leafs,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.82, ""empate"": null, ""visitante"": 2.02, ""totales"": 6.5}]",1.82,,2.02,6.5,2026-11-27T18:09:17Z
-401892816,hockey,NHL,2026-11-29T00:00Z,proximo,11/28 - 7:00 PM EST,Carolina Hurricanes,Ottawa Senators,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.42, ""empate"": null, ""visitante"": 2.95, ""totales"": 6.5}]",1.42,,2.95,6.5,2026-11-27T18:09:17Z
-401892817,hockey,NHL,2026-11-29T00:00Z,proximo,11/28 - 7:00 PM EST,St. Louis Blues,Washington Capitals,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.893, ""empate"": null, ""visitante"": 1.926, ""totales"": 6.5}]",1.893,,1.926,6.5,2026-11-27T18:09:17Z
-401892818,hockey,NHL,2026-11-29T00:30Z,proximo,11/28 - 7:30 PM EST,Philadelphia Flyers,New York Islanders,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.98, ""empate"": null, ""visitante"": 1.847, ""totales"": 6.5}]",1.98,,1.847,6.5,2026-11-27T18:09:17Z
-401892819,hockey,NHL,2026-11-29T01:00Z,proximo,11/28 - 8:00 PM EST,Dallas Stars,Utah Mammoth,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.617, ""empate"": null, ""visitante"": 2.36, ""totales"": 5.5}]",1.617,,2.36,5.5,2026-11-27T18:09:17Z
-401892820,hockey,NHL,2026-11-29T02:00Z,proximo,11/28 - 9:00 PM EST,Colorado Avalanche,San Jose Sharks,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.36, ""empate"": null, ""visitante"": 3.25, ""totales"": 6.5}]",1.36,,3.25,6.5,2026-11-27T18:09:17Z
-401892821,hockey,NHL,2026-11-29T02:00Z,proximo,11/28 - 9:00 PM EST,Los Angeles Kings,Anaheim Ducks,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.704, ""empate"": null, ""visitante"": 2.2, ""totales"": 6.5}]",1.704,,2.2,6.5,2026-11-27T18:09:17Z
-401892822,hockey,NHL,2026-11-29T03:00Z,proximo,11/28 - 10:00 PM EST,Seattle Kraken,Edmonton Oilers,0,0,"[{""casa"": ""DraftKings"", ""local"": 2.42, ""empate"": null, ""visitante"": 1.588, ""totales"": 6.5}]",2.42,,1.588,6.5,2026-11-27T18:09:17Z
-401892823,hockey,NHL,2026-11-29T19:00Z,proximo,11/29 - 2:00 PM EST,Chicago Blackhawks,Minnesota Wild,0,0,[],,,,,2026-11-27T18:09:17Z
-401892824,hockey,NHL,2026-11-29T22:00Z,proximo,11/29 - 5:00 PM EST,Boston Bruins,Vancouver Canucks,0,0,[],,,,,2026-11-27T18:09:17Z
-401892825,hockey,NHL,2026-11-30T18:00Z,proximo,11/30 - 1:00 PM EST,Nashville Predators,Ottawa Senators,0,0,[],,,,,2026-11-27T18:09:17Z
-401892826,hockey,NHL,2026-12-01T00:00Z,proximo,11/30 - 7:00 PM EST,New York Rangers,Carolina Hurricanes,0,0,[],,,,,2026-11-27T18:09:17Z
-401892827,hockey,NHL,2026-12-01T00:00Z,proximo,11/30 - 7:00 PM EST,Pittsburgh Penguins,Columbus Blue Jackets,0,0,[],,,,,2026-11-27T18:09:17Z
-401892828,hockey,NHL,2026-12-01T00:30Z,proximo,11/30 - 7:30 PM EST,Toronto Maple Leafs,Philadelphia Flyers,0,0,[],,,,,2026-11-27T18:09:17Z
-401892829,hockey,NHL,2026-12-01T00:30Z,proximo,11/30 - 7:30 PM EST,Winnipeg Jets,Chicago Blackhawks,0,0,[],,,,,2026-11-27T18:09:17Z
-401892830,hockey,NHL,2026-12-01T02:30Z,proximo,11/30 - 9:30 PM EST,Utah Mammoth,Montreal Canadiens,0,0,[],,,,,2026-11-27T18:09:17Z
-401892831,hockey,NHL,2026-12-02T00:00Z,proximo,12/1 - 7:00 PM EST,Detroit Red Wings,Calgary Flames,0,0,[],,,,,2026-11-27T18:09:18Z
-401892833,hockey,NHL,2026-12-02T00:00Z,proximo,12/1 - 7:00 PM EST,New York Islanders,Florida Panthers,0,0,[],,,,,2026-11-27T18:09:18Z
-401892834,hockey,NHL,2026-12-02T00:00Z,proximo,12/1 - 7:00 PM EST,Washington Capitals,Vancouver Canucks,0,0,[],,,,,2026-11-27T18:09:18Z
-401892832,hockey,NHL,2026-12-02T00:30Z,proximo,12/1 - 7:30 PM EST,New Jersey Devils,San Jose Sharks,0,0,[],,,,,2026-11-27T18:09:18Z
-401892835,hockey,NHL,2026-12-02T01:00Z,proximo,12/1 - 8:00 PM EST,Boston Bruins,Colorado Avalanche,0,0,[],,,,,2026-11-27T18:09:18Z
-401892836,hockey,NHL,2026-12-02T01:00Z,proximo,12/1 - 8:00 PM EST,Edmonton Oilers,Buffalo Sabres,0,0,[],,,,,2026-11-27T18:09:18Z
-401892837,hockey,NHL,2026-12-02T02:40Z,proximo,12/1 - 9:40 PM EST,Seattle Kraken,Dallas Stars,0,0,[],,,,,2026-11-27T18:09:18Z
-401892838,hockey,NHL,2026-12-02T03:00Z,proximo,12/1 - 10:00 PM EST,Anaheim Ducks,Minnesota Wild,0,0,[],,,,,2026-11-27T18:09:18Z
-401892839,hockey,NHL,2026-12-02T03:00Z,proximo,12/1 - 10:00 PM EST,Los Angeles Kings,Vegas Golden Knights,0,0,[],,,,,2026-11-27T18:09:18Z
+401892795,hockey,NHL,2026-11-27T18:00Z,en_vivo,13:29 - 1st,Boston Bruins,Toronto Maple Leafs,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.645, ""empate"": null, ""visitante"": 2.3, ""totales"": 6.5}, {""casa"": ""DraftKings - Live Odds"", ""local"": 1.69, ""empate"": null, ""visitante"": 2.14, ""totales"": 6.5}]",1.69,,2.3,6.5,2026-11-27T18:19:15Z
+401892796,hockey,NHL,2026-11-27T18:00Z,en_vivo,12:04 - 1st,New Jersey Devils,Calgary Flames,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.42, ""empate"": null, ""visitante"": 2.95, ""totales"": 6.5}, {""casa"": ""DraftKings - Live Odds"", ""local"": 1.435, ""empate"": null, ""visitante"": 2.75, ""totales"": 5.5}]",1.435,,2.95,6.5,2026-11-27T18:19:15Z
+401892797,hockey,NHL,2026-11-27T18:00Z,en_vivo,13:00 - 1st,Nashville Predators,Utah Mammoth,1,0,"[{""casa"": ""DraftKings"", ""local"": 1.98, ""empate"": null, ""visitante"": 1.847, ""totales"": 6.5}, {""casa"": ""DraftKings - Live Odds"", ""local"": 1.532, ""empate"": null, ""visitante"": 2.45, ""totales"": 7.5}]",1.98,,2.45,6.5,2026-11-27T18:19:15Z
+401892798,hockey,NHL,2026-11-27T19:00Z,proximo,11/27 - 2:00 PM EST,St. Louis Blues,Dallas Stars,0,0,"[{""casa"": ""DraftKings"", ""local"": 2.1, ""empate"": null, ""visitante"": 1.769, ""totales"": 5.5}]",2.1,,1.769,5.5,2026-11-27T18:19:15Z
+401892799,hockey,NHL,2026-11-27T20:00Z,proximo,11/27 - 3:00 PM EST,Tampa Bay Lightning,Ottawa Senators,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.704, ""empate"": null, ""visitante"": 2.2, ""totales"": 6.5}]",1.704,,2.2,6.5,2026-11-27T18:19:15Z
+401892800,hockey,NHL,2026-11-27T20:00Z,proximo,11/27 - 3:00 PM EST,Philadelphia Flyers,Vancouver Canucks,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.408, ""empate"": null, ""visitante"": 3.0, ""totales"": 6.5}]",1.408,,3.0,6.5,2026-11-27T18:19:15Z
+401892801,hockey,NHL,2026-11-27T20:00Z,proximo,11/27 - 3:00 PM EST,Washington Capitals,Florida Panthers,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.952, ""empate"": null, ""visitante"": 1.87, ""totales"": 6.5}]",1.952,,1.87,6.5,2026-11-27T18:19:15Z
+401892802,hockey,NHL,2026-11-27T20:00Z,proximo,11/27 - 3:00 PM EST,Columbus Blue Jackets,Detroit Red Wings,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.769, ""empate"": null, ""visitante"": 2.1, ""totales"": 5.5}]",1.769,,2.1,5.5,2026-11-27T18:19:15Z
+401892803,hockey,NHL,2026-11-27T21:00Z,proximo,11/27 - 4:00 PM EST,Minnesota Wild,Colorado Avalanche,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.8, ""empate"": null, ""visitante"": 2.05, ""totales"": 6.5}]",1.8,,2.05,6.5,2026-11-27T18:19:15Z
+401892804,hockey,NHL,2026-11-27T21:00Z,proximo,11/27 - 4:00 PM EST,Anaheim Ducks,Los Angeles Kings,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.952, ""empate"": null, ""visitante"": 1.87, ""totales"": 6.5}]",1.952,,1.87,6.5,2026-11-27T18:19:15Z
+401892805,hockey,NHL,2026-11-27T21:00Z,proximo,11/27 - 4:00 PM EST,San Jose Sharks,Vegas Golden Knights,0,0,"[{""casa"": ""DraftKings"", ""local"": 2.8, ""empate"": null, ""visitante"": 1.459, ""totales"": 6.5}]",2.8,,1.459,6.5,2026-11-27T18:19:15Z
+401892806,hockey,NHL,2026-11-27T22:30Z,proximo,11/27 - 5:30 PM EST,Chicago Blackhawks,New York Rangers,0,0,"[{""casa"": ""DraftKings"", ""local"": 2.45, ""empate"": null, ""visitante"": 1.571, ""totales"": 6.5}]",2.45,,1.571,6.5,2026-11-27T18:19:15Z
+401892807,hockey,NHL,2026-11-28T00:30Z,proximo,11/27 - 7:30 PM EST,New York Islanders,Winnipeg Jets,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.8, ""empate"": null, ""visitante"": 2.05, ""totales"": 6.5}]",1.8,,2.05,6.5,2026-11-27T18:19:15Z
+401892808,hockey,NHL,2026-11-28T01:00Z,proximo,11/27 - 8:00 PM EST,Buffalo Sabres,Pittsburgh Penguins,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.741, ""empate"": null, ""visitante"": 2.14, ""totales"": 6.5}]",1.741,,2.14,6.5,2026-11-27T18:19:15Z
+401892809,hockey,NHL,2026-11-28T01:00Z,proximo,11/27 - 8:00 PM EST,Edmonton Oilers,Seattle Kraken,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.459, ""empate"": null, ""visitante"": 2.8, ""totales"": 6.5}]",1.459,,2.8,6.5,2026-11-27T18:19:15Z
+401892810,hockey,NHL,2026-11-28T21:00Z,proximo,11/28 - 4:00 PM EST,Vegas Golden Knights,Montreal Canadiens,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.82, ""empate"": null, ""visitante"": 2.02, ""totales"": 6.5}]",1.82,,2.02,6.5,2026-11-27T18:19:15Z
+401892811,hockey,NHL,2026-11-28T23:00Z,proximo,11/28 - 6:00 PM EST,Florida Panthers,Tampa Bay Lightning,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.87, ""empate"": null, ""visitante"": 1.952, ""totales"": 6.5}]",1.87,,1.952,6.5,2026-11-27T18:19:15Z
+401892812,hockey,NHL,2026-11-29T00:00Z,proximo,11/28 - 7:00 PM EST,Detroit Red Wings,Nashville Predators,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.893, ""empate"": null, ""visitante"": 1.926, ""totales"": 6.5}]",1.893,,1.926,6.5,2026-11-27T18:19:15Z
+401892813,hockey,NHL,2026-11-29T00:00Z,proximo,11/28 - 7:00 PM EST,New Jersey Devils,Winnipeg Jets,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.521, ""empate"": null, ""visitante"": 2.6, ""totales"": 6.5}]",1.521,,2.6,6.5,2026-11-27T18:19:15Z
+401892814,hockey,NHL,2026-11-29T00:00Z,proximo,11/28 - 7:00 PM EST,New York Rangers,Calgary Flames,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.541, ""empate"": null, ""visitante"": 2.54, ""totales"": 5.5}]",1.541,,2.54,5.5,2026-11-27T18:19:15Z
+401892815,hockey,NHL,2026-11-29T00:00Z,proximo,11/28 - 7:00 PM EST,Pittsburgh Penguins,Toronto Maple Leafs,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.82, ""empate"": null, ""visitante"": 2.02, ""totales"": 6.5}]",1.82,,2.02,6.5,2026-11-27T18:19:15Z
+401892816,hockey,NHL,2026-11-29T00:00Z,proximo,11/28 - 7:00 PM EST,Carolina Hurricanes,Ottawa Senators,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.42, ""empate"": null, ""visitante"": 2.95, ""totales"": 6.5}]",1.42,,2.95,6.5,2026-11-27T18:19:15Z
+401892817,hockey,NHL,2026-11-29T00:00Z,proximo,11/28 - 7:00 PM EST,St. Louis Blues,Washington Capitals,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.893, ""empate"": null, ""visitante"": 1.926, ""totales"": 6.5}]",1.893,,1.926,6.5,2026-11-27T18:19:15Z
+401892818,hockey,NHL,2026-11-29T00:30Z,proximo,11/28 - 7:30 PM EST,Philadelphia Flyers,New York Islanders,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.98, ""empate"": null, ""visitante"": 1.847, ""totales"": 6.5}]",1.98,,1.847,6.5,2026-11-27T18:19:15Z
+401892819,hockey,NHL,2026-11-29T01:00Z,proximo,11/28 - 8:00 PM EST,Dallas Stars,Utah Mammoth,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.617, ""empate"": null, ""visitante"": 2.36, ""totales"": 5.5}]",1.617,,2.36,5.5,2026-11-27T18:19:15Z
+401892820,hockey,NHL,2026-11-29T02:00Z,proximo,11/28 - 9:00 PM EST,Colorado Avalanche,San Jose Sharks,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.36, ""empate"": null, ""visitante"": 3.25, ""totales"": 6.5}]",1.36,,3.25,6.5,2026-11-27T18:19:15Z
+401892821,hockey,NHL,2026-11-29T02:00Z,proximo,11/28 - 9:00 PM EST,Los Angeles Kings,Anaheim Ducks,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.704, ""empate"": null, ""visitante"": 2.2, ""totales"": 6.5}]",1.704,,2.2,6.5,2026-11-27T18:19:15Z
+401892822,hockey,NHL,2026-11-29T03:00Z,proximo,11/28 - 10:00 PM EST,Seattle Kraken,Edmonton Oilers,0,0,"[{""casa"": ""DraftKings"", ""local"": 2.42, ""empate"": null, ""visitante"": 1.588, ""totales"": 6.5}]",2.42,,1.588,6.5,2026-11-27T18:19:15Z
+401892823,hockey,NHL,2026-11-29T19:00Z,proximo,11/29 - 2:00 PM EST,Chicago Blackhawks,Minnesota Wild,0,0,[],,,,,2026-11-27T18:19:15Z
+401892824,hockey,NHL,2026-11-29T22:00Z,proximo,11/29 - 5:00 PM EST,Boston Bruins,Vancouver Canucks,0,0,[],,,,,2026-11-27T18:19:15Z
+401892825,hockey,NHL,2026-11-30T18:00Z,proximo,11/30 - 1:00 PM EST,Nashville Predators,Ottawa Senators,0,0,[],,,,,2026-11-27T18:19:15Z
+401892826,hockey,NHL,2026-12-01T00:00Z,proximo,11/30 - 7:00 PM EST,New York Rangers,Carolina Hurricanes,0,0,[],,,,,2026-11-27T18:19:15Z
+401892827,hockey,NHL,2026-12-01T00:00Z,proximo,11/30 - 7:00 PM EST,Pittsburgh Penguins,Columbus Blue Jackets,0,0,[],,,,,2026-11-27T18:19:15Z
+401892828,hockey,NHL,2026-12-01T00:30Z,proximo,11/30 - 7:30 PM EST,Toronto Maple Leafs,Philadelphia Flyers,0,0,[],,,,,2026-11-27T18:19:15Z
+401892829,hockey,NHL,2026-12-01T00:30Z,proximo,11/30 - 7:30 PM EST,Winnipeg Jets,Chicago Blackhawks,0,0,[],,,,,2026-11-27T18:19:15Z
+401892830,hockey,NHL,2026-12-01T02:30Z,proximo,11/30 - 9:30 PM EST,Utah Mammoth,Montreal Canadiens,0,0,[],,,,,2026-11-27T18:19:15Z
+401892831,hockey,NHL,2026-12-02T00:00Z,proximo,12/1 - 7:00 PM EST,Detroit Red Wings,Calgary Flames,0,0,[],,,,,2026-11-27T18:19:15Z
+401892833,hockey,NHL,2026-12-02T00:00Z,proximo,12/1 - 7:00 PM EST,New York Islanders,Florida Panthers,0,0,[],,,,,2026-11-27T18:19:15Z
+401892834,hockey,NHL,2026-12-02T00:00Z,proximo,12/1 - 7:00 PM EST,Washington Capitals,Vancouver Canucks,0,0,[],,,,,2026-11-27T18:19:15Z
+401892832,hockey,NHL,2026-12-02T00:30Z,proximo,12/1 - 7:30 PM EST,New Jersey Devils,San Jose Sharks,0,0,[],,,,,2026-11-27T18:19:15Z
+401892835,hockey,NHL,2026-12-02T01:00Z,proximo,12/1 - 8:00 PM EST,Boston Bruins,Colorado Avalanche,0,0,[],,,,,2026-11-27T18:19:15Z
+401892836,hockey,NHL,2026-12-02T01:00Z,proximo,12/1 - 8:00 PM EST,Edmonton Oilers,Buffalo Sabres,0,0,[],,,,,2026-11-27T18:19:15Z
+401892837,hockey,NHL,2026-12-02T02:40Z,proximo,12/1 - 9:40 PM EST,Seattle Kraken,Dallas Stars,0,0,[],,,,,2026-11-27T18:19:15Z
+401892838,hockey,NHL,2026-12-02T03:00Z,proximo,12/1 - 10:00 PM EST,Anaheim Ducks,Minnesota Wild,0,0,[],,,,,2026-11-27T18:19:15Z
+401892839,hockey,NHL,2026-12-02T03:00Z,proximo,12/1 - 10:00 PM EST,Los Angeles Kings,Vegas Golden Knights,0,0,[],,,,,2026-11-27T18:19:15Z
+401892840,hockey,NHL,2026-12-03T00:30Z,proximo,12/2 - 7:30 PM EST,Montreal Canadiens,Tampa Bay Lightning,0,0,[],,,,,2026-11-27T18:19:15Z
+401892841,hockey,NHL,2026-12-03T01:00Z,proximo,12/2 - 8:00 PM EST,St. Louis Blues,Pittsburgh Penguins,0,0,[],,,,,2026-11-27T18:19:15Z
+401892842,hockey,NHL,2026-12-03T02:30Z,proximo,12/2 - 9:30 PM EST,Utah Mammoth,Winnipeg Jets,0,0,[],,,,,2026-11-27T18:19:15Z
+401892843,hockey,NHL,2026-12-04T00:00Z,proximo,12/3 - 7:00 PM EST,Toronto Maple Leafs,Florida Panthers,0,0,[],,,,,2026-11-27T18:19:15Z
+401892844,hockey,NHL,2026-12-04T00:00Z,proximo,12/3 - 7:00 PM EST,Ottawa Senators,New Jersey Devils,0,0,[],,,,,2026-11-27T18:19:15Z
+401892845,hockey,NHL,2026-12-04T00:00Z,proximo,12/3 - 7:00 PM EST,Detroit Red Wings,Colorado Avalanche,0,0,[],,,,,2026-11-27T18:19:15Z
+401892846,hockey,NHL,2026-12-04T00:00Z,proximo,12/3 - 7:00 PM EST,New York Rangers,San Jose Sharks,0,0,[],,,,,2026-11-27T18:19:15Z
+401892848,hockey,NHL,2026-12-04T00:00Z,proximo,12/3 - 7:00 PM EST,Carolina Hurricanes,Columbus Blue Jackets,0,0,[],,,,,2026-11-27T18:19:15Z
+401892847,hockey,NHL,2026-12-04T00:30Z,proximo,12/3 - 7:30 PM EST,Philadelphia Flyers,New York Islanders,0,0,[],,,,,2026-11-27T18:19:15Z
+401892849,hockey,NHL,2026-12-04T01:00Z,proximo,12/3 - 8:00 PM EST,Nashville Predators,Chicago Blackhawks,0,0,[],,,,,2026-11-27T18:19:15Z
+401892850,hockey,NHL,2026-12-04T01:00Z,proximo,12/3 - 8:00 PM EST,Calgary Flames,Buffalo Sabres,0,0,[],,,,,2026-11-27T18:19:15Z
+401892851,hockey,NHL,2026-12-04T01:00Z,proximo,12/3 - 8:00 PM EST,Edmonton Oilers,Washington Capitals,0,0,[],,,,,2026-11-27T18:19:15Z
+401892852,hockey,NHL,2026-12-04T03:00Z,proximo,12/3 - 10:00 PM EST,Seattle Kraken,Dallas Stars,0,0,[],,,,,2026-11-27T18:19:15Z
+401892853,hockey,NHL,2026-12-04T03:00Z,proximo,12/3 - 10:00 PM EST,Vegas Golden Knights,Utah Mammoth,0,0,[],,,,,2026-11-27T18:19:15Z
+401892854,hockey,NHL,2026-12-04T03:00Z,proximo,12/3 - 10:00 PM EST,Los Angeles Kings,Minnesota Wild,0,0,[],,,,,2026-11-27T18:19:15Z
+401892855,hockey,NHL,2026-12-05T00:00Z,proximo,12/4 - 7:00 PM EST,New York Islanders,San Jose Sharks,0,0,[],,,,,2026-11-27T18:19:15Z
+401892856,hockey,NHL,2026-12-05T01:00Z,proximo,12/4 - 8:00 PM EST,St. Louis Blues,Chicago Blackhawks,0,0,[],,,,,2026-11-27T18:19:15Z
+401892857,hockey,NHL,2026-12-05T02:00Z,proximo,12/4 - 9:00 PM EST,Vancouver Canucks,Buffalo Sabres,0,0,[],,,,,2026-11-27T18:19:15Z
+401892858,hockey,NHL,2026-12-05T03:00Z,proximo,12/4 - 10:00 PM EST,Anaheim Ducks,Seattle Kraken,0,0,[],,,,,2026-11-27T18:19:15Z

@@ -1,15 +1,102 @@
 event_id,deporte,liga,fecha_utc,estado,detalle_estado,local,visitante,marcador_local,marcador_visitante,cuotas_casas,mejor_cuota_local,mejor_cuota_empate,mejor_cuota_visitante,linea_totales,actualizado_utc
-401892793,hockey,NHL,2026-11-26T03:00Z,finalizado,Final,Anaheim Ducks,San Jose Sharks,7,0,[],,,,,2026-11-27T18:09:17Z
-401892794,hockey,NHL,2026-11-26T02:40Z,finalizado,Final,Seattle Kraken,Chicago Blackhawks,1,3,[],,,,,2026-11-27T18:09:17Z
-401892792,hockey,NHL,2026-11-26T02:30Z,finalizado,Final,Colorado Avalanche,Montreal Canadiens,6,0,[],,,,,2026-11-27T18:09:17Z
-401892790,hockey,NHL,2026-11-26T01:00Z,finalizado,Final,Dallas Stars,Nashville Predators,1,3,[],,,,,2026-11-27T18:09:17Z
-401892791,hockey,NHL,2026-11-26T01:00Z,finalizado,Final,Minnesota Wild,Utah Mammoth,3,4,[],,,,,2026-11-27T18:09:17Z
-401892789,hockey,NHL,2026-11-26T00:30Z,finalizado,Final,Detroit Red Wings,Vancouver Canucks,5,1,[],,,,,2026-11-27T18:09:17Z
-401892781,hockey,NHL,2026-11-26T00:00Z,finalizado,Final,Boston Bruins,Winnipeg Jets,2,4,[],,,,,2026-11-27T18:09:17Z
-401892782,hockey,NHL,2026-11-26T00:00Z,finalizado,Final,Buffalo Sabres,New York Rangers,5,1,[],,,,,2026-11-27T18:09:17Z
-401892783,hockey,NHL,2026-11-26T00:00Z,finalizado,Final,Tampa Bay Lightning,Carolina Hurricanes,1,3,[],,,,,2026-11-27T18:09:17Z
-401892784,hockey,NHL,2026-11-26T00:00Z,finalizado,Final,Florida Panthers,Ottawa Senators,5,3,[],,,,,2026-11-27T18:09:17Z
-401892785,hockey,NHL,2026-11-26T00:00Z,finalizado,Final/SO,New York Islanders,St. Louis Blues,3,2,[],,,,,2026-11-27T18:09:17Z
-401892786,hockey,NHL,2026-11-26T00:00Z,finalizado,Final,Pittsburgh Penguins,Calgary Flames,3,6,[],,,,,2026-11-27T18:09:17Z
-401892787,hockey,NHL,2026-11-26T00:00Z,finalizado,Final,Washington Capitals,Philadelphia Flyers,7,3,[],,,,,2026-11-27T18:09:17Z
-401892788,hockey,NHL,2026-11-26T00:00Z,finalizado,Final/SO,Columbus Blue Jackets,New Jersey Devils,2,3,[],,,,,2026-11-27T18:09:17Z
+401892793,hockey,NHL,2026-11-26T03:00Z,finalizado,Final,Anaheim Ducks,San Jose Sharks,7,0,[],,,,,2026-11-27T18:19:15Z
+401892794,hockey,NHL,2026-11-26T02:40Z,finalizado,Final,Seattle Kraken,Chicago Blackhawks,1,3,[],,,,,2026-11-27T18:19:15Z
+401892792,hockey,NHL,2026-11-26T02:30Z,finalizado,Final,Colorado Avalanche,Montreal Canadiens,6,0,[],,,,,2026-11-27T18:19:15Z
+401892790,hockey,NHL,2026-11-26T01:00Z,finalizado,Final,Dallas Stars,Nashville Predators,1,3,[],,,,,2026-11-27T18:19:15Z
+401892791,hockey,NHL,2026-11-26T01:00Z,finalizado,Final,Minnesota Wild,Utah Mammoth,3,4,[],,,,,2026-11-27T18:19:15Z
+401892789,hockey,NHL,2026-11-26T00:30Z,finalizado,Final,Detroit Red Wings,Vancouver Canucks,5,1,[],,,,,2026-11-27T18:19:15Z
+401892781,hockey,NHL,2026-11-26T00:00Z,finalizado,Final,Boston Bruins,Winnipeg Jets,2,4,[],,,,,2026-11-27T18:19:15Z
+401892782,hockey,NHL,2026-11-26T00:00Z,finalizado,Final,Buffalo Sabres,New York Rangers,5,1,[],,,,,2026-11-27T18:19:15Z
+401892783,hockey,NHL,2026-11-26T00:00Z,finalizado,Final,Tampa Bay Lightning,Carolina Hurricanes,1,3,[],,,,,2026-11-27T18:19:15Z
+401892784,hockey,NHL,2026-11-26T00:00Z,finalizado,Final,Florida Panthers,Ottawa Senators,5,3,[],,,,,2026-11-27T18:19:15Z
+401892785,hockey,NHL,2026-11-26T00:00Z,finalizado,Final/SO,New York Islanders,St. Louis Blues,3,2,[],,,,,2026-11-27T18:19:15Z
+401892786,hockey,NHL,2026-11-26T00:00Z,finalizado,Final,Pittsburgh Penguins,Calgary Flames,3,6,[],,,,,2026-11-27T18:19:15Z
+401892787,hockey,NHL,2026-11-26T00:00Z,finalizado,Final,Washington Capitals,Philadelphia Flyers,7,3,[],,,,,2026-11-27T18:19:15Z
+401892788,hockey,NHL,2026-11-26T00:00Z,finalizado,Final/SO,Columbus Blue Jackets,New Jersey Devils,2,3,[],,,,,2026-11-27T18:19:15Z
+401892780,hockey,NHL,2026-11-25T01:00Z,finalizado,Final,Edmonton Oilers,Vegas Golden Knights,3,5,[],,,,,2026-11-27T18:19:15Z
+401892779,hockey,NHL,2026-11-24T03:00Z,finalizado,Final,San Jose Sharks,Minnesota Wild,2,5,[],,,,,2026-11-27T18:19:15Z
+401892778,hockey,NHL,2026-11-24T02:40Z,finalizado,Final,Seattle Kraken,Anaheim Ducks,3,2,[],,,,,2026-11-27T18:19:15Z
+401892774,hockey,NHL,2026-11-24T00:30Z,finalizado,Final,Montreal Canadiens,Los Angeles Kings,1,2,[],,,,,2026-11-27T18:19:15Z
+401892775,hockey,NHL,2026-11-24T00:30Z,finalizado,Final,Ottawa Senators,Calgary Flames,2,1,[],,,,,2026-11-27T18:19:15Z
+401892776,hockey,NHL,2026-11-24T00:30Z,finalizado,Final,New York Islanders,Toronto Maple Leafs,2,4,[],,,,,2026-11-27T18:19:15Z
+401892777,hockey,NHL,2026-11-24T00:30Z,finalizado,Final,Winnipeg Jets,Utah Mammoth,4,2,[],,,,,2026-11-27T18:19:15Z
+401892773,hockey,NHL,2026-11-24T00:00Z,finalizado,Final,New Jersey Devils,Columbus Blue Jackets,3,2,[],,,,,2026-11-27T18:19:15Z
+401892772,hockey,NHL,2026-11-23T01:00Z,finalizado,Final,Vancouver Canucks,Chicago Blackhawks,3,6,[],,,,,2026-11-27T18:19:15Z
+401892770,hockey,NHL,2026-11-23T00:00Z,finalizado,Final/SO,St. Louis Blues,Edmonton Oilers,5,4,[],,,,,2026-11-27T18:19:15Z
+401892771,hockey,NHL,2026-11-23T00:00Z,finalizado,Final,Dallas Stars,Pittsburgh Penguins,1,0,[],,,,,2026-11-27T18:19:15Z
+401892769,hockey,NHL,2026-11-22T22:00Z,finalizado,Final,Tampa Bay Lightning,Buffalo Sabres,2,6,[],,,,,2026-11-27T18:19:15Z
+401892768,hockey,NHL,2026-11-22T17:30Z,finalizado,Final,New York Rangers,Carolina Hurricanes,2,5,[],,,,,2026-11-27T18:19:15Z
+401892766,hockey,NHL,2026-11-22T03:00Z,finalizado,Final/SO,Vancouver Canucks,Minnesota Wild,4,3,[],,,,,2026-11-27T18:19:15Z
+401892767,hockey,NHL,2026-11-22T03:00Z,finalizado,Final,San Jose Sharks,Seattle Kraken,4,3,[],,,,,2026-11-27T18:19:15Z
+401892765,hockey,NHL,2026-11-22T02:00Z,finalizado,Final,Utah Mammoth,Anaheim Ducks,3,2,[],,,,,2026-11-27T18:19:15Z
+401892758,hockey,NHL,2026-11-22T00:00Z,finalizado,Final,Boston Bruins,Washington Capitals,7,5,[],,,,,2026-11-27T18:19:15Z
+401892759,hockey,NHL,2026-11-22T00:00Z,finalizado,Final,Toronto Maple Leafs,Columbus Blue Jackets,3,4,[],,,,,2026-11-27T18:19:15Z
+401892760,hockey,NHL,2026-11-22T00:00Z,finalizado,Final,Montreal Canadiens,Philadelphia Flyers,3,4,[],,,,,2026-11-27T18:19:15Z
+401892761,hockey,NHL,2026-11-22T00:00Z,finalizado,Final,Ottawa Senators,Los Angeles Kings,4,2,[],,,,,2026-11-27T18:19:15Z
+401892762,hockey,NHL,2026-11-22T00:00Z,finalizado,Final,Detroit Red Wings,New York Islanders,2,3,[],,,,,2026-11-27T18:19:15Z
+401892763,hockey,NHL,2026-11-22T00:00Z,finalizado,Final,St. Louis Blues,New Jersey Devils,9,6,[],,,,,2026-11-27T18:19:15Z
+401892764,hockey,NHL,2026-11-22T00:00Z,finalizado,Final/SO,Winnipeg Jets,Vegas Golden Knights,4,5,[],,,,,2026-11-27T18:19:15Z
+401892756,hockey,NHL,2026-11-21T23:00Z,finalizado,Final,Florida Panthers,Buffalo Sabres,4,3,[],,,,,2026-11-27T18:19:15Z
+401892757,hockey,NHL,2026-11-21T23:00Z,finalizado,Final,Nashville Predators,Pittsburgh Penguins,4,3,[],,,,,2026-11-27T18:19:15Z
+401892755,hockey,NHL,2026-11-21T20:30Z,finalizado,Final/OT,Calgary Flames,Chicago Blackhawks,3,4,[],,,,,2026-11-27T18:19:15Z
+401892754,hockey,NHL,2026-11-21T18:00Z,finalizado,Final,Carolina Hurricanes,Edmonton Oilers,7,4,[],,,,,2026-11-27T18:19:15Z
+401892753,hockey,NHL,2026-11-20T03:00Z,finalizado,Final/SO,Vegas Golden Knights,Dallas Stars,3,4,[],,,,,2026-11-27T18:19:15Z
+401892752,hockey,NHL,2026-11-20T02:40Z,finalizado,Final,Seattle Kraken,Vancouver Canucks,5,1,[],,,,,2026-11-27T18:19:15Z
+401892751,hockey,NHL,2026-11-20T02:00Z,finalizado,Final,Colorado Avalanche,Anaheim Ducks,4,0,[],,,,,2026-11-27T18:19:15Z
+401892748,hockey,NHL,2026-11-20T01:00Z,finalizado,Final,Chicago Blackhawks,Columbus Blue Jackets,2,4,[],,,,,2026-11-27T18:19:15Z
+401892750,hockey,NHL,2026-11-20T01:00Z,finalizado,Final,Calgary Flames,Minnesota Wild,1,4,[],,,,,2026-11-27T18:19:15Z
+401892744,hockey,NHL,2026-11-20T00:30Z,finalizado,Final,Tampa Bay Lightning,Edmonton Oilers,3,1,[],,,,,2026-11-27T18:19:15Z
+401892742,hockey,NHL,2026-11-20T00:00Z,finalizado,Final/SO,Toronto Maple Leafs,Los Angeles Kings,3,4,[],,,,,2026-11-27T18:19:15Z
+401892743,hockey,NHL,2026-11-20T00:00Z,finalizado,Final/OT,Ottawa Senators,Philadelphia Flyers,5,6,[],,,,,2026-11-27T18:19:15Z
+401892745,hockey,NHL,2026-11-20T00:00Z,finalizado,Final,Pittsburgh Penguins,St. Louis Blues,2,5,[],,,,,2026-11-27T18:19:15Z
+401892746,hockey,NHL,2026-11-20T00:00Z,finalizado,Final,Washington Capitals,Buffalo Sabres,3,6,[],,,,,2026-11-27T18:19:15Z
+401892747,hockey,NHL,2026-11-20T00:00Z,finalizado,Final/OT,Carolina Hurricanes,Montreal Canadiens,1,2,[],,,,,2026-11-27T18:19:15Z
+401892749,hockey,NHL,2026-11-20T00:00Z,finalizado,Final/OT,Winnipeg Jets,New York Islanders,4,3,[],,,,,2026-11-27T18:19:15Z
+401892741,hockey,NHL,2026-11-19T03:00Z,finalizado,Final,Utah Mammoth,Colorado Avalanche,4,1,[],,,,,2026-11-27T18:19:15Z
+401892739,hockey,NHL,2026-11-19T00:30Z,finalizado,Final,Detroit Red Wings,Boston Bruins,1,4,[],,,,,2026-11-27T18:19:15Z
+401892740,hockey,NHL,2026-11-19T00:30Z,finalizado,Final,New Jersey Devils,Montreal Canadiens,2,3,[],,,,,2026-11-27T18:19:15Z
+401892737,hockey,NHL,2026-11-18T03:00Z,finalizado,Final/OT,Vegas Golden Knights,Dallas Stars,3,4,[],,,,,2026-11-27T18:19:15Z
+401892738,hockey,NHL,2026-11-18T03:00Z,finalizado,Final,San Jose Sharks,Calgary Flames,2,5,[],,,,,2026-11-27T18:19:15Z
+401892734,hockey,NHL,2026-11-18T01:00Z,finalizado,Final,St. Louis Blues,Anaheim Ducks,8,6,[],,,,,2026-11-27T18:19:15Z
+401892735,hockey,NHL,2026-11-18T01:00Z,finalizado,Final,Minnesota Wild,Nashville Predators,7,3,[],,,,,2026-11-27T18:19:15Z
+401892729,hockey,NHL,2026-11-18T00:30Z,finalizado,Final,Tampa Bay Lightning,Washington Capitals,5,2,[],,,,,2026-11-27T18:19:15Z
+401892733,hockey,NHL,2026-11-18T00:30Z,finalizado,Final,Chicago Blackhawks,Toronto Maple Leafs,6,3,[],,,,,2026-11-27T18:19:15Z
+401892728,hockey,NHL,2026-11-18T00:00Z,finalizado,Final,Boston Bruins,Los Angeles Kings,0,3,[],,,,,2026-11-27T18:19:15Z
+401892730,hockey,NHL,2026-11-18T00:00Z,finalizado,Final,Florida Panthers,Edmonton Oilers,2,5,[],,,,,2026-11-27T18:19:15Z
+401892731,hockey,NHL,2026-11-18T00:00Z,finalizado,Final,New York Islanders,Columbus Blue Jackets,5,1,[],,,,,2026-11-27T18:19:15Z
+401892732,hockey,NHL,2026-11-18T00:00Z,finalizado,Final,Philadelphia Flyers,Buffalo Sabres,4,3,[],,,,,2026-11-27T18:19:15Z
+401892736,hockey,NHL,2026-11-18T00:00Z,finalizado,Final,Winnipeg Jets,Ottawa Senators,1,2,[],,,,,2026-11-27T18:19:15Z
+401892727,hockey,NHL,2026-11-17T02:30Z,finalizado,Final,Utah Mammoth,Vancouver Canucks,2,3,[],,,,,2026-11-27T18:19:15Z
+401892726,hockey,NHL,2026-11-17T00:30Z,finalizado,Final,New York Rangers,Montreal Canadiens,3,1,[],,,,,2026-11-27T18:19:15Z
+401892724,hockey,NHL,2026-11-16T02:00Z,finalizado,Final,Vegas Golden Knights,Vancouver Canucks,3,6,[],,,,,2026-11-27T18:19:15Z
+401892725,hockey,NHL,2026-11-16T02:00Z,finalizado,Final,San Jose Sharks,Nashville Predators,4,2,[],,,,,2026-11-27T18:19:15Z
+401892722,hockey,NHL,2026-11-16T01:00Z,finalizado,Final/OT,Dallas Stars,Florida Panthers,2,1,[],,,,,2026-11-27T18:19:15Z
+401892723,hockey,NHL,2026-11-16T01:00Z,finalizado,Final,Anaheim Ducks,Calgary Flames,6,1,[],,,,,2026-11-27T18:19:15Z
+401892721,hockey,NHL,2026-11-16T00:30Z,finalizado,Final,Philadelphia Flyers,Edmonton Oilers,2,5,[],,,,,2026-11-27T18:19:15Z
+401892719,hockey,NHL,2026-11-15T03:00Z,finalizado,Final,Anaheim Ducks,New York Islanders,2,6,[],,,,,2026-11-27T18:19:15Z
+401892720,hockey,NHL,2026-11-15T03:00Z,finalizado,Final,Los Angeles Kings,Calgary Flames,2,3,[],,,,,2026-11-27T18:19:15Z
+401892718,hockey,NHL,2026-11-15T02:00Z,finalizado,Final/SO,Utah Mammoth,San Jose Sharks,5,6,[],,,,,2026-11-27T18:19:15Z
+401892717,hockey,NHL,2026-11-15T01:00Z,finalizado,Final,Dallas Stars,Buffalo Sabres,2,0,[],,,,,2026-11-27T18:19:15Z
+401892709,hockey,NHL,2026-11-15T00:00Z,finalizado,Final,Boston Bruins,Minnesota Wild,2,6,[],,,,,2026-11-27T18:19:15Z
+401892710,hockey,NHL,2026-11-15T00:00Z,finalizado,Final,Toronto Maple Leafs,Edmonton Oilers,0,1,[],,,,,2026-11-27T18:19:15Z
+401892711,hockey,NHL,2026-11-15T00:00Z,finalizado,Final,Montreal Canadiens,Colorado Avalanche,1,4,[],,,,,2026-11-27T18:19:15Z
+401892712,hockey,NHL,2026-11-15T00:00Z,finalizado,Final,Tampa Bay Lightning,Detroit Red Wings,0,2,[],,,,,2026-11-27T18:19:15Z
+401892713,hockey,NHL,2026-11-15T00:00Z,finalizado,Final,Pittsburgh Penguins,Ottawa Senators,1,4,[],,,,,2026-11-27T18:19:15Z
+401892714,hockey,NHL,2026-11-15T00:00Z,finalizado,Final,Washington Capitals,New Jersey Devils,4,7,[],,,,,2026-11-27T18:19:15Z
+401892715,hockey,NHL,2026-11-15T00:00Z,finalizado,Final,Columbus Blue Jackets,Philadelphia Flyers,3,4,[],,,,,2026-11-27T18:19:15Z
+401892716,hockey,NHL,2026-11-15T00:00Z,finalizado,Final,St. Louis Blues,Florida Panthers,1,4,[],,,,,2026-11-27T18:19:15Z
+401892708,hockey,NHL,2026-11-14T20:30Z,finalizado,Final/SO,Chicago Blackhawks,Winnipeg Jets,4,5,[],,,,,2026-11-27T18:19:15Z
+401891809,hockey,NHL,2026-11-14T18:00Z,finalizado,Final,Carolina Hurricanes,Seattle Kraken,5,1,[],,,,,2026-11-27T18:19:15Z
+401892707,hockey,NHL,2026-11-14T03:00Z,finalizado,Final/SO,Vegas Golden Knights,Nashville Predators,2,3,[],,,,,2026-11-27T18:19:15Z
+401892706,hockey,NHL,2026-11-14T02:00Z,finalizado,Final,Vancouver Canucks,New York Rangers,1,5,[],,,,,2026-11-27T18:19:15Z
+401892705,hockey,NHL,2026-11-13T03:00Z,finalizado,Final,Los Angeles Kings,New York Islanders,2,5,[],,,,,2026-11-27T18:19:15Z
+401892704,hockey,NHL,2026-11-13T02:00Z,finalizado,Final/SO,Utah Mammoth,St. Louis Blues,0,1,[],,,,,2026-11-27T18:19:15Z
+401892702,hockey,NHL,2026-11-13T01:00Z,finalizado,Final/OT,Chicago Blackhawks,Buffalo Sabres,3,2,[],,,,,2026-11-27T18:19:15Z
+401892703,hockey,NHL,2026-11-13T01:00Z,finalizado,Final,Dallas Stars,Winnipeg Jets,3,8,[],,,,,2026-11-27T18:19:15Z
+401892699,hockey,NHL,2026-11-13T00:30Z,finalizado,Final,Florida Panthers,Detroit Red Wings,5,4,[],,,,,2026-11-27T18:19:15Z
+401892696,hockey,NHL,2026-11-13T00:00Z,finalizado,Final,Boston Bruins,Montreal Canadiens,2,5,[],,,,,2026-11-27T18:19:15Z
+401892697,hockey,NHL,2026-11-13T00:00Z,finalizado,Final,Toronto Maple Leafs,Minnesota Wild,2,5,[],,,,,2026-11-27T18:19:15Z
+401892698,hockey,NHL,2026-11-13T00:00Z,finalizado,Final/OT,Ottawa Senators,Colorado Avalanche,4,3,[],,,,,2026-11-27T18:19:15Z
+401892700,hockey,NHL,2026-11-13T00:00Z,finalizado,Final,New Jersey Devils,Washington Capitals,5,2,[],,,,,2026-11-27T18:19:15Z
+401892701,hockey,NHL,2026-11-13T00:00Z,finalizado,Final,Columbus Blue Jackets,Tampa Bay Lightning,1,3,[],,,,,2026-11-27T18:19:15Z
+401891808,hockey,NHL,2026-11-12T17:00Z,finalizado,Final,Seattle Kraken,Carolina Hurricanes,1,4,[],,,,,2026-11-27T18:19:15Z
