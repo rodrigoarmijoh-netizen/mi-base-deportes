@@ -1,5 +1,60 @@
 event_id,deporte,liga,fecha_utc,estado,detalle_estado,local,visitante,marcador_local,marcador_visitante,cuotas_casas,mejor_cuota_local,mejor_cuota_empate,mejor_cuota_visitante,linea_totales,actualizado_utc
-401873082,futbol_americano,NFL,2026-11-27T01:20Z,finalizado,Final,Buffalo Bills,Kansas City Chiefs,13,10,[],,,,,2026-11-27T18:09:14Z
-401873080,futbol_americano,NFL,2026-11-26T21:30Z,finalizado,Final,Dallas Cowboys,Philadelphia Eagles,38,39,[],,,,,2026-11-27T18:09:14Z
-401873081,futbol_americano,NFL,2026-11-26T18:00Z,finalizado,Final,Detroit Lions,Chicago Bears,35,39,[],,,,,2026-11-27T18:09:14Z
-401873079,futbol_americano,NFL,2026-11-26T01:00Z,finalizado,Final,Los Angeles Rams,Green Bay Packers,26,13,[],,,,,2026-11-27T18:09:14Z
+401873082,futbol_americano,NFL,2026-11-27T01:20Z,finalizado,Final,Buffalo Bills,Kansas City Chiefs,13,10,[],,,,,2026-11-27T18:39:29Z
+401873080,futbol_americano,NFL,2026-11-26T21:30Z,finalizado,Final,Dallas Cowboys,Philadelphia Eagles,38,39,[],,,,,2026-11-27T18:39:29Z
+401873081,futbol_americano,NFL,2026-11-26T18:00Z,finalizado,Final,Detroit Lions,Chicago Bears,35,39,[],,,,,2026-11-27T18:39:29Z
+401873079,futbol_americano,NFL,2026-11-26T01:00Z,finalizado,Final,Los Angeles Rams,Green Bay Packers,26,13,[],,,,,2026-11-27T18:39:28Z
+401873078,futbol_americano,NFL,2026-11-24T01:15Z,finalizado,Final,Washington Commanders,Cincinnati Bengals,22,20,[],,,,,2026-11-27T18:39:28Z
+401873077,futbol_americano,NFL,2026-11-23T01:20Z,finalizado,Final,San Francisco 49ers,Minnesota Vikings,35,10,[],,,,,2026-11-27T18:39:28Z
+401873075,futbol_americano,NFL,2026-11-22T21:25Z,finalizado,Final,Denver Broncos,Las Vegas Raiders,38,24,[],,,,,2026-11-27T18:39:28Z
+401873069,futbol_americano,NFL,2026-11-22T21:25Z,finalizado,Final,New York Giants,Jacksonville Jaguars,23,18,[],,,,,2026-11-27T18:39:28Z
+401873074,futbol_americano,NFL,2026-11-22T21:05Z,finalizado,Final,Los Angeles Chargers,New York Jets,24,27,[],,,,,2026-11-27T18:39:28Z
+401873070,futbol_americano,NFL,2026-11-22T18:00Z,finalizado,Final,Buffalo Bills,Miami Dolphins,26,9,[],,,,,2026-11-27T18:39:28Z
+401873071,futbol_americano,NFL,2026-11-22T18:00Z,finalizado,Final,Chicago Bears,New Orleans Saints,21,13,[],,,,,2026-11-27T18:39:28Z
+401873073,futbol_americano,NFL,2026-11-22T18:00Z,finalizado,Final,Dallas Cowboys,Tennessee Titans,51,30,[],,,,,2026-11-27T18:39:28Z
+401873072,futbol_americano,NFL,2026-11-22T18:00Z,finalizado,Final,Detroit Lions,Tampa Bay Buccaneers,31,21,[],,,,,2026-11-27T18:39:28Z
+401873067,futbol_americano,NFL,2026-11-22T18:00Z,finalizado,Final,Kansas City Chiefs,Arizona Cardinals,34,7,[],,,,,2026-11-27T18:39:28Z
+401873076,futbol_americano,NFL,2026-11-22T18:00Z,finalizado,Final,Philadelphia Eagles,Pittsburgh Steelers,19,16,[],,,,,2026-11-27T18:39:28Z
+401873068,futbol_americano,NFL,2026-11-22T18:00Z,finalizado,Final,Carolina Panthers,Baltimore Ravens,35,33,[],,,,,2026-11-27T18:39:28Z
+401873066,futbol_americano,NFL,2026-11-20T01:15Z,finalizado,Final,Houston Texans,Indianapolis Colts,26,3,[],,,,,2026-11-27T18:39:27Z
+401873065,futbol_americano,NFL,2026-11-17T01:15Z,finalizado,Final,Baltimore Ravens,Los Angeles Chargers,20,23,[],,,,,2026-11-27T18:39:27Z
+401873064,futbol_americano,NFL,2026-11-16T01:20Z,finalizado,Final,Cincinnati Bengals,Pittsburgh Steelers,38,18,[],,,,,2026-11-27T18:39:26Z
+401873063,futbol_americano,NFL,2026-11-15T21:25Z,finalizado,Final,Dallas Cowboys,San Francisco 49ers,40,46,[],,,,,2026-11-27T18:39:26Z
+401873062,futbol_americano,NFL,2026-11-15T21:05Z,finalizado,Final,Las Vegas Raiders,Seattle Seahawks,13,21,[],,,,,2026-11-27T18:39:26Z
+401873061,futbol_americano,NFL,2026-11-15T21:05Z,finalizado,Final,Arizona Cardinals,Los Angeles Rams,6,34,[],,,,,2026-11-27T18:39:26Z
+401873058,futbol_americano,NFL,2026-11-15T18:00Z,finalizado,Final,Atlanta Falcons,Kansas City Chiefs,13,35,[],,,,,2026-11-27T18:39:26Z
+401873056,futbol_americano,NFL,2026-11-15T18:00Z,finalizado,Final,Cleveland Browns,Houston Texans,27,24,[],,,,,2026-11-27T18:39:26Z
+401873060,futbol_americano,NFL,2026-11-15T18:00Z,finalizado,Final,Green Bay Packers,Minnesota Vikings,10,30,[],,,,,2026-11-27T18:39:26Z
+401873057,futbol_americano,NFL,2026-11-15T18:00Z,finalizado,Final,Tennessee Titans,Jacksonville Jaguars,23,40,[],,,,,2026-11-27T18:39:26Z
+401873059,futbol_americano,NFL,2026-11-15T18:00Z,finalizado,Final,Indianapolis Colts,Miami Dolphins,24,22,[],,,,,2026-11-27T18:39:26Z
+401873055,futbol_americano,NFL,2026-11-15T18:00Z,finalizado,Final,New Orleans Saints,Carolina Panthers,17,20,[],,,,,2026-11-27T18:39:26Z
+401873054,futbol_americano,NFL,2026-11-15T18:00Z,finalizado,Final,New York Jets,Buffalo Bills,12,31,[],,,,,2026-11-27T18:39:26Z
+401873053,futbol_americano,NFL,2026-11-15T14:30Z,finalizado,Final,Detroit Lions,New England Patriots,35,10,[],,,,,2026-11-27T18:39:26Z
+401873052,futbol_americano,NFL,2026-11-13T01:15Z,finalizado,Final,New York Giants,Washington Commanders,21,24,[],,,,,2026-11-27T18:39:26Z
+401873051,futbol_americano,NFL,2026-11-10T01:15Z,finalizado,Final,Minnesota Vikings,Buffalo Bills,6,23,[],,,,,2026-11-27T18:39:24Z
+401873050,futbol_americano,NFL,2026-11-09T01:20Z,finalizado,Final,Chicago Bears,Tampa Bay Buccaneers,27,24,[],,,,,2026-11-27T18:39:24Z
+401873049,futbol_americano,NFL,2026-11-08T21:25Z,finalizado,Final,New England Patriots,Green Bay Packers,27,45,[],,,,,2026-11-27T18:39:24Z
+401873047,futbol_americano,NFL,2026-11-08T21:25Z,finalizado,Final,San Francisco 49ers,Las Vegas Raiders,38,17,[],,,,,2026-11-27T18:39:24Z
+401873048,futbol_americano,NFL,2026-11-08T21:25Z,finalizado,Final,Seattle Seahawks,Arizona Cardinals,17,3,[],,,,,2026-11-27T18:39:24Z
+401873046,futbol_americano,NFL,2026-11-08T21:05Z,finalizado,Final,Los Angeles Chargers,Houston Texans,22,44,[],,,,,2026-11-27T18:39:24Z
+401873040,futbol_americano,NFL,2026-11-08T18:00Z,finalizado,Final,Indianapolis Colts,Dallas Cowboys,23,27,[],,,,,2026-11-27T18:39:24Z
+401873045,futbol_americano,NFL,2026-11-08T18:00Z,finalizado,Final,Kansas City Chiefs,New York Jets,35,12,[],,,,,2026-11-27T18:39:24Z
+401873042,futbol_americano,NFL,2026-11-08T18:00Z,finalizado,Final,Miami Dolphins,Detroit Lions,9,19,[],,,,,2026-11-27T18:39:24Z
+401873039,futbol_americano,NFL,2026-11-08T18:00Z,finalizado,Final/OT,New Orleans Saints,Cleveland Browns,23,22,[],,,,,2026-11-27T18:39:24Z
+401873044,futbol_americano,NFL,2026-11-08T18:00Z,finalizado,Final,Philadelphia Eagles,New York Giants,11,19,[],,,,,2026-11-27T18:39:24Z
+401873043,futbol_americano,NFL,2026-11-08T18:00Z,finalizado,Final,Washington Commanders,Los Angeles Rams,13,20,[],,,,,2026-11-27T18:39:24Z
+401873041,futbol_americano,NFL,2026-11-08T18:00Z,finalizado,Final,Carolina Panthers,Denver Broncos,21,26,[],,,,,2026-11-27T18:39:24Z
+401873038,futbol_americano,NFL,2026-11-08T14:30Z,finalizado,Final,Atlanta Falcons,Cincinnati Bengals,17,34,[],,,,,2026-11-27T18:39:24Z
+401873037,futbol_americano,NFL,2026-11-06T01:15Z,finalizado,Final,Baltimore Ravens,Jacksonville Jaguars,10,33,[],,,,,2026-11-27T18:39:23Z
+401873036,futbol_americano,NFL,2026-11-03T01:15Z,finalizado,Final,Seattle Seahawks,Chicago Bears,17,34,[],,,,,2026-11-27T18:39:23Z
+401873035,futbol_americano,NFL,2026-11-02T01:20Z,finalizado,Final,Washington Commanders,Philadelphia Eagles,27,10,[],,,,,2026-11-27T18:39:23Z
+401873033,futbol_americano,NFL,2026-11-01T21:25Z,finalizado,Final,Denver Broncos,Kansas City Chiefs,28,24,[],,,,,2026-11-27T18:39:23Z
+401873034,futbol_americano,NFL,2026-11-01T21:25Z,finalizado,Final,Miami Dolphins,New England Patriots,19,24,[],,,,,2026-11-27T18:39:23Z
+401873032,futbol_americano,NFL,2026-11-01T21:05Z,finalizado,Final,Los Angeles Rams,Los Angeles Chargers,24,9,[],,,,,2026-11-27T18:39:23Z
+401873026,futbol_americano,NFL,2026-11-01T18:00Z,finalizado,Final,Buffalo Bills,Baltimore Ravens,36,10,[],,,,,2026-11-27T18:39:23Z
+401873031,futbol_americano,NFL,2026-11-01T18:00Z,finalizado,Final/OT,Cincinnati Bengals,Tennessee Titans,43,36,[],,,,,2026-11-27T18:39:23Z
+401873024,futbol_americano,NFL,2026-11-01T18:00Z,finalizado,Final/OT,Dallas Cowboys,Arizona Cardinals,30,33,[],,,,,2026-11-27T18:39:23Z
+401873030,futbol_americano,NFL,2026-11-01T18:00Z,finalizado,Final,Detroit Lions,Minnesota Vikings,19,15,[],,,,,2026-11-27T18:39:23Z
+401873029,futbol_americano,NFL,2026-11-01T18:00Z,finalizado,Final,New York Jets,Las Vegas Raiders,33,38,[],,,,,2026-11-27T18:39:23Z
+401873027,futbol_americano,NFL,2026-11-01T18:00Z,finalizado,Final,Pittsburgh Steelers,Cleveland Browns,27,6,[],,,,,2026-11-27T18:39:23Z
+401873025,futbol_americano,NFL,2026-11-01T18:00Z,finalizado,Final,Tampa Bay Buccaneers,Atlanta Falcons,16,0,[],,,,,2026-11-27T18:39:23Z
+401873028,futbol_americano,NFL,2026-11-01T18:00Z,finalizado,Final,Jacksonville Jaguars,Indianapolis Colts,42,7,[],,,,,2026-11-27T18:39:23Z

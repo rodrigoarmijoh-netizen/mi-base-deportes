@@ -5,32 +5,32 @@
     "liga": "NHL",
     "fecha_utc": "2026-11-27T18:00Z",
     "estado": "en_vivo",
-    "detalle_estado": "13:29 - 1st",
+    "detalle_estado": "4:43 - 1st",
     "local": "Boston Bruins",
     "visitante": "Toronto Maple Leafs",
-    "marcador_local": "0",
+    "marcador_local": "1",
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.645,
         "empate": null,
         "visitante": 2.3,
         "totales": 6.5
       },
       {
-        "casa": "DraftKings - Live Odds",
-        "local": 1.69,
+        "casa": "Draft Kings - Live Odds",
+        "local": 1.336,
         "empate": null,
-        "visitante": 2.14,
-        "totales": 6.5
+        "visitante": 3.2,
+        "totales": 5.5
       }
     ],
-    "mejor_cuota_local": 1.69,
+    "mejor_cuota_local": 1.645,
     "mejor_cuota_empate": "",
-    "mejor_cuota_visitante": 2.3,
+    "mejor_cuota_visitante": 3.2,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:45Z"
   },
   {
     "event_id": "401892796",
@@ -38,32 +38,32 @@
     "liga": "NHL",
     "fecha_utc": "2026-11-27T18:00Z",
     "estado": "en_vivo",
-    "detalle_estado": "12:04 - 1st",
+    "detalle_estado": "2:09 - 1st",
     "local": "New Jersey Devils",
     "visitante": "Calgary Flames",
     "marcador_local": "0",
-    "marcador_visitante": "0",
+    "marcador_visitante": "1",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.42,
         "empate": null,
         "visitante": 2.95,
         "totales": 6.5
       },
       {
-        "casa": "DraftKings - Live Odds",
-        "local": 1.435,
+        "casa": "Draft Kings - Live Odds",
+        "local": 1.455,
         "empate": null,
-        "visitante": 2.75,
-        "totales": 5.5
+        "visitante": 2.7,
+        "totales": 4.5
       }
     ],
-    "mejor_cuota_local": 1.435,
+    "mejor_cuota_local": 1.455,
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.95,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:45Z"
   },
   {
     "event_id": "401892797",
@@ -71,32 +71,32 @@
     "liga": "NHL",
     "fecha_utc": "2026-11-27T18:00Z",
     "estado": "en_vivo",
-    "detalle_estado": "13:00 - 1st",
+    "detalle_estado": "3:55 - 1st",
     "local": "Nashville Predators",
     "visitante": "Utah Mammoth",
     "marcador_local": "1",
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.98,
         "empate": null,
         "visitante": 1.847,
         "totales": 6.5
       },
       {
-        "casa": "DraftKings - Live Odds",
-        "local": 1.532,
+        "casa": "Draft Kings - Live Odds",
+        "local": 1.5,
         "empate": null,
-        "visitante": 2.45,
-        "totales": 7.5
+        "visitante": 2.54,
+        "totales": 6.5
       }
     ],
     "mejor_cuota_local": 1.98,
     "mejor_cuota_empate": "",
-    "mejor_cuota_visitante": 2.45,
+    "mejor_cuota_visitante": 2.54,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:45Z"
   },
   {
     "event_id": "401892798",
@@ -111,7 +111,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 2.1,
         "empate": null,
         "visitante": 1.769,
@@ -122,7 +122,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 1.769,
     "linea_totales": 5.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:45Z"
   },
   {
     "event_id": "401892799",
@@ -137,18 +137,18 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.704,
         "empate": null,
         "visitante": 2.2,
-        "totales": 6.5
+        "totales": 5.5
       }
     ],
     "mejor_cuota_local": 1.704,
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.2,
-    "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "linea_totales": 5.5,
+    "actualizado_utc": "2026-11-27T18:39:45Z"
   },
   {
     "event_id": "401892800",
@@ -163,7 +163,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.408,
         "empate": null,
         "visitante": 3.0,
@@ -174,7 +174,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 3.0,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:45Z"
   },
   {
     "event_id": "401892801",
@@ -189,18 +189,18 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
-        "local": 1.952,
+        "casa": "Draft Kings",
+        "local": 2.0,
         "empate": null,
-        "visitante": 1.87,
+        "visitante": 1.833,
         "totales": 6.5
       }
     ],
-    "mejor_cuota_local": 1.952,
+    "mejor_cuota_local": 2.0,
     "mejor_cuota_empate": "",
-    "mejor_cuota_visitante": 1.87,
+    "mejor_cuota_visitante": 1.833,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:45Z"
   },
   {
     "event_id": "401892802",
@@ -215,7 +215,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.769,
         "empate": null,
         "visitante": 2.1,
@@ -226,7 +226,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.1,
     "linea_totales": 5.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:45Z"
   },
   {
     "event_id": "401892803",
@@ -241,7 +241,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.8,
         "empate": null,
         "visitante": 2.05,
@@ -252,7 +252,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.05,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:45Z"
   },
   {
     "event_id": "401892804",
@@ -267,7 +267,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.952,
         "empate": null,
         "visitante": 1.87,
@@ -278,7 +278,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 1.87,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:45Z"
   },
   {
     "event_id": "401892805",
@@ -293,7 +293,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 2.8,
         "empate": null,
         "visitante": 1.459,
@@ -304,7 +304,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 1.459,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:45Z"
   },
   {
     "event_id": "401892806",
@@ -319,7 +319,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 2.45,
         "empate": null,
         "visitante": 1.571,
@@ -330,7 +330,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 1.571,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:45Z"
   },
   {
     "event_id": "401892807",
@@ -345,7 +345,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.8,
         "empate": null,
         "visitante": 2.05,
@@ -356,7 +356,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.05,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:45Z"
   },
   {
     "event_id": "401892808",
@@ -371,7 +371,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.741,
         "empate": null,
         "visitante": 2.14,
@@ -382,7 +382,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.14,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:45Z"
   },
   {
     "event_id": "401892809",
@@ -397,7 +397,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.459,
         "empate": null,
         "visitante": 2.8,
@@ -408,7 +408,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.8,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:45Z"
   },
   {
     "event_id": "401892810",
@@ -423,7 +423,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.82,
         "empate": null,
         "visitante": 2.02,
@@ -434,7 +434,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.02,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:46Z"
   },
   {
     "event_id": "401892811",
@@ -449,7 +449,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.87,
         "empate": null,
         "visitante": 1.952,
@@ -460,7 +460,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 1.952,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:46Z"
   },
   {
     "event_id": "401892812",
@@ -475,18 +475,18 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.893,
         "empate": null,
         "visitante": 1.926,
-        "totales": 6.5
+        "totales": 5.5
       }
     ],
     "mejor_cuota_local": 1.893,
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 1.926,
-    "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "linea_totales": 5.5,
+    "actualizado_utc": "2026-11-27T18:39:46Z"
   },
   {
     "event_id": "401892813",
@@ -501,7 +501,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.521,
         "empate": null,
         "visitante": 2.6,
@@ -512,7 +512,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.6,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:46Z"
   },
   {
     "event_id": "401892814",
@@ -527,7 +527,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.541,
         "empate": null,
         "visitante": 2.54,
@@ -538,7 +538,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.54,
     "linea_totales": 5.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:46Z"
   },
   {
     "event_id": "401892815",
@@ -553,7 +553,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.82,
         "empate": null,
         "visitante": 2.02,
@@ -564,7 +564,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.02,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:46Z"
   },
   {
     "event_id": "401892816",
@@ -579,7 +579,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.42,
         "empate": null,
         "visitante": 2.95,
@@ -590,7 +590,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.95,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:46Z"
   },
   {
     "event_id": "401892817",
@@ -605,7 +605,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.893,
         "empate": null,
         "visitante": 1.926,
@@ -616,7 +616,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 1.926,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:46Z"
   },
   {
     "event_id": "401892818",
@@ -631,7 +631,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.98,
         "empate": null,
         "visitante": 1.847,
@@ -642,7 +642,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 1.847,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:46Z"
   },
   {
     "event_id": "401892819",
@@ -657,7 +657,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.617,
         "empate": null,
         "visitante": 2.36,
@@ -668,7 +668,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.36,
     "linea_totales": 5.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:46Z"
   },
   {
     "event_id": "401892820",
@@ -683,7 +683,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.36,
         "empate": null,
         "visitante": 3.25,
@@ -694,7 +694,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 3.25,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:46Z"
   },
   {
     "event_id": "401892821",
@@ -709,7 +709,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 1.704,
         "empate": null,
         "visitante": 2.2,
@@ -720,7 +720,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 2.2,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:46Z"
   },
   {
     "event_id": "401892822",
@@ -735,7 +735,7 @@
     "marcador_visitante": "0",
     "cuotas_casas": [
       {
-        "casa": "DraftKings",
+        "casa": "Draft Kings",
         "local": 2.42,
         "empate": null,
         "visitante": 1.588,
@@ -746,7 +746,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": 1.588,
     "linea_totales": 6.5,
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:46Z"
   },
   {
     "event_id": "401892823",
@@ -764,7 +764,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:46Z"
   },
   {
     "event_id": "401892824",
@@ -782,7 +782,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:46Z"
   },
   {
     "event_id": "401892825",
@@ -800,7 +800,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:47Z"
   },
   {
     "event_id": "401892826",
@@ -818,7 +818,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:47Z"
   },
   {
     "event_id": "401892827",
@@ -836,7 +836,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:47Z"
   },
   {
     "event_id": "401892828",
@@ -854,7 +854,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:47Z"
   },
   {
     "event_id": "401892829",
@@ -872,7 +872,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:47Z"
   },
   {
     "event_id": "401892830",
@@ -890,7 +890,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:47Z"
   },
   {
     "event_id": "401892831",
@@ -908,7 +908,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:47Z"
   },
   {
     "event_id": "401892833",
@@ -926,7 +926,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:47Z"
   },
   {
     "event_id": "401892834",
@@ -944,7 +944,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:47Z"
   },
   {
     "event_id": "401892832",
@@ -962,7 +962,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:47Z"
   },
   {
     "event_id": "401892835",
@@ -980,7 +980,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:47Z"
   },
   {
     "event_id": "401892836",
@@ -998,7 +998,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:47Z"
   },
   {
     "event_id": "401892837",
@@ -1016,7 +1016,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:47Z"
   },
   {
     "event_id": "401892838",
@@ -1034,7 +1034,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:47Z"
   },
   {
     "event_id": "401892839",
@@ -1052,7 +1052,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:47Z"
   },
   {
     "event_id": "401892840",
@@ -1070,7 +1070,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:47Z"
   },
   {
     "event_id": "401892841",
@@ -1088,7 +1088,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:47Z"
   },
   {
     "event_id": "401892842",
@@ -1106,7 +1106,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:47Z"
   },
   {
     "event_id": "401892843",
@@ -1124,7 +1124,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:48Z"
   },
   {
     "event_id": "401892844",
@@ -1142,7 +1142,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:48Z"
   },
   {
     "event_id": "401892845",
@@ -1160,7 +1160,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:48Z"
   },
   {
     "event_id": "401892846",
@@ -1178,7 +1178,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:48Z"
   },
   {
     "event_id": "401892848",
@@ -1196,7 +1196,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:48Z"
   },
   {
     "event_id": "401892847",
@@ -1214,7 +1214,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:48Z"
   },
   {
     "event_id": "401892849",
@@ -1232,7 +1232,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:48Z"
   },
   {
     "event_id": "401892850",
@@ -1250,7 +1250,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:48Z"
   },
   {
     "event_id": "401892851",
@@ -1268,7 +1268,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:48Z"
   },
   {
     "event_id": "401892852",
@@ -1286,7 +1286,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:48Z"
   },
   {
     "event_id": "401892853",
@@ -1304,7 +1304,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:48Z"
   },
   {
     "event_id": "401892854",
@@ -1322,7 +1322,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:48Z"
   },
   {
     "event_id": "401892855",
@@ -1340,7 +1340,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:48Z"
   },
   {
     "event_id": "401892856",
@@ -1358,7 +1358,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:48Z"
   },
   {
     "event_id": "401892857",
@@ -1376,7 +1376,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:48Z"
   },
   {
     "event_id": "401892858",
@@ -1394,6 +1394,6 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:19:15Z"
+    "actualizado_utc": "2026-11-27T18:39:48Z"
   }
 ]

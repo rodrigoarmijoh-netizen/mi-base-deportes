@@ -1,1 +1,199 @@
 event_id,deporte,liga,fecha_utc,estado,detalle_estado,local,visitante,marcador_local,marcador_visitante,cuotas_casas,mejor_cuota_local,mejor_cuota_empate,mejor_cuota_visitante,linea_totales,actualizado_utc
+166711,tenis,WTA Tour - Workday Canberra International,2024-01-02T05:00Z,proximo,1/2 - 12:00 AM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:06Z
+166715,tenis,WTA Tour - Workday Canberra International,2024-01-02T05:25Z,proximo,1/2 - 12:25 AM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:06Z
+166716,tenis,WTA Tour - Workday Canberra International,2024-01-02T06:45Z,proximo,1/2 - 1:45 AM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:06Z
+166724,tenis,WTA Tour - Workday Canberra International,2024-01-03T03:55Z,proximo,1/2 - 10:55 PM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:06Z
+166721,tenis,WTA Tour - Workday Canberra International,2024-01-03T05:05Z,proximo,1/3 - 12:05 AM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:06Z
+166717,tenis,WTA Tour - Workday Canberra International,2024-01-03T05:55Z,proximo,1/3 - 12:55 AM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:06Z
+166713,tenis,WTA Tour - Workday Canberra International,2024-01-03T06:40Z,proximo,1/3 - 1:40 AM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:06Z
+166712,tenis,WTA Tour - Workday Canberra International,2024-01-04T04:50Z,proximo,1/3 - 11:50 PM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:06Z
+166718,tenis,WTA Tour - Workday Canberra International,2024-01-04T23:10Z,proximo,1/4 - 6:10 PM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:06Z
+166714,tenis,WTA Tour - Workday Canberra International,2024-01-05T03:50Z,proximo,1/4 - 10:50 PM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:06Z
+166719,tenis,WTA Tour - Workday Canberra International,2024-01-05T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:06Z
+166722,tenis,WTA Tour - Workday Canberra International,2024-01-06T01:10Z,proximo,1/5 - 8:10 PM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:06Z
+186351,tenis,WTA Tour - Jasmin Open Tunisia,2024-09-09T17:55Z,proximo,9/9 - 1:55 PM EDT,TBD,TBD,,,[],,,,,2026-11-27T18:39:07Z
+186360,tenis,WTA Tour - Jasmin Open Tunisia,2024-09-09T18:35Z,proximo,9/9 - 2:35 PM EDT,TBD,TBD,,,[],,,,,2026-11-27T18:39:07Z
+186359,tenis,WTA Tour - Jasmin Open Tunisia,2024-09-09T19:25Z,proximo,9/9 - 3:25 PM EDT,TBD,TBD,,,[],,,,,2026-11-27T18:39:07Z
+186358,tenis,WTA Tour - Jasmin Open Tunisia,2024-09-10T21:40Z,proximo,9/10 - 5:40 PM EDT,TBD,TBD,,,[],,,,,2026-11-27T18:39:07Z
+186356,tenis,WTA Tour - Jasmin Open Tunisia,2024-09-10T22:35Z,proximo,9/10 - 6:35 PM EDT,TBD,TBD,,,[],,,,,2026-11-27T18:39:07Z
+186357,tenis,WTA Tour - Jasmin Open Tunisia,2024-09-11T15:05Z,proximo,9/11 - 11:05 AM EDT,TBD,TBD,,,[],,,,,2026-11-27T18:39:07Z
+186355,tenis,WTA Tour - Jasmin Open Tunisia,2024-09-11T16:40Z,proximo,9/11 - 12:40 PM EDT,TBD,TBD,,,[],,,,,2026-11-27T18:39:07Z
+186353,tenis,WTA Tour - Jasmin Open Tunisia,2024-09-11T16:45Z,proximo,9/11 - 12:45 PM EDT,TBD,TBD,,,[],,,,,2026-11-27T18:39:07Z
+186362,tenis,WTA Tour - Jasmin Open Tunisia,2024-09-11T18:25Z,proximo,9/11 - 2:25 PM EDT,TBD,TBD,,,[],,,,,2026-11-27T18:39:07Z
+186352,tenis,WTA Tour - Jasmin Open Tunisia,2024-09-12T16:30Z,proximo,9/12 - 12:30 PM EDT,TBD,TBD,,,[],,,,,2026-11-27T18:39:07Z
+186363,tenis,WTA Tour - Jasmin Open Tunisia,2024-09-12T17:55Z,proximo,9/12 - 1:55 PM EDT,TBD,TBD,,,[],,,,,2026-11-27T18:39:07Z
+186354,tenis,WTA Tour - Jasmin Open Tunisia,2024-09-12T19:35Z,proximo,9/12 - 3:35 PM EDT,TBD,TBD,,,[],,,,,2026-11-27T18:39:07Z
+186361,tenis,WTA Tour - Jasmin Open Tunisia,2024-09-13T15:10Z,proximo,9/13 - 11:10 AM EDT,TBD,TBD,,,[],,,,,2026-11-27T18:39:07Z
+174788,tenis,WTA Tour - Adelaide International,2025-01-06T00:35Z,proximo,1/5 - 7:35 PM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+174793,tenis,WTA Tour - Adelaide International,2025-01-06T02:10Z,proximo,1/5 - 9:10 PM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+174785,tenis,WTA Tour - Adelaide International,2025-01-06T03:50Z,proximo,1/5 - 10:50 PM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+174783,tenis,WTA Tour - Adelaide International,2025-01-06T05:10Z,proximo,1/6 - 12:10 AM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+174781,tenis,WTA Tour - Adelaide International,2025-01-07T00:40Z,proximo,1/6 - 7:40 PM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+174780,tenis,WTA Tour - Adelaide International,2025-01-07T06:40Z,proximo,1/7 - 1:40 AM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+174790,tenis,WTA Tour - Adelaide International,2025-01-07T09:00Z,proximo,1/7 - 4:00 AM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+174794,tenis,WTA Tour - Adelaide International,2025-01-08T03:30Z,proximo,1/7 - 10:30 PM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+174787,tenis,WTA Tour - Adelaide International,2025-01-08T06:40Z,proximo,1/8 - 1:40 AM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+174792,tenis,WTA Tour - Adelaide International,2025-01-08T08:30Z,proximo,1/8 - 3:30 AM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+174786,tenis,WTA Tour - Adelaide International,2025-01-08T09:35Z,proximo,1/8 - 4:35 AM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+174791,tenis,WTA Tour - Adelaide International,2025-01-09T05:55Z,proximo,1/9 - 12:55 AM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+174782,tenis,WTA Tour - Adelaide International,2025-01-10T01:40Z,proximo,1/9 - 8:40 PM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+186341,tenis,WTA Tour - ATX Open,2025-02-24T17:10Z,proximo,2/24 - 12:10 PM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+186347,tenis,WTA Tour - ATX Open,2025-02-24T20:40Z,proximo,2/24 - 3:40 PM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+186342,tenis,WTA Tour - ATX Open,2025-02-24T22:05Z,proximo,2/24 - 5:05 PM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+186348,tenis,WTA Tour - ATX Open,2025-02-25T21:35Z,proximo,2/25 - 4:35 PM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+186345,tenis,WTA Tour - ATX Open,2025-02-25T23:25Z,proximo,2/25 - 6:25 PM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+186339,tenis,WTA Tour - ATX Open,2025-02-26T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+186343,tenis,WTA Tour - ATX Open,2025-02-26T22:35Z,proximo,2/26 - 5:35 PM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+186350,tenis,WTA Tour - ATX Open,2025-02-27T01:30Z,proximo,2/26 - 8:30 PM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+186349,tenis,WTA Tour - ATX Open,2025-02-27T17:05Z,proximo,2/27 - 12:05 PM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+186340,tenis,WTA Tour - ATX Open,2025-02-28T02:55Z,proximo,2/27 - 9:55 PM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+186346,tenis,WTA Tour - ATX Open,2025-03-02T01:10Z,proximo,3/1 - 8:10 PM EST,TBD,TBD,,,[],,,,,2026-11-27T18:39:08Z
+155370,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155399,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155401,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155400,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155398,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155397,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155396,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155385,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155371,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155372,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155373,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155374,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155375,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155376,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155377,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155378,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155379,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155380,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155381,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155382,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155383,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155384,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155395,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155386,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155387,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155388,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155389,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155390,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155391,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155392,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155393,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+155394,tenis,ATP Tour - Barcelona Open Banc Sabadell,2025-04-14T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:01Z
+162917,tenis,WTA Tour - Open Internacional de San Sebastian,2025-09-08T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:09Z
+162913,tenis,WTA Tour - Open Internacional de San Sebastian,2025-09-08T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:09Z
+162912,tenis,WTA Tour - Open Internacional de San Sebastian,2025-09-08T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:09Z
+162911,tenis,WTA Tour - Open Internacional de San Sebastian,2025-09-08T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:09Z
+162910,tenis,WTA Tour - Open Internacional de San Sebastian,2025-09-08T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:09Z
+162909,tenis,WTA Tour - Open Internacional de San Sebastian,2025-09-08T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:09Z
+162908,tenis,WTA Tour - Open Internacional de San Sebastian,2025-09-08T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:09Z
+162907,tenis,WTA Tour - Open Internacional de San Sebastian,2025-09-08T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:09Z
+167021,tenis,WTA Tour - Engie Open presented by MundoTênis Tours,2025-10-20T04:00Z,proximo,TBD,Victoria Bosio,Julia Konishi Camargo Silva,,,[],,,,,2026-11-27T18:39:09Z
+167020,tenis,WTA Tour - Engie Open presented by MundoTênis Tours,2025-10-20T04:00Z,proximo,TBD,Maribella Zamarripa,Anastasia Zolotareva,,,[],,,,,2026-11-27T18:39:09Z
+172531,tenis,WTA Tour - Open Arena Les Sables d'Olonne,2026-02-16T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:10Z
+172532,tenis,WTA Tour - Open Arena Les Sables d'Olonne,2026-02-16T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:10Z
+170490,tenis,WTA Tour - Open Arena Les Sables d'Olonne,2026-02-16T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:10Z
+170491,tenis,WTA Tour - Open Arena Les Sables d'Olonne,2026-02-16T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:10Z
+170495,tenis,WTA Tour - Open Arena Les Sables d'Olonne,2026-02-16T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:10Z
+170496,tenis,WTA Tour - Open Arena Les Sables d'Olonne,2026-02-16T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:10Z
+170497,tenis,WTA Tour - Open Arena Les Sables d'Olonne,2026-02-16T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:10Z
+170499,tenis,WTA Tour - Open Arena Les Sables d'Olonne,2026-02-16T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:10Z
+170504,tenis,WTA Tour - Open Arena Les Sables d'Olonne,2026-02-16T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:10Z
+170506,tenis,WTA Tour - Open Arena Les Sables d'Olonne,2026-02-16T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:10Z
+176441,tenis,WTA Tour - Trophée Clarins,2026-05-11T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:11Z
+176443,tenis,WTA Tour - Trophée Clarins,2026-05-11T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:11Z
+176444,tenis,WTA Tour - Trophée Clarins,2026-05-11T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:11Z
+176447,tenis,WTA Tour - Trophée Clarins,2026-05-11T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:11Z
+176449,tenis,WTA Tour - Trophée Clarins,2026-05-11T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:11Z
+176454,tenis,WTA Tour - Trophée Clarins,2026-05-11T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:11Z
+176452,tenis,WTA Tour - Trophée Clarins,2026-05-11T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:11Z
+176451,tenis,WTA Tour - Trophée Clarins,2026-05-11T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:11Z
+176136,tenis,WTA Tour - Internationaux de Strasbourg presented by Mammotion,2026-05-19T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:11Z
+181570,tenis,WTA Tour - Cerity Partners Hall of Fame Open for the Van Alen Cup Presented by the Margaret Fund,2026-07-05T15:05Z,proximo,7/5 - 11:05 AM EDT,TBD,TBD,,,[],,,,,2026-11-27T18:39:11Z
+181580,tenis,WTA Tour - Cerity Partners Hall of Fame Open for the Van Alen Cup Presented by the Margaret Fund,2026-07-05T17:25Z,proximo,7/5 - 1:25 PM EDT,TBD,TBD,,,[],,,,,2026-11-27T18:39:11Z
+181582,tenis,WTA Tour - Cerity Partners Hall of Fame Open for the Van Alen Cup Presented by the Margaret Fund,2026-07-05T18:55Z,proximo,7/5 - 2:55 PM EDT,TBD,TBD,,,[],,,,,2026-11-27T18:39:11Z
+181581,tenis,WTA Tour - Cerity Partners Hall of Fame Open for the Van Alen Cup Presented by the Margaret Fund,2026-07-05T20:45Z,proximo,7/5 - 4:45 PM EDT,TBD,TBD,,,[],,,,,2026-11-27T18:39:11Z
+179357,tenis,WTA Tour - MSC Hamburg Ladies Open,2026-07-24T12:40Z,proximo,7/24 - 8:40 AM EDT,Oleksandra Oliynykova,Elina Avanesyan,,,[],,,,,2026-11-27T18:39:11Z
+185837,tenis,WTA Tour - Valle D'Aosta Ladies Open,2026-10-26T04:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:12Z
+186829,tenis,WTA Tour - IEB+ Argentina Open,2026-11-27T18:05Z,en_vivo,1st,Varvara Lepchenko,Laura Samson,3,3,[],,,,,2026-11-27T18:39:13Z
+186830,tenis,WTA Tour - IEB+ Argentina Open,2026-11-27T19:30Z,proximo,11/27 - 2:30 PM EST,Guiomar Maristany Zuleta De Reales,Maria Lourdes Carle,,,[],,,,,2026-11-27T18:39:13Z
+186831,tenis,WTA Tour - IEB+ Argentina Open,2026-11-27T21:00Z,proximo,11/27 - 4:00 PM EST,Alicia Herrero Linana,Julia Riera,,,[],,,,,2026-11-27T18:39:13Z
+186847,tenis,WTA Tour - IEB+ Argentina Open,2026-11-27T21:00Z,proximo,11/27 - 4:00 PM EST,Nuria Brancaccio / Ipek Oz,Tenika McGiffin / Alexandra Osborne,,,[],,,,,2026-11-27T18:39:14Z
+186842,tenis,WTA Tour - IEB+ Argentina Open,2026-11-28T05:00Z,proximo,TBD,Veronika Erjavec,TBD,,,[],,,,,2026-11-27T18:39:13Z
+186841,tenis,WTA Tour - IEB+ Argentina Open,2026-11-28T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:13Z
+186848,tenis,WTA Tour - IEB+ Argentina Open,2026-11-28T05:00Z,proximo,TBD,Lourdes Ayala / Sol Ailin Larraya Guidi,Ayana Akli / Abigail Rencheli,,,[],,,,,2026-11-27T18:39:14Z
+186843,tenis,WTA Tour - IEB+ Argentina Open,2026-11-29T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:13Z
+186849,tenis,WTA Tour - IEB+ Argentina Open,2026-11-29T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186852,tenis,WTA Tour - Open Angers Loire Trélazé,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186872,tenis,WTA Tour - Open Angers Loire Trélazé,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186871,tenis,WTA Tour - Open Angers Loire Trélazé,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186870,tenis,WTA Tour - Open Angers Loire Trélazé,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186869,tenis,WTA Tour - Open Angers Loire Trélazé,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186868,tenis,WTA Tour - Open Angers Loire Trélazé,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186867,tenis,WTA Tour - Open Angers Loire Trélazé,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186866,tenis,WTA Tour - Open Angers Loire Trélazé,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186864,tenis,WTA Tour - Open Angers Loire Trélazé,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186862,tenis,WTA Tour - Open Angers Loire Trélazé,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186860,tenis,WTA Tour - Open Angers Loire Trélazé,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186851,tenis,WTA Tour - Open Angers Loire Trélazé,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186858,tenis,WTA Tour - Open Angers Loire Trélazé,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186853,tenis,WTA Tour - Open Angers Loire Trélazé,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186856,tenis,WTA Tour - Open Angers Loire Trélazé,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186854,tenis,WTA Tour - Open Angers Loire Trélazé,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186890,tenis,WTA Tour - Quito Open,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186907,tenis,WTA Tour - Quito Open,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186906,tenis,WTA Tour - Quito Open,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186904,tenis,WTA Tour - Quito Open,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186903,tenis,WTA Tour - Quito Open,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186902,tenis,WTA Tour - Quito Open,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186889,tenis,WTA Tour - Quito Open,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186900,tenis,WTA Tour - Quito Open,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186899,tenis,WTA Tour - Quito Open,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186898,tenis,WTA Tour - Quito Open,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186897,tenis,WTA Tour - Quito Open,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:16Z
+186896,tenis,WTA Tour - Quito Open,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:16Z
+186895,tenis,WTA Tour - Quito Open,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:16Z
+186894,tenis,WTA Tour - Quito Open,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:16Z
+186893,tenis,WTA Tour - Quito Open,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:16Z
+186892,tenis,WTA Tour - Quito Open,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:16Z
+186891,tenis,WTA Tour - Quito Open,2026-11-30T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:16Z
+186873,tenis,WTA Tour - Open Angers Loire Trélazé,2026-12-02T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186861,tenis,WTA Tour - Open Angers Loire Trélazé,2026-12-02T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186874,tenis,WTA Tour - Open Angers Loire Trélazé,2026-12-02T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186855,tenis,WTA Tour - Open Angers Loire Trélazé,2026-12-02T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186857,tenis,WTA Tour - Open Angers Loire Trélazé,2026-12-02T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186865,tenis,WTA Tour - Open Angers Loire Trélazé,2026-12-02T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186859,tenis,WTA Tour - Open Angers Loire Trélazé,2026-12-02T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:14Z
+186863,tenis,WTA Tour - Open Angers Loire Trélazé,2026-12-02T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186914,tenis,WTA Tour - Quito Open,2026-12-02T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:16Z
+186913,tenis,WTA Tour - Quito Open,2026-12-02T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:16Z
+186912,tenis,WTA Tour - Quito Open,2026-12-02T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:16Z
+186911,tenis,WTA Tour - Quito Open,2026-12-02T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:16Z
+186910,tenis,WTA Tour - Quito Open,2026-12-02T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:16Z
+186909,tenis,WTA Tour - Quito Open,2026-12-02T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:16Z
+186908,tenis,WTA Tour - Quito Open,2026-12-02T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:16Z
+186905,tenis,WTA Tour - Quito Open,2026-12-02T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:16Z
+186926,tenis,WTA Tour - Quito Open,2026-12-02T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:16Z
+186927,tenis,WTA Tour - Quito Open,2026-12-02T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:16Z
+186925,tenis,WTA Tour - Quito Open,2026-12-02T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:17Z
+186924,tenis,WTA Tour - Quito Open,2026-12-02T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:17Z
+186882,tenis,WTA Tour - Open Angers Loire Trélazé,2026-12-03T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186883,tenis,WTA Tour - Open Angers Loire Trélazé,2026-12-03T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186884,tenis,WTA Tour - Open Angers Loire Trélazé,2026-12-03T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186885,tenis,WTA Tour - Open Angers Loire Trélazé,2026-12-03T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186877,tenis,WTA Tour - Open Angers Loire Trélazé,2026-12-04T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186878,tenis,WTA Tour - Open Angers Loire Trélazé,2026-12-04T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186879,tenis,WTA Tour - Open Angers Loire Trélazé,2026-12-04T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186880,tenis,WTA Tour - Open Angers Loire Trélazé,2026-12-04T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186901,tenis,WTA Tour - Quito Open,2026-12-04T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:16Z
+186922,tenis,WTA Tour - Quito Open,2026-12-04T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:17Z
+186923,tenis,WTA Tour - Quito Open,2026-12-04T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:17Z
+186875,tenis,WTA Tour - Open Angers Loire Trélazé,2026-12-05T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186876,tenis,WTA Tour - Open Angers Loire Trélazé,2026-12-05T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186887,tenis,WTA Tour - Open Angers Loire Trélazé,2026-12-05T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186886,tenis,WTA Tour - Open Angers Loire Trélazé,2026-12-05T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186918,tenis,WTA Tour - Quito Open,2026-12-05T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:16Z
+186919,tenis,WTA Tour - Quito Open,2026-12-05T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:16Z
+186888,tenis,WTA Tour - Open Angers Loire Trélazé,2026-12-06T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:15Z
+186920,tenis,WTA Tour - Quito Open,2026-12-06T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:16Z
+186921,tenis,WTA Tour - Quito Open,2026-12-06T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:39:17Z

@@ -1,10 +1,183 @@
 event_id,deporte,liga,fecha_utc,estado,detalle_estado,local,visitante,marcador_local,marcador_visitante,cuotas_casas,mejor_cuota_local,mejor_cuota_empate,mejor_cuota_visitante,linea_totales,actualizado_utc
-401909324,baloncesto,NBA,2026-11-26T03:00Z,finalizado,Final,Golden State Warriors,Sacramento Kings,129,110,[],,,,,2026-11-27T18:09:12Z
-401909325,baloncesto,NBA,2026-11-26T03:00Z,finalizado,Final,Portland Trail Blazers,San Antonio Spurs,116,111,[],,,,,2026-11-27T18:09:12Z
-401909323,baloncesto,NBA,2026-11-26T01:30Z,finalizado,Final,Houston Rockets,Phoenix Suns,116,104,[],,,,,2026-11-27T18:09:12Z
-401909321,baloncesto,NBA,2026-11-26T01:00Z,finalizado,Final,Memphis Grizzlies,LA Clippers,115,97,[],,,,,2026-11-27T18:09:12Z
-401909322,baloncesto,NBA,2026-11-26T01:00Z,finalizado,Final,Milwaukee Bucks,Brooklyn Nets,97,104,[],,,,,2026-11-27T18:09:12Z
-401909319,baloncesto,NBA,2026-11-26T00:30Z,finalizado,Final,New York Knicks,Cleveland Cavaliers,121,102,[],,,,,2026-11-27T18:09:12Z
-401909320,baloncesto,NBA,2026-11-26T00:30Z,finalizado,Final,Oklahoma City Thunder,Minnesota Timberwolves,106,113,[],,,,,2026-11-27T18:09:12Z
-401909318,baloncesto,NBA,2026-11-26T00:00Z,finalizado,Final,Charlotte Hornets,Chicago Bulls,105,107,[],,,,,2026-11-27T18:09:12Z
-401909317,baloncesto,NBA,2026-11-25T22:00Z,finalizado,Final,Philadelphia 76ers,Miami Heat,111,104,[],,,,,2026-11-27T18:09:12Z
+401909324,baloncesto,NBA,2026-11-26T03:00Z,finalizado,Final,Golden State Warriors,Sacramento Kings,129,110,[],,,,,2026-11-27T18:38:56Z
+401909325,baloncesto,NBA,2026-11-26T03:00Z,finalizado,Final,Portland Trail Blazers,San Antonio Spurs,116,111,[],,,,,2026-11-27T18:38:56Z
+401909323,baloncesto,NBA,2026-11-26T01:30Z,finalizado,Final,Houston Rockets,Phoenix Suns,116,104,[],,,,,2026-11-27T18:38:56Z
+401909321,baloncesto,NBA,2026-11-26T01:00Z,finalizado,Final,Memphis Grizzlies,LA Clippers,115,97,[],,,,,2026-11-27T18:38:56Z
+401909322,baloncesto,NBA,2026-11-26T01:00Z,finalizado,Final,Milwaukee Bucks,Brooklyn Nets,97,104,[],,,,,2026-11-27T18:38:56Z
+401909319,baloncesto,NBA,2026-11-26T00:30Z,finalizado,Final,New York Knicks,Cleveland Cavaliers,121,102,[],,,,,2026-11-27T18:38:56Z
+401909320,baloncesto,NBA,2026-11-26T00:30Z,finalizado,Final,Oklahoma City Thunder,Minnesota Timberwolves,106,113,[],,,,,2026-11-27T18:38:56Z
+401909318,baloncesto,NBA,2026-11-26T00:00Z,finalizado,Final,Charlotte Hornets,Chicago Bulls,105,107,[],,,,,2026-11-27T18:38:56Z
+401909317,baloncesto,NBA,2026-11-25T22:00Z,finalizado,Final,Philadelphia 76ers,Miami Heat,111,104,[],,,,,2026-11-27T18:38:56Z
+401909316,baloncesto,NBA,2026-11-25T03:00Z,finalizado,Final,Denver Nuggets,Dallas Mavericks,101,120,[],,,,,2026-11-27T18:38:56Z
+401909315,baloncesto,NBA,2026-11-25T01:00Z,finalizado,Final,Washington Wizards,Boston Celtics,116,131,[],,,,,2026-11-27T18:38:56Z
+401909314,baloncesto,NBA,2026-11-25T00:00Z,finalizado,Final,Orlando Magic,Detroit Pistons,86,104,[],,,,,2026-11-27T18:38:56Z
+401910044,baloncesto,NBA,2026-11-24T03:00Z,finalizado,Final,Los Angeles Lakers,Utah Jazz,109,94,[],,,,,2026-11-27T18:38:55Z
+401910045,baloncesto,NBA,2026-11-24T03:00Z,finalizado,Final,Sacramento Kings,San Antonio Spurs,107,123,[],,,,,2026-11-27T18:38:55Z
+401910043,baloncesto,NBA,2026-11-24T01:30Z,finalizado,Final,Houston Rockets,LA Clippers,116,104,[],,,,,2026-11-27T18:38:55Z
+401910041,baloncesto,NBA,2026-11-24T01:00Z,finalizado,Final,Chicago Bulls,Cleveland Cavaliers,122,108,[],,,,,2026-11-27T18:38:55Z
+401910042,baloncesto,NBA,2026-11-24T01:00Z,finalizado,Final/OT,New Orleans Pelicans,Phoenix Suns,119,123,[],,,,,2026-11-27T18:38:55Z
+401910038,baloncesto,NBA,2026-11-24T00:30Z,finalizado,Final,Indiana Pacers,Oklahoma City Thunder,125,120,[],,,,,2026-11-27T18:38:55Z
+401910039,baloncesto,NBA,2026-11-24T00:30Z,finalizado,Final,Toronto Raptors,Milwaukee Bucks,111,116,[],,,,,2026-11-27T18:38:55Z
+401910040,baloncesto,NBA,2026-11-24T00:30Z,finalizado,Final,Minnesota Timberwolves,Brooklyn Nets,142,116,[],,,,,2026-11-27T18:38:55Z
+401910036,baloncesto,NBA,2026-11-24T00:00Z,finalizado,Final,Charlotte Hornets,Memphis Grizzlies,111,117,[],,,,,2026-11-27T18:38:55Z
+401910037,baloncesto,NBA,2026-11-24T00:00Z,finalizado,Final,Philadelphia 76ers,Portland Trail Blazers,111,128,[],,,,,2026-11-27T18:38:55Z
+401910035,baloncesto,NBA,2026-11-23T01:30Z,finalizado,Final,Golden State Warriors,Boston Celtics,88,87,[],,,,,2026-11-27T18:38:55Z
+401910034,baloncesto,NBA,2026-11-23T01:00Z,finalizado,Final,New York Knicks,Indiana Pacers,113,106,[],,,,,2026-11-27T18:38:55Z
+401910031,baloncesto,NBA,2026-11-23T00:00Z,finalizado,Final,Washington Wizards,Orlando Magic,116,96,[],,,,,2026-11-27T18:38:55Z
+401910032,baloncesto,NBA,2026-11-23T00:00Z,finalizado,Final/OT,Chicago Bulls,Denver Nuggets,145,151,[],,,,,2026-11-27T18:38:55Z
+401910033,baloncesto,NBA,2026-11-23T00:00Z,finalizado,Final,Utah Jazz,Dallas Mavericks,114,116,[],,,,,2026-11-27T18:38:55Z
+401910030,baloncesto,NBA,2026-11-22T23:00Z,finalizado,Final,Miami Heat,Oklahoma City Thunder,123,113,[],,,,,2026-11-27T18:38:55Z
+401910029,baloncesto,NBA,2026-11-22T20:30Z,finalizado,Final,Atlanta Hawks,Detroit Pistons,107,97,[],,,,,2026-11-27T18:38:55Z
+401910028,baloncesto,NBA,2026-11-22T03:00Z,finalizado,Final,Sacramento Kings,Boston Celtics,97,96,[],,,,,2026-11-27T18:38:55Z
+401910025,baloncesto,NBA,2026-11-22T01:00Z,finalizado,Final,Dallas Mavericks,LA Clippers,110,100,[],,,,,2026-11-27T18:38:55Z
+401910026,baloncesto,NBA,2026-11-22T01:00Z,finalizado,Final,Minnesota Timberwolves,Memphis Grizzlies,104,95,[],,,,,2026-11-27T18:38:55Z
+401910027,baloncesto,NBA,2026-11-22T01:00Z,finalizado,Final,San Antonio Spurs,New Orleans Pelicans,114,91,[],,,,,2026-11-27T18:38:55Z
+401910024,baloncesto,NBA,2026-11-22T00:30Z,finalizado,Final,New York Knicks,Portland Trail Blazers,97,96,[],,,,,2026-11-27T18:38:55Z
+401910023,baloncesto,NBA,2026-11-21T18:00Z,finalizado,Final,Philadelphia 76ers,Milwaukee Bucks,132,129,[],,,,,2026-11-27T18:38:55Z
+401909312,baloncesto,NBA,2026-11-21T03:00Z,finalizado,Final,Denver Nuggets,Houston Rockets,133,124,[],,,,,2026-11-27T18:38:55Z
+401909313,baloncesto,NBA,2026-11-21T03:00Z,finalizado,Final,Los Angeles Lakers,Sacramento Kings,106,104,[],,,,,2026-11-27T18:38:55Z
+401909311,baloncesto,NBA,2026-11-21T02:30Z,finalizado,Final,Utah Jazz,Phoenix Suns,101,111,[],,,,,2026-11-27T18:38:55Z
+401909309,baloncesto,NBA,2026-11-21T01:00Z,finalizado,Final,Chicago Bulls,Washington Wizards,94,98,[],,,,,2026-11-27T18:38:55Z
+401909310,baloncesto,NBA,2026-11-21T01:00Z,finalizado,Final,Oklahoma City Thunder,New Orleans Pelicans,126,120,[],,,,,2026-11-27T18:38:55Z
+401909306,baloncesto,NBA,2026-11-21T00:30Z,finalizado,Final,Brooklyn Nets,Orlando Magic,111,113,[],,,,,2026-11-27T18:38:55Z
+401909307,baloncesto,NBA,2026-11-21T00:30Z,finalizado,Final,Cleveland Cavaliers,Indiana Pacers,128,119,[],,,,,2026-11-27T18:38:55Z
+401909308,baloncesto,NBA,2026-11-21T00:30Z,finalizado,Final,Detroit Pistons,Toronto Raptors,102,105,[],,,,,2026-11-27T18:38:55Z
+401909305,baloncesto,NBA,2026-11-21T00:00Z,finalizado,Final,Atlanta Hawks,Charlotte Hornets,111,97,[],,,,,2026-11-27T18:38:55Z
+401910019,baloncesto,NBA,2026-11-20T01:00Z,finalizado,Final,Memphis Grizzlies,Golden State Warriors,126,98,[],,,,,2026-11-27T18:38:54Z
+401910020,baloncesto,NBA,2026-11-20T01:00Z,finalizado,Final,Milwaukee Bucks,Portland Trail Blazers,114,124,[],,,,,2026-11-27T18:38:54Z
+401910021,baloncesto,NBA,2026-11-20T01:00Z,finalizado,Final,Minnesota Timberwolves,New York Knicks,99,102,[],,,,,2026-11-27T18:38:54Z
+401910022,baloncesto,NBA,2026-11-20T01:00Z,finalizado,Final,San Antonio Spurs,LA Clippers,124,112,[],,,,,2026-11-27T18:38:54Z
+401910017,baloncesto,NBA,2026-11-19T03:00Z,finalizado,Final,Los Angeles Lakers,Utah Jazz,97,109,[],,,,,2026-11-27T18:38:54Z
+401910018,baloncesto,NBA,2026-11-19T03:00Z,finalizado,Final,Sacramento Kings,Phoenix Suns,107,128,[],,,,,2026-11-27T18:38:54Z
+401910015,baloncesto,NBA,2026-11-19T02:30Z,finalizado,Final,Denver Nuggets,Boston Celtics,105,101,[],,,,,2026-11-27T18:38:54Z
+401910013,baloncesto,NBA,2026-11-19T01:00Z,finalizado,Final,New Orleans Pelicans,Detroit Pistons,109,122,[],,,,,2026-11-27T18:38:54Z
+401910014,baloncesto,NBA,2026-11-19T01:00Z,finalizado,Final,Oklahoma City Thunder,Atlanta Hawks,112,117,[],,,,,2026-11-27T18:38:54Z
+401910016,baloncesto,NBA,2026-11-19T01:00Z,finalizado,Final,Dallas Mavericks,Golden State Warriors,116,94,[],,,,,2026-11-27T18:38:54Z
+401910011,baloncesto,NBA,2026-11-19T00:30Z,finalizado,Final,Brooklyn Nets,Chicago Bulls,107,137,[],,,,,2026-11-27T18:38:54Z
+401910012,baloncesto,NBA,2026-11-19T00:30Z,finalizado,Final,Toronto Raptors,Washington Wizards,99,103,[],,,,,2026-11-27T18:38:54Z
+401910007,baloncesto,NBA,2026-11-19T00:00Z,finalizado,Final,Cleveland Cavaliers,Memphis Grizzlies,121,124,[],,,,,2026-11-27T18:38:54Z
+401910008,baloncesto,NBA,2026-11-19T00:00Z,finalizado,Final,Indiana Pacers,Houston Rockets,104,119,[],,,,,2026-11-27T18:38:54Z
+401910009,baloncesto,NBA,2026-11-19T00:00Z,finalizado,Final,Miami Heat,Milwaukee Bucks,137,130,[],,,,,2026-11-27T18:38:54Z
+401910010,baloncesto,NBA,2026-11-19T00:00Z,finalizado,Final,Orlando Magic,Philadelphia 76ers,116,121,[],,,,,2026-11-27T18:38:54Z
+401910005,baloncesto,NBA,2026-11-18T04:00Z,finalizado,Final/OT,Los Angeles Lakers,Charlotte Hornets,118,114,[],,,,,2026-11-27T18:38:54Z
+401910006,baloncesto,NBA,2026-11-18T03:30Z,finalizado,Final,LA Clippers,Utah Jazz,107,132,[],,,,,2026-11-27T18:38:54Z
+401910003,baloncesto,NBA,2026-11-18T01:00Z,finalizado,Final,Minnesota Timberwolves,Portland Trail Blazers,106,105,[],,,,,2026-11-27T18:38:54Z
+401910004,baloncesto,NBA,2026-11-18T01:00Z,finalizado,Final,San Antonio Spurs,Detroit Pistons,93,105,[],,,,,2026-11-27T18:38:54Z
+401910002,baloncesto,NBA,2026-11-18T00:30Z,finalizado,Final,Toronto Raptors,New York Knicks,102,111,[],,,,,2026-11-27T18:38:54Z
+401910001,baloncesto,NBA,2026-11-17T02:00Z,finalizado,Final,Denver Nuggets,Phoenix Suns,105,117,[],,,,,2026-11-27T18:38:53Z
+401909999,baloncesto,NBA,2026-11-17T01:00Z,finalizado,Final,Minnesota Timberwolves,Portland Trail Blazers,106,98,[],,,,,2026-11-27T18:38:53Z
+401910000,baloncesto,NBA,2026-11-17T01:00Z,finalizado,Final,New Orleans Pelicans,Golden State Warriors,115,94,[],,,,,2026-11-27T18:38:53Z
+401909997,baloncesto,NBA,2026-11-17T00:30Z,finalizado,Final,Brooklyn Nets,Philadelphia 76ers,123,135,[],,,,,2026-11-27T18:38:53Z
+401909998,baloncesto,NBA,2026-11-17T00:30Z,finalizado,Final,Miami Heat,Houston Rockets,128,110,[],,,,,2026-11-27T18:38:53Z
+401909994,baloncesto,NBA,2026-11-17T00:00Z,finalizado,Final,Boston Celtics,Orlando Magic,105,115,[],,,,,2026-11-27T18:38:53Z
+401909995,baloncesto,NBA,2026-11-17T00:00Z,finalizado,Final,Cleveland Cavaliers,Chicago Bulls,126,115,[],,,,,2026-11-27T18:38:53Z
+401909996,baloncesto,NBA,2026-11-17T00:00Z,finalizado,Final,Washington Wizards,Memphis Grizzlies,120,136,[],,,,,2026-11-27T18:38:53Z
+401909993,baloncesto,NBA,2026-11-16T02:00Z,finalizado,Final,Sacramento Kings,Oklahoma City Thunder,103,125,[],,,,,2026-11-27T18:38:53Z
+401909992,baloncesto,NBA,2026-11-16T01:00Z,finalizado,Final,Milwaukee Bucks,Atlanta Hawks,106,113,[],,,,,2026-11-27T18:38:53Z
+401909991,baloncesto,NBA,2026-11-16T00:00Z,finalizado,Final,Washington Wizards,Houston Rockets,119,147,[],,,,,2026-11-27T18:38:53Z
+401909989,baloncesto,NBA,2026-11-15T23:00Z,finalizado,Final,Boston Celtics,Dallas Mavericks,131,94,[],,,,,2026-11-27T18:38:53Z
+401909990,baloncesto,NBA,2026-11-15T23:00Z,finalizado,Final/OT,Toronto Raptors,New York Knicks,108,112,[],,,,,2026-11-27T18:38:53Z
+401909988,baloncesto,NBA,2026-11-15T22:00Z,finalizado,Final,Utah Jazz,San Antonio Spurs,102,110,[],,,,,2026-11-27T18:38:53Z
+401909987,baloncesto,NBA,2026-11-15T21:30Z,finalizado,Final,LA Clippers,Charlotte Hornets,113,105,[],,,,,2026-11-27T18:38:53Z
+401909986,baloncesto,NBA,2026-11-15T21:00Z,finalizado,Final,Phoenix Suns,Los Angeles Lakers,123,131,[],,,,,2026-11-27T18:38:53Z
+401909985,baloncesto,NBA,2026-11-15T18:00Z,finalizado,Final,Philadelphia 76ers,Indiana Pacers,131,124,[],,,,,2026-11-27T18:38:53Z
+401909982,baloncesto,NBA,2026-11-15T01:00Z,finalizado,Final,Miami Heat,Detroit Pistons,137,117,[],,,,,2026-11-27T18:38:53Z
+401909983,baloncesto,NBA,2026-11-15T01:00Z,finalizado,Final,Memphis Grizzlies,Brooklyn Nets,129,110,[],,,,,2026-11-27T18:38:53Z
+401909984,baloncesto,NBA,2026-11-15T01:00Z,finalizado,Final,Minnesota Timberwolves,Chicago Bulls,106,117,[],,,,,2026-11-27T18:38:53Z
+401909981,baloncesto,NBA,2026-11-15T00:30Z,finalizado,Final,Cleveland Cavaliers,Dallas Mavericks,127,117,[],,,,,2026-11-27T18:38:53Z
+401909980,baloncesto,NBA,2026-11-15T00:00Z,finalizado,Final,New Orleans Pelicans,Denver Nuggets,108,116,[],,,,,2026-11-27T18:38:53Z
+401909304,baloncesto,NBA,2026-11-14T03:30Z,finalizado,Final,LA Clippers,Oklahoma City Thunder,113,112,[],,,,,2026-11-27T18:38:53Z
+401909303,baloncesto,NBA,2026-11-14T03:00Z,finalizado,Final,Sacramento Kings,Portland Trail Blazers,107,120,[],,,,,2026-11-27T18:38:53Z
+401909302,baloncesto,NBA,2026-11-14T02:30Z,finalizado,Final,San Antonio Spurs,Golden State Warriors,123,85,[],,,,,2026-11-27T18:38:53Z
+401909301,baloncesto,NBA,2026-11-14T01:30Z,finalizado,Final,Houston Rockets,Utah Jazz,125,118,[],,,,,2026-11-27T18:38:53Z
+401909298,baloncesto,NBA,2026-11-14T01:00Z,finalizado,Final,Miami Heat,Cleveland Cavaliers,133,121,[],,,,,2026-11-27T18:38:53Z
+401909299,baloncesto,NBA,2026-11-14T01:00Z,finalizado,Final/OT,Chicago Bulls,Atlanta Hawks,125,117,[],,,,,2026-11-27T18:38:53Z
+401909300,baloncesto,NBA,2026-11-14T01:00Z,finalizado,Final,New Orleans Pelicans,Memphis Grizzlies,111,142,[],,,,,2026-11-27T18:38:53Z
+401909296,baloncesto,NBA,2026-11-14T00:00Z,finalizado,Final,Indiana Pacers,New York Knicks,106,104,[],,,,,2026-11-27T18:38:53Z
+401909297,baloncesto,NBA,2026-11-14T00:00Z,finalizado,Final,Orlando Magic,Milwaukee Bucks,107,99,[],,,,,2026-11-27T18:38:53Z
+401909979,baloncesto,NBA,2026-11-13T02:00Z,finalizado,Final,Phoenix Suns,Charlotte Hornets,101,96,[],,,,,2026-11-27T18:38:52Z
+401909978,baloncesto,NBA,2026-11-13T01:00Z,finalizado,Final,Minnesota Timberwolves,Dallas Mavericks,133,94,[],,,,,2026-11-27T18:38:52Z
+401909976,baloncesto,NBA,2026-11-13T00:00Z,finalizado,Final,Philadelphia 76ers,Toronto Raptors,123,112,[],,,,,2026-11-27T18:38:52Z
+401909977,baloncesto,NBA,2026-11-13T00:00Z,finalizado,Final/2OT,Washington Wizards,Detroit Pistons,140,144,[],,,,,2026-11-27T18:38:52Z
+401909975,baloncesto,NBA,2026-11-12T03:00Z,finalizado,Final,Portland Trail Blazers,Oklahoma City Thunder,118,108,[],,,,,2026-11-27T18:38:51Z
+401909974,baloncesto,NBA,2026-11-12T02:30Z,finalizado,Final,Houston Rockets,Golden State Warriors,115,108,[],,,,,2026-11-27T18:38:51Z
+401909973,baloncesto,NBA,2026-11-12T02:00Z,finalizado,Final,Utah Jazz,Orlando Magic,108,123,[],,,,,2026-11-27T18:38:51Z
+401909969,baloncesto,NBA,2026-11-12T01:00Z,finalizado,Final,Chicago Bulls,San Antonio Spurs,119,124,[],,,,,2026-11-27T18:38:51Z
+401909970,baloncesto,NBA,2026-11-12T01:00Z,finalizado,Final,Memphis Grizzlies,Denver Nuggets,118,123,[],,,,,2026-11-27T18:38:51Z
+401909971,baloncesto,NBA,2026-11-12T01:00Z,finalizado,Final,Milwaukee Bucks,Los Angeles Lakers,112,123,[],,,,,2026-11-27T18:38:51Z
+401909972,baloncesto,NBA,2026-11-12T01:00Z,finalizado,Final,New Orleans Pelicans,Brooklyn Nets,111,145,[],,,,,2026-11-27T18:38:51Z
+401909966,baloncesto,NBA,2026-11-12T00:00Z,finalizado,Final,Indiana Pacers,Washington Wizards,114,101,[],,,,,2026-11-27T18:38:51Z
+401909967,baloncesto,NBA,2026-11-12T00:00Z,finalizado,Final,New York Knicks,Cleveland Cavaliers,107,115,[],,,,,2026-11-27T18:38:51Z
+401909968,baloncesto,NBA,2026-11-12T00:00Z,finalizado,Final,Toronto Raptors,Boston Celtics,93,98,[],,,,,2026-11-27T18:38:51Z
+401909965,baloncesto,NBA,2026-11-11T04:00Z,finalizado,Final,Portland Trail Blazers,Oklahoma City Thunder,123,103,[],,,,,2026-11-27T18:38:51Z
+401909964,baloncesto,NBA,2026-11-11T03:00Z,finalizado,Final,Sacramento Kings,Orlando Magic,100,107,[],,,,,2026-11-27T18:38:51Z
+401909962,baloncesto,NBA,2026-11-11T02:00Z,finalizado,Final,Phoenix Suns,LA Clippers,133,110,[],,,,,2026-11-27T18:38:51Z
+401909963,baloncesto,NBA,2026-11-11T02:00Z,finalizado,Final,Utah Jazz,Miami Heat,109,115,[],,,,,2026-11-27T18:38:51Z
+401909961,baloncesto,NBA,2026-11-11T01:00Z,finalizado,Final,Philadelphia 76ers,Boston Celtics,101,123,[],,,,,2026-11-27T18:38:51Z
+401909960,baloncesto,NBA,2026-11-11T00:30Z,finalizado,Final,New York Knicks,Milwaukee Bucks,117,85,[],,,,,2026-11-27T18:38:51Z
+401909959,baloncesto,NBA,2026-11-10T03:00Z,finalizado,Final,Golden State Warriors,New Orleans Pelicans,138,87,[],,,,,2026-11-27T18:38:51Z
+401909958,baloncesto,NBA,2026-11-10T02:00Z,finalizado,Final,Phoenix Suns,San Antonio Spurs,96,122,[],,,,,2026-11-27T18:38:51Z
+401909957,baloncesto,NBA,2026-11-10T01:30Z,finalizado,Final,Houston Rockets,Denver Nuggets,110,100,[],,,,,2026-11-27T18:38:51Z
+401909956,baloncesto,NBA,2026-11-10T01:00Z,finalizado,Final,Dallas Mavericks,Indiana Pacers,125,122,[],,,,,2026-11-27T18:38:51Z
+401909955,baloncesto,NBA,2026-11-10T00:30Z,finalizado,Final,Toronto Raptors,Memphis Grizzlies,102,118,[],,,,,2026-11-27T18:38:51Z
+401909952,baloncesto,NBA,2026-11-10T00:00Z,finalizado,Final,Atlanta Hawks,Los Angeles Lakers,114,124,[],,,,,2026-11-27T18:38:51Z
+401909953,baloncesto,NBA,2026-11-10T00:00Z,finalizado,Final,Charlotte Hornets,Cleveland Cavaliers,124,112,[],,,,,2026-11-27T18:38:51Z
+401909954,baloncesto,NBA,2026-11-10T00:00Z,finalizado,Final,Detroit Pistons,Washington Wizards,122,111,[],,,,,2026-11-27T18:38:51Z
+401909950,baloncesto,NBA,2026-11-09T02:00Z,finalizado,Final,LA Clippers,New Orleans Pelicans,139,123,[],,,,,2026-11-27T18:38:51Z
+401909951,baloncesto,NBA,2026-11-09T02:00Z,finalizado,Final,Sacramento Kings,Miami Heat,108,114,[],,,,,2026-11-27T18:38:51Z
+401909949,baloncesto,NBA,2026-11-09T01:00Z,finalizado,Final,Milwaukee Bucks,Boston Celtics,97,117,[],,,,,2026-11-27T18:38:51Z
+401909948,baloncesto,NBA,2026-11-09T00:30Z,finalizado,Final,Dallas Mavericks,Brooklyn Nets,130,93,[],,,,,2026-11-27T18:38:51Z
+401909947,baloncesto,NBA,2026-11-09T00:00Z,finalizado,Final,Minnesota Timberwolves,Utah Jazz,115,100,[],,,,,2026-11-27T18:38:51Z
+401909946,baloncesto,NBA,2026-11-08T23:00Z,finalizado,Final,Detroit Pistons,Los Angeles Lakers,116,121,[],,,,,2026-11-27T18:38:51Z
+401909945,baloncesto,NBA,2026-11-08T20:30Z,finalizado,Final,Chicago Bulls,Philadelphia 76ers,121,127,[],,,,,2026-11-27T18:38:51Z
+401909944,baloncesto,NBA,2026-11-08T03:00Z,finalizado,Final,Portland Trail Blazers,San Antonio Spurs,103,125,[],,,,,2026-11-27T18:38:50Z
+401909943,baloncesto,NBA,2026-11-08T02:00Z,finalizado,Final,Phoenix Suns,Houston Rockets,102,99,[],,,,,2026-11-27T18:38:50Z
+401909942,baloncesto,NBA,2026-11-08T01:30Z,finalizado,Final/OT,Golden State Warriors,Orlando Magic,126,119,[],,,,,2026-11-27T18:38:50Z
+401909940,baloncesto,NBA,2026-11-08T01:00Z,finalizado,Final,Cleveland Cavaliers,New York Knicks,97,109,[],,,,,2026-11-27T18:38:50Z
+401909941,baloncesto,NBA,2026-11-08T01:00Z,finalizado,Final,Oklahoma City Thunder,Washington Wizards,114,75,[],,,,,2026-11-27T18:38:50Z
+401909939,baloncesto,NBA,2026-11-08T00:30Z,finalizado,Final,Atlanta Hawks,Brooklyn Nets,124,121,[],,,,,2026-11-27T18:38:50Z
+401909938,baloncesto,NBA,2026-11-07T22:00Z,finalizado,Final,Indiana Pacers,Denver Nuggets,102,114,[],,,,,2026-11-27T18:38:50Z
+401909294,baloncesto,NBA,2026-11-07T03:00Z,finalizado,Final,Los Angeles Lakers,Portland Trail Blazers,124,118,[],,,,,2026-11-27T18:38:50Z
+401909295,baloncesto,NBA,2026-11-07T03:00Z,finalizado,Final,Sacramento Kings,San Antonio Spurs,109,124,[],,,,,2026-11-27T18:38:50Z
+401909290,baloncesto,NBA,2026-11-07T01:00Z,finalizado,Final,Dallas Mavericks,Utah Jazz,112,100,[],,,,,2026-11-27T18:38:50Z
+401909291,baloncesto,NBA,2026-11-07T01:00Z,finalizado,Final,Memphis Grizzlies,Oklahoma City Thunder,97,128,[],,,,,2026-11-27T18:38:50Z
+401909292,baloncesto,NBA,2026-11-07T01:00Z,finalizado,Final,Milwaukee Bucks,Toronto Raptors,107,121,[],,,,,2026-11-27T18:38:50Z
+401909293,baloncesto,NBA,2026-11-07T01:00Z,finalizado,Final,New Orleans Pelicans,Minnesota Timberwolves,109,115,[],,,,,2026-11-27T18:38:50Z
+401909289,baloncesto,NBA,2026-11-07T00:30Z,finalizado,Final,Cleveland Cavaliers,Philadelphia 76ers,119,95,[],,,,,2026-11-27T18:38:50Z
+401909287,baloncesto,NBA,2026-11-07T00:00Z,finalizado,Final,Atlanta Hawks,Washington Wizards,139,132,[],,,,,2026-11-27T18:38:50Z
+401909288,baloncesto,NBA,2026-11-07T00:00Z,finalizado,Final,Charlotte Hornets,Boston Celtics,80,119,[],,,,,2026-11-27T18:38:50Z
+401909937,baloncesto,NBA,2026-11-06T03:00Z,finalizado,Final,Golden State Warriors,Miami Heat,120,100,[],,,,,2026-11-27T18:38:50Z
+401909936,baloncesto,NBA,2026-11-06T02:00Z,finalizado,Final,Phoenix Suns,Orlando Magic,117,104,[],,,,,2026-11-27T18:38:50Z
+401909935,baloncesto,NBA,2026-11-05T03:30Z,finalizado,Final/OT,LA Clippers,Miami Heat,116,117,[],,,,,2026-11-27T18:38:50Z
+401909934,baloncesto,NBA,2026-11-05T03:00Z,finalizado,Final,Sacramento Kings,Los Angeles Lakers,103,116,[],,,,,2026-11-27T18:38:50Z
+401909933,baloncesto,NBA,2026-11-05T02:30Z,finalizado,Final,San Antonio Spurs,Dallas Mavericks,112,111,[],,,,,2026-11-27T18:38:50Z
+401909931,baloncesto,NBA,2026-11-05T02:00Z,finalizado,Final,Denver Nuggets,Toronto Raptors,128,109,[],,,,,2026-11-27T18:38:50Z
+401909932,baloncesto,NBA,2026-11-05T02:00Z,finalizado,Final,Phoenix Suns,Portland Trail Blazers,119,132,[],,,,,2026-11-27T18:38:50Z
+401909930,baloncesto,NBA,2026-11-05T01:30Z,finalizado,Final,Houston Rockets,Minnesota Timberwolves,107,117,[],,,,,2026-11-27T18:38:50Z
+401909927,baloncesto,NBA,2026-11-05T01:00Z,finalizado,Final,Memphis Grizzlies,Indiana Pacers,103,107,[],,,,,2026-11-27T18:38:50Z
+401909928,baloncesto,NBA,2026-11-05T01:00Z,finalizado,Final/OT,New Orleans Pelicans,Utah Jazz,120,113,[],,,,,2026-11-27T18:38:50Z
+401909929,baloncesto,NBA,2026-11-05T01:00Z,finalizado,Final,Oklahoma City Thunder,Cleveland Cavaliers,124,116,[],,,,,2026-11-27T18:38:50Z
+401909924,baloncesto,NBA,2026-11-05T00:30Z,finalizado,Final,Boston Celtics,Milwaukee Bucks,109,102,[],,,,,2026-11-27T18:38:50Z
+401909925,baloncesto,NBA,2026-11-05T00:30Z,finalizado,Final,Brooklyn Nets,Charlotte Hornets,114,104,[],,,,,2026-11-27T18:38:50Z
+401909926,baloncesto,NBA,2026-11-05T00:30Z,finalizado,Final,New York Knicks,Chicago Bulls,135,105,[],,,,,2026-11-27T18:38:50Z
+401909922,baloncesto,NBA,2026-11-05T00:00Z,finalizado,Final,Detroit Pistons,Philadelphia 76ers,106,112,[],,,,,2026-11-27T18:38:50Z
+401909923,baloncesto,NBA,2026-11-05T00:00Z,finalizado,Final,Washington Wizards,Atlanta Hawks,105,120,[],,,,,2026-11-27T18:38:50Z
+401909919,baloncesto,NBA,2026-11-03T03:00Z,finalizado,Final,Golden State Warriors,Phoenix Suns,116,113,[],,,,,2026-11-27T18:38:49Z
+401909920,baloncesto,NBA,2026-11-03T03:00Z,finalizado,Final,LA Clippers,Toronto Raptors,118,125,[],,,,,2026-11-27T18:38:49Z
+401909921,baloncesto,NBA,2026-11-03T03:00Z,finalizado,Final,Los Angeles Lakers,Miami Heat,138,117,[],,,,,2026-11-27T18:38:49Z
+401909918,baloncesto,NBA,2026-11-03T02:00Z,finalizado,Final,Denver Nuggets,Portland Trail Blazers,110,118,[],,,,,2026-11-27T18:38:49Z
+401909916,baloncesto,NBA,2026-11-03T01:30Z,finalizado,Final,Houston Rockets,Boston Celtics,109,93,[],,,,,2026-11-27T18:38:49Z
+401909917,baloncesto,NBA,2026-11-03T01:30Z,finalizado,Final,San Antonio Spurs,Utah Jazz,119,97,[],,,,,2026-11-27T18:38:49Z
+401909913,baloncesto,NBA,2026-11-03T01:00Z,finalizado,Final,Dallas Mavericks,Sacramento Kings,100,115,[],,,,,2026-11-27T18:38:49Z
+401909914,baloncesto,NBA,2026-11-03T01:00Z,finalizado,Final/OT,Memphis Grizzlies,New Orleans Pelicans,134,135,[],,,,,2026-11-27T18:38:49Z
+401909915,baloncesto,NBA,2026-11-03T01:00Z,finalizado,Final,Minnesota Timberwolves,Milwaukee Bucks,112,100,[],,,,,2026-11-27T18:38:49Z
+401909908,baloncesto,NBA,2026-11-03T00:30Z,finalizado,Final,Charlotte Hornets,Detroit Pistons,91,124,[],,,,,2026-11-27T18:38:49Z
+401909909,baloncesto,NBA,2026-11-03T00:30Z,finalizado,Final,Indiana Pacers,Atlanta Hawks,104,108,[],,,,,2026-11-27T18:38:49Z
+401909910,baloncesto,NBA,2026-11-03T00:30Z,finalizado,Final,New York Knicks,Brooklyn Nets,103,90,[],,,,,2026-11-27T18:38:49Z
+401909911,baloncesto,NBA,2026-11-03T00:30Z,finalizado,Final,Orlando Magic,Washington Wizards,94,103,[],,,,,2026-11-27T18:38:49Z
+401909912,baloncesto,NBA,2026-11-03T00:30Z,finalizado,Final,Philadelphia 76ers,Chicago Bulls,126,107,[],,,,,2026-11-27T18:38:49Z
+401909907,baloncesto,NBA,2026-11-03T00:00Z,finalizado,Final,Cleveland Cavaliers,Oklahoma City Thunder,112,117,[],,,,,2026-11-27T18:38:49Z
+401909906,baloncesto,NBA,2026-11-02T02:00Z,finalizado,Final,Los Angeles Lakers,Toronto Raptors,131,125,[],,,,,2026-11-27T18:38:49Z
+401909905,baloncesto,NBA,2026-11-02T01:30Z,finalizado,Final,Golden State Warriors,LA Clippers,124,112,[],,,,,2026-11-27T18:38:49Z
+401909904,baloncesto,NBA,2026-11-01T22:00Z,finalizado,Final,Indiana Pacers,Brooklyn Nets,90,98,[],,,,,2026-11-27T18:38:49Z
+401909903,baloncesto,NBA,2026-11-01T20:30Z,finalizado,Final,Orlando Magic,Boston Celtics,97,108,[],,,,,2026-11-27T18:38:49Z

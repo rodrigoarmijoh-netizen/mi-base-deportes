@@ -1,0 +1,103 @@
+event_id,deporte,liga,fecha_utc,estado,detalle_estado,local,visitante,marcador_local,marcador_visitante,cuotas_casas,mejor_cuota_local,mejor_cuota_empate,mejor_cuota_visitante,linea_totales,actualizado_utc
+140891,tenis,WTA Tour - ASB Classic,2023-12-31T23:10Z,finalizado,Final,Jaqueline Cristian,Wang Xiyu,1-7-6,6-5-7,[],,,,,2026-11-27T18:39:06Z
+141193,tenis,WTA Tour - Workday Canberra International,2023-12-31T23:10Z,finalizado,Final,Jil Teichmann,Fiona Ferro,1-3,6-6,[],,,,,2026-11-27T18:39:06Z
+141192,tenis,WTA Tour - Workday Canberra International,2023-12-31T23:10Z,finalizado,Final,Daria Snigur,Simona Waltert,6-6,1-3,[],,,,,2026-11-27T18:39:06Z
+170681,tenis,WTA Tour - ASB Classic,2023-12-31T23:05Z,finalizado,Final,Olivia Tjandramulia / Destanee Aiava,Jessika Ponchet / Anna Siskova,4-6,6-7,[],,,,,2026-11-27T18:39:06Z
+141189,tenis,WTA Tour - Workday Canberra International,2023-12-31T23:05Z,finalizado,Final,Celine Naef,Jessica Bouzas Maneiro,2-6-6,6-3-0,[],,,,,2026-11-27T18:39:06Z
+141191,tenis,WTA Tour - Workday Canberra International,2023-12-31T23:05Z,finalizado,Final,Rebecca Peterson,Polina Kudermetova,6-3-6,2-6-1,[],,,,,2026-11-27T18:39:06Z
+168815,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T09:30Z,finalizado,Final,Anastasia Potapova / Yana Sizikova,Talia Gibson / Priscilla Hon,7-7,6-6,[],,,,,2026-11-27T18:39:06Z
+168816,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T08:40Z,finalizado,Final,Daria Saville / Daria Kasatkina,Lidziya Marozava / Monica Niculescu,6-6,2-4,[],,,,,2026-11-27T18:39:06Z
+168838,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T08:25Z,finalizado,Final,Max Purcell / Jordan Thompson,Marc Lopez / Rafael Nadal,6-6,4-4,[],,,,,2026-11-27T18:39:06Z
+168802,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T07:55Z,finalizado,Final,Danielle Collins / Nadiia Kichenok,Shuko Aoyama / Aleksandra Krunic,6-6,2-4,[],,,,,2026-11-27T18:39:06Z
+141183,tenis,WTA Tour - Workday Canberra International,2023-12-31T07:40Z,finalizado,Final,Eva Lys,Ella Seidel,3-2,6-6,[],,,,,2026-11-27T18:39:06Z
+141141,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T07:15Z,finalizado,Final,Cristina Bucsa,Greet Minnen,5-6-6,7-3-1,[],,,,,2026-11-27T18:39:06Z
+168841,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T07:10Z,finalizado,Final,Aslan Karatsev / Roman Safiullin,Andy Murray / Holger Rune,4-6-1,6-3-0,[],,,,,2026-11-27T18:39:06Z
+141196,tenis,ATP Tour - Bank of China Hong Kong Tennis Open,2023-12-31T07:00Z,finalizado,Final,Zsombor Piros,Vitaliy Sachko,3-2,6-6,[],,,,,2026-11-27T18:38:59Z
+141194,tenis,ATP Tour - Bank of China Hong Kong Tennis Open,2023-12-31T07:00Z,finalizado,Final,Liam Broady,Aziz Dougaz,6-6,3-3,[],,,,,2026-11-27T18:38:59Z
+141184,tenis,WTA Tour - Workday Canberra International,2023-12-31T06:45Z,finalizado,Final,Petra Hule,Ann Li,7-6-6,5-7-4,[],,,,,2026-11-27T18:39:06Z
+141181,tenis,WTA Tour - Workday Canberra International,2023-12-31T06:40Z,finalizado,Final,Maria Timofeeva,Anastasia Zakharova,6-4,7-6,[],,,,,2026-11-27T18:39:06Z
+168845,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T06:15Z,finalizado,Final,N.Sriram Balaji / Victor Vlad Cornea,Grigor Dimitrov / Sebastian Korda,6-5-0,2-7-1,[],,,,,2026-11-27T18:39:06Z
+141177,tenis,WTA Tour - Workday Canberra International,2023-12-31T06:10Z,finalizado,Final,Lea Boskovic,Anastasia Tikhonova,6-6,1-2,[],,,,,2026-11-27T18:39:06Z
+168852,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T06:00Z,finalizado,Final,Matwe Middelkoop / Denys Molchanov,Ugo Humbert / Ben Shelton,4-6,6-7,[],,,,,2026-11-27T18:39:06Z
+141172,tenis,WTA Tour - Workday Canberra International,2023-12-31T05:55Z,finalizado,Final,Yuriko Lily Miyazaki,Rebecca Marino,6-6-3,7-3-6,[],,,,,2026-11-27T18:39:06Z
+140298,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T05:40Z,finalizado,Final,Luca Van Assche,Aleksandr Shevchenko,3-2,6-6,[],,,,,2026-11-27T18:39:06Z
+168850,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T05:40Z,finalizado,Final,Nicolas Barrientos / Rafael Matos,Daniel Altmaier / Yannick Hanfmann,6-6,2-4,[],,,,,2026-11-27T18:39:06Z
+141201,tenis,ATP Tour - Bank of China Hong Kong Tennis Open,2023-12-31T05:30Z,finalizado,Final,Hong Kit Wong,Terence Atmane,4-2,6-6,[],,,,,2026-11-27T18:38:59Z
+141199,tenis,ATP Tour - Bank of China Hong Kong Tennis Open,2023-12-31T05:30Z,finalizado,Final,Roman Andres Burruchaga,Joris De Loore,6-7-6,7-6-4,[],,,,,2026-11-27T18:38:59Z
+141197,tenis,ATP Tour - Bank of China Hong Kong Tennis Open,2023-12-31T05:30Z,finalizado,Final,Jaume Munar,Otto Virtanen,6-3-4,3-6-6,[],,,,,2026-11-27T18:38:59Z
+141185,tenis,WTA Tour - Workday Canberra International,2023-12-31T05:30Z,finalizado,Final,Darja Semenistaja,Kaylah McPhee,3-4,6-6,[],,,,,2026-11-27T18:39:06Z
+140294,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T05:00Z,finalizado,Final,Alexei Popyrin,Christopher O'Connell,6-6-7,4-7-6,[],,,,,2026-11-27T18:39:06Z
+141138,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T04:30Z,finalizado,Final,Ana Bogdan,Marta Kostyuk,6-3-3,4-6-6,[],,,,,2026-11-27T18:39:06Z
+141178,tenis,WTA Tour - Workday Canberra International,2023-12-31T04:30Z,finalizado,Final,Katherine Sebov,Jana Kolodynska,6-6,4-4,[],,,,,2026-11-27T18:39:06Z
+141171,tenis,WTA Tour - Workday Canberra International,2023-12-31T04:15Z,finalizado,Final,Veronika Erjavec,Noma Noha Akugue,6-7-6,7-6-4,[],,,,,2026-11-27T18:39:06Z
+141200,tenis,ATP Tour - Bank of China Hong Kong Tennis Open,2023-12-31T04:00Z,finalizado,Final,Marc-Andrea Huesler,Sho Shimabukuro,6-6,2-4,[],,,,,2026-11-27T18:38:59Z
+141198,tenis,ATP Tour - Bank of China Hong Kong Tennis Open,2023-12-31T04:00Z,finalizado,Final,Jan Choinski,Zizou Bergs,6-6,2-2,[],,,,,2026-11-27T18:38:59Z
+141195,tenis,ATP Tour - Bank of China Hong Kong Tennis Open,2023-12-31T04:00Z,finalizado,Final,Taro Daniel,Tsz Fu Wong,6-6,0-3,[],,,,,2026-11-27T18:38:59Z
+141173,tenis,WTA Tour - Workday Canberra International,2023-12-31T04:00Z,finalizado,Final,Rebecca Peterson,Nigina Abduraimova,6-6,3-4,[],,,,,2026-11-27T18:39:06Z
+141131,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T03:30Z,finalizado,Final,Daniel Elahi Galan,Li Tu,3-6,6-7,[],,,,,2026-11-27T18:39:06Z
+141159,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T03:00Z,finalizado,Final,Katerina Siniakova,Sloane Stephens,5-3,7-6,[],,,,,2026-11-27T18:39:06Z
+141127,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T03:00Z,finalizado,Final,Gregoire Barrere,James Duckworth,1-6,6-7,[],,,,,2026-11-27T18:39:06Z
+141128,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T03:00Z,finalizado,Final,Alex Michelsen,Diego Schwartzman,6-6,1-4,[],,,,,2026-11-27T18:39:06Z
+141144,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T02:40Z,finalizado,Final,Peyton Stearns,Camila Giorgi,7-2-3,5-6-6,[],,,,,2026-11-27T18:39:06Z
+141161,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T02:30Z,finalizado,Final,Anna Karolina Schmiedlova,Caroline Dolehide,3-6-6,6-4-2,[],,,,,2026-11-27T18:39:06Z
+141170,tenis,WTA Tour - Workday Canberra International,2023-12-31T02:15Z,finalizado,Final,Polina Kudermetova,Katarina Zavatska,7-6,5-2,[],,,,,2026-11-27T18:39:06Z
+141126,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T01:30Z,finalizado,Final,Tomas Machac,Aleksandar Kovacevic,6-6,4-2,[],,,,,2026-11-27T18:39:06Z
+141129,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T01:30Z,finalizado,Final,Dominic Thiem,Giulio Zeppieri,3-6-6,6-4-4,[],,,,,2026-11-27T18:39:06Z
+141182,tenis,WTA Tour - Workday Canberra International,2023-12-31T01:25Z,finalizado,Final,Raluka Serban,Simona Waltert,6-6-3,7-4-6,[],,,,,2026-11-27T18:39:06Z
+141152,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T01:10Z,finalizado,Final,Anna Kalinskaya,Bernarda Pera,6-6,2-1,[],,,,,2026-11-27T18:39:06Z
+141165,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T01:10Z,finalizado,Final,Arina Rodionova,Martina Trevisan,6-6,3-2,[],,,,,2026-11-27T18:39:06Z
+141166,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T01:10Z,finalizado,Final,Diana Shnaider,Mirra Andreeva,2-3,6-6,[],,,,,2026-11-27T18:39:06Z
+141130,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-31T01:00Z,finalizado,Final,Lukas Klein,Maxime Cressy,4-7-6,6-6-4,[],,,,,2026-11-27T18:39:06Z
+141174,tenis,WTA Tour - Workday Canberra International,2023-12-31T00:55Z,finalizado,Final,Daria Snigur,Tina Nadine Smith,7-6,5-2,[],,,,,2026-11-27T18:39:06Z
+141180,tenis,WTA Tour - Workday Canberra International,2023-12-31T00:55Z,finalizado,Final,Alice Robbe,Jessica Bouzas Maneiro,2-3,6-6,[],,,,,2026-11-27T18:39:06Z
+141133,tenis,WTA Tour - ASB Classic,2023-12-31T00:00Z,finalizado,Final,Tereza Martincova,Carole Monnet,7-6,5-2,[],,,,,2026-11-27T18:39:06Z
+141134,tenis,WTA Tour - ASB Classic,2023-12-30T23:45Z,finalizado,Final,Elena-Gabriela Ruse,Jule Niemeier,6-3-6,0-6-3,[],,,,,2026-11-27T18:39:06Z
+141137,tenis,WTA Tour - ASB Classic,2023-12-30T23:45Z,finalizado,Final,Sachia Vickery,Suzan Lamens,6-6,0-1,[],,,,,2026-11-27T18:39:06Z
+141175,tenis,WTA Tour - Workday Canberra International,2023-12-30T23:05Z,finalizado,Final,Jil Teichmann,Ivana Popovic,6-6,4-4,[],,,,,2026-11-27T18:39:06Z
+141176,tenis,WTA Tour - Workday Canberra International,2023-12-30T23:05Z,finalizado,Final,Elvina Kalieva,Fiona Ferro,5-1,7-6,[],,,,,2026-11-27T18:39:06Z
+141179,tenis,WTA Tour - Workday Canberra International,2023-12-30T23:05Z,finalizado,Final,Celine Naef,Alexandra Eala,6-7,4-5,[],,,,,2026-11-27T18:39:06Z
+141132,tenis,WTA Tour - ASB Classic,2023-12-30T22:05Z,finalizado,Final,Brenda Fruhvirtova,Himeno Sakatsume,6-6,4-2,[],,,,,2026-11-27T18:39:06Z
+141135,tenis,WTA Tour - ASB Classic,2023-12-30T22:05Z,finalizado,Final,McCartney Kessler,Ya Yi Yang,7-6,5-4,[],,,,,2026-11-27T18:39:06Z
+141136,tenis,WTA Tour - ASB Classic,2023-12-30T22:05Z,finalizado,Final,Viktoria Hruncakova,Lulu Sun,6-6,7-7,[],,,,,2026-11-27T18:39:06Z
+141097,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-30T07:35Z,finalizado,Final,Aliaksandra Sasnovich,Zeynep Sonmez,4-5,6-7,[],,,,,2026-11-27T18:39:06Z
+141090,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-30T06:20Z,finalizado,Final,Mai Hontama,Julia Riera,7-1-1,6-6-6,[],,,,,2026-11-27T18:39:06Z
+141099,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-30T06:00Z,finalizado,Final,Dayana Yastremska,Yuliia Starodubtseva,6-6,3-3,[],,,,,2026-11-27T18:39:06Z
+141118,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-30T05:30Z,finalizado,Final,Daniel Elahi Galan,Andrey Kuznetsov,7-6,5-3,[],,,,,2026-11-27T18:39:06Z
+141119,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-30T05:30Z,finalizado,Final,Li Tu,Francisco Comesana,7-5-7,6-7-6,[],,,,,2026-11-27T18:39:06Z
+141123,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-30T05:30Z,finalizado,Final,Gregoire Barrere,Dane Sweeny,6-6,3-0,[],,,,,2026-11-27T18:39:06Z
+141120,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-30T04:00Z,finalizado,Final,Alex Michelsen,Alessandro Giannessi,6-6,3-2,[],,,,,2026-11-27T18:39:06Z
+141121,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-30T04:00Z,finalizado,Final,Jacob Bradshaw,Diego Schwartzman,2-4,6-6,[],,,,,2026-11-27T18:39:06Z
+141124,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-30T04:00Z,finalizado,Final,Philip Sekulic,James Duckworth,6-4,7-6,[],,,,,2026-11-27T18:39:06Z
+141102,tenis,WTA Tour - ASB Classic,2023-12-30T03:55Z,finalizado,Final,Elena-Gabriela Ruse,Anna Danilina,6-6,3-3,[],,,,,2026-11-27T18:39:06Z
+141107,tenis,WTA Tour - ASB Classic,2023-12-30T03:15Z,finalizado,Final,Elysia Bolton,Jule Niemeier,3-4,6-6,[],,,,,2026-11-27T18:39:06Z
+141100,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-30T02:50Z,finalizado,Final,Timea Babos,Talia Gibson,5-7-6,7-5-2,[],,,,,2026-11-27T18:39:06Z
+141109,tenis,WTA Tour - ASB Classic,2023-12-30T02:45Z,finalizado,Retired,Harmony Tan,Suzan Lamens,6-0-0,3-6-3,[],,,,,2026-11-27T18:39:06Z
+141114,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-30T02:30Z,finalizado,Final,Dominic Thiem,James McCabe,2-7-6,6-6-4,[],,,,,2026-11-27T18:39:06Z
+141115,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-30T02:30Z,finalizado,Final,Omar Jasika,Giulio Zeppieri,5-3,7-6,[],,,,,2026-11-27T18:39:06Z
+141122,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-30T02:30Z,finalizado,Final,Federico Gaio,Aleksandar Kovacevic,6-2,7-6,[],,,,,2026-11-27T18:39:06Z
+141108,tenis,WTA Tour - ASB Classic,2023-12-30T02:30Z,finalizado,Final,Valentina Ivanov,Ya Yi Yang,3-3,6-6,[],,,,,2026-11-27T18:39:06Z
+141101,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-30T02:05Z,finalizado,Final,Hailey Baptiste,Sofya Lansere,6-7,3-5,[],,,,,2026-11-27T18:39:06Z
+141111,tenis,WTA Tour - ASB Classic,2023-12-30T01:30Z,finalizado,Final,Jade Otway,Carole Monnet,3-3,6-6,[],,,,,2026-11-27T18:39:06Z
+141098,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-30T01:25Z,finalizado,Final,Olivia Gadecki,Valeria Savinykh,6-6,3-2,[],,,,,2026-11-27T18:39:06Z
+141113,tenis,WTA Tour - ASB Classic,2023-12-30T01:25Z,finalizado,Final,Sachia Vickery,Alexandra Bozovic,6-6,0-3,[],,,,,2026-11-27T18:39:06Z
+141116,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-30T01:00Z,finalizado,Final,Quentin Halys,Lukas Klein,4-6,6-7,[],,,,,2026-11-27T18:39:06Z
+141117,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-30T01:00Z,finalizado,Final,Ryan Peniston,Maxime Cressy,4-4,6-6,[],,,,,2026-11-27T18:39:06Z
+141125,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-30T01:00Z,finalizado,Final,Tomas Machac,Blake Ellis,7-6,6-2,[],,,,,2026-11-27T18:39:06Z
+141110,tenis,WTA Tour - ASB Classic,2023-12-30T00:25Z,finalizado,Final,Tereza Martincova,Anna Siskova,6-6,0-0,[],,,,,2026-11-27T18:39:06Z
+141104,tenis,WTA Tour - ASB Classic,2023-12-30T00:15Z,finalizado,Final,Lulu Sun,Destanee Aiava,6-6,2-2,[],,,,,2026-11-27T18:39:06Z
+141105,tenis,WTA Tour - ASB Classic,2023-12-30T00:05Z,finalizado,Final,Jessika Ponchet,McCartney Kessler,2-7-3,6-6-6,[],,,,,2026-11-27T18:39:06Z
+141112,tenis,WTA Tour - ASB Classic,2023-12-29T22:50Z,finalizado,Final,Viktoria Hruncakova,Bethanie Mattek-Sands,6-6,1-3,[],,,,,2026-11-27T18:39:06Z
+141103,tenis,WTA Tour - ASB Classic,2023-12-29T22:10Z,finalizado,Final,Carol Zhao,Himeno Sakatsume,1-3,6-6,[],,,,,2026-11-27T18:39:06Z
+141106,tenis,WTA Tour - ASB Classic,2023-12-29T22:10Z,finalizado,Final,Brenda Fruhvirtova,Elyse Tse,6-7,1-5,[],,,,,2026-11-27T18:39:06Z
+141085,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-29T08:40Z,finalizado,Final,Aliaksandra Sasnovich,Seone Mendez,6-6,1-3,[],,,,,2026-11-27T18:39:06Z
+141089,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-29T08:00Z,finalizado,Final,Dayana Yastremska,Su-Wei Hsieh,6-6,2-2,[],,,,,2026-11-27T18:39:06Z
+141084,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-29T07:40Z,finalizado,Final,Zeynep Sonmez,Heather Watson,3-6-6,6-1-3,[],,,,,2026-11-27T18:39:06Z
+141086,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-29T05:50Z,finalizado,Final,Talia Gibson,Leolia Jeanjean,4-6-6,6-3-4,[],,,,,2026-11-27T18:39:06Z
+141088,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-29T05:35Z,finalizado,Final,Maddison Inglis,Yuliia Starodubtseva,3-6-4,6-2-6,[],,,,,2026-11-27T18:39:06Z
+141095,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-29T05:10Z,finalizado,Final,Rebecca Sramkova,Timea Babos,6-4,7-6,[],,,,,2026-11-27T18:39:06Z
+141087,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-29T03:10Z,finalizado,Final,Priscilla Hon,Julia Riera,6-6-3,3-7-6,[],,,,,2026-11-27T18:39:06Z
+141096,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-29T02:50Z,finalizado,Final,Mai Hontama,Chloe Paquet,7-6,5-3,[],,,,,2026-11-27T18:39:06Z
+141094,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-29T02:30Z,finalizado,Final,Jaimee Fourlis,Valeria Savinykh,7-5-2,6-7-6,[],,,,,2026-11-27T18:39:06Z
+141091,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-29T01:30Z,finalizado,Final,Hailey Baptiste,Gabriela Knutson,6-6,1-0,[],,,,,2026-11-27T18:39:06Z
+141092,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-29T01:30Z,finalizado,Final,Sofya Lansere,Martina Capurro Taborda,6-6,2-1,[],,,,,2026-11-27T18:39:06Z
+141093,tenis,WTA Tour - Brisbane International presented by ANZ,2023-12-29T01:30Z,finalizado,Final,Olivia Gadecki,Aleksandra Krunic,7-6,5-0,[],,,,,2026-11-27T18:39:06Z

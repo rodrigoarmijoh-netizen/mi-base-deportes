@@ -1,1 +1,58 @@
 event_id,deporte,liga,fecha_utc,estado,detalle_estado,local,visitante,marcador_local,marcador_visitante,cuotas_casas,mejor_cuota_local,mejor_cuota_empate,mejor_cuota_visitante,linea_totales,actualizado_utc
+401909326,baloncesto,NBA,2026-11-28T00:00Z,proximo,11/27 - 7:00 PM EST,New York Knicks,Miami Heat,0,0,"[{""casa"": ""Draft Kings"", ""local"": 1.617, ""empate"": null, ""visitante"": 2.36, ""totales"": 222.5}]",1.617,,2.36,222.5,2026-11-27T18:38:56Z
+401909327,baloncesto,NBA,2026-11-28T00:30Z,proximo,11/27 - 7:30 PM EST,Detroit Pistons,Milwaukee Bucks,0,0,"[{""casa"": ""Draft Kings"", ""local"": 1.221, ""empate"": null, ""visitante"": 4.51, ""totales"": 219.5}]",1.221,,4.51,219.5,2026-11-27T18:38:56Z
+401909328,baloncesto,NBA,2026-11-28T00:30Z,proximo,11/27 - 7:30 PM EST,Indiana Pacers,Philadelphia 76ers,0,0,"[{""casa"": ""Draft Kings"", ""local"": 2.42, ""empate"": null, ""visitante"": 1.588, ""totales"": 229.5}]",2.42,,1.588,229.5,2026-11-27T18:38:56Z
+401909329,baloncesto,NBA,2026-11-28T00:30Z,proximo,11/27 - 7:30 PM EST,Toronto Raptors,Brooklyn Nets,0,0,"[{""casa"": ""Draft Kings"", ""local"": 1.267, ""empate"": null, ""visitante"": 3.98, ""totales"": 219.5}]",1.267,,3.98,219.5,2026-11-27T18:38:56Z
+401909330,baloncesto,NBA,2026-11-28T01:00Z,proximo,11/27 - 8:00 PM EST,Boston Celtics,Atlanta Hawks,0,0,"[{""casa"": ""Draft Kings"", ""local"": 1.267, ""empate"": null, ""visitante"": 3.98, ""totales"": 223.5}]",1.267,,3.98,223.5,2026-11-27T18:38:56Z
+401909331,baloncesto,NBA,2026-11-28T01:30Z,proximo,11/27 - 8:30 PM EST,Minnesota Timberwolves,Memphis Grizzlies,0,0,"[{""casa"": ""Draft Kings"", ""local"": 1.556, ""empate"": null, ""visitante"": 2.51, ""totales"": 222.5}]",1.556,,2.51,222.5,2026-11-27T18:38:56Z
+401909332,baloncesto,NBA,2026-11-28T02:00Z,proximo,11/27 - 9:00 PM EST,Phoenix Suns,Dallas Mavericks,0,0,"[{""casa"": ""Draft Kings"", ""local"": 1.826, ""empate"": null, ""visitante"": 2.03, ""totales"": 226.5}]",1.826,,2.03,226.5,2026-11-27T18:38:56Z
+401909333,baloncesto,NBA,2026-11-28T02:30Z,proximo,11/27 - 9:30 PM EST,San Antonio Spurs,Los Angeles Lakers,0,0,"[{""casa"": ""Draft Kings"", ""local"": 1.422, ""empate"": null, ""visitante"": 2.96, ""totales"": 226.5}]",1.422,,2.96,226.5,2026-11-27T18:38:56Z
+401909334,baloncesto,NBA,2026-11-28T02:30Z,proximo,11/27 - 9:30 PM EST,Utah Jazz,Denver Nuggets,0,0,"[{""casa"": ""Draft Kings"", ""local"": 4.41, ""empate"": null, ""visitante"": 1.228, ""totales"": 230.5}]",4.41,,1.228,230.5,2026-11-27T18:38:56Z
+401909335,baloncesto,NBA,2026-11-28T02:30Z,proximo,11/27 - 9:30 PM EST,LA Clippers,New Orleans Pelicans,0,0,"[{""casa"": ""Draft Kings"", ""local"": 1.741, ""empate"": null, ""visitante"": 2.14, ""totales"": 230.5}]",1.741,,2.14,230.5,2026-11-27T18:38:56Z
+401909336,baloncesto,NBA,2026-11-28T02:30Z,proximo,11/27 - 9:30 PM EST,Portland Trail Blazers,Golden State Warriors,0,0,"[{""casa"": ""Draft Kings"", ""local"": 1.244, ""empate"": null, ""visitante"": 4.22, ""totales"": 219.5}]",1.244,,4.22,219.5,2026-11-27T18:38:56Z
+401910046,baloncesto,NBA,2026-11-28T22:00Z,proximo,11/28 - 5:00 PM EST,Washington Wizards,Orlando Magic,0,0,[],,,,,2026-11-27T18:38:57Z
+401910047,baloncesto,NBA,2026-11-28T23:00Z,proximo,11/28 - 6:00 PM EST,Charlotte Hornets,Brooklyn Nets,0,0,[],,,,,2026-11-27T18:38:57Z
+401910048,baloncesto,NBA,2026-11-29T01:00Z,proximo,11/28 - 8:00 PM EST,Chicago Bulls,Indiana Pacers,0,0,[],,,,,2026-11-27T18:38:57Z
+401910049,baloncesto,NBA,2026-11-29T01:00Z,proximo,11/28 - 8:00 PM EST,Milwaukee Bucks,Oklahoma City Thunder,0,0,[],,,,,2026-11-27T18:38:57Z
+401910050,baloncesto,NBA,2026-11-29T01:30Z,proximo,11/28 - 8:30 PM EST,Houston Rockets,Philadelphia 76ers,0,0,[],,,,,2026-11-27T18:38:57Z
+401910054,baloncesto,NBA,2026-11-29T20:30Z,proximo,11/29 - 3:30 PM EST,Cleveland Cavaliers,Miami Heat,0,0,[],,,,,2026-11-27T18:38:57Z
+401910051,baloncesto,NBA,2026-11-29T21:00Z,proximo,11/29 - 4:00 PM EST,Memphis Grizzlies,Los Angeles Lakers,0,0,[],,,,,2026-11-27T18:38:57Z
+401910052,baloncesto,NBA,2026-11-29T21:00Z,proximo,11/29 - 4:00 PM EST,San Antonio Spurs,Boston Celtics,0,0,[],,,,,2026-11-27T18:38:57Z
+401910053,baloncesto,NBA,2026-11-29T22:00Z,proximo,11/29 - 5:00 PM EST,Utah Jazz,Phoenix Suns,0,0,[],,,,,2026-11-27T18:38:57Z
+401910055,baloncesto,NBA,2026-11-29T23:00Z,proximo,11/29 - 6:00 PM EST,Detroit Pistons,Orlando Magic,0,0,[],,,,,2026-11-27T18:38:57Z
+401910056,baloncesto,NBA,2026-11-29T23:00Z,proximo,11/29 - 6:00 PM EST,New York Knicks,Atlanta Hawks,0,0,[],,,,,2026-11-27T18:38:57Z
+401910057,baloncesto,NBA,2026-11-29T23:00Z,proximo,11/29 - 6:00 PM EST,Toronto Raptors,Denver Nuggets,0,0,[],,,,,2026-11-27T18:38:57Z
+401910058,baloncesto,NBA,2026-11-29T23:00Z,proximo,11/29 - 6:00 PM EST,Portland Trail Blazers,New Orleans Pelicans,0,0,[],,,,,2026-11-27T18:38:57Z
+401910059,baloncesto,NBA,2026-11-30T01:30Z,proximo,11/29 - 8:30 PM EST,Golden State Warriors,LA Clippers,0,0,[],,,,,2026-11-27T18:38:57Z
+401910060,baloncesto,NBA,2026-11-30T02:00Z,proximo,11/29 - 9:00 PM EST,Sacramento Kings,Minnesota Timberwolves,0,0,[],,,,,2026-11-27T18:38:57Z
+401910061,baloncesto,NBA,2026-12-01T00:00Z,proximo,11/30 - 7:00 PM EST,Charlotte Hornets,Washington Wizards,0,0,[],,,,,2026-11-27T18:38:57Z
+401910062,baloncesto,NBA,2026-12-01T00:00Z,proximo,11/30 - 7:00 PM EST,Detroit Pistons,Denver Nuggets,0,0,[],,,,,2026-11-27T18:38:57Z
+401910063,baloncesto,NBA,2026-12-01T00:30Z,proximo,11/30 - 7:30 PM EST,Brooklyn Nets,Oklahoma City Thunder,0,0,[],,,,,2026-11-27T18:38:57Z
+401910064,baloncesto,NBA,2026-12-01T00:30Z,proximo,11/30 - 7:30 PM EST,Houston Rockets,Los Angeles Lakers,0,0,[],,,,,2026-11-27T18:38:57Z
+401910065,baloncesto,NBA,2026-12-01T01:00Z,proximo,11/30 - 8:00 PM EST,Dallas Mavericks,Boston Celtics,0,0,[],,,,,2026-11-27T18:38:57Z
+401910066,baloncesto,NBA,2026-12-01T01:00Z,proximo,11/30 - 8:00 PM EST,Milwaukee Bucks,San Antonio Spurs,0,0,[],,,,,2026-11-27T18:38:57Z
+401910067,baloncesto,NBA,2026-12-01T03:00Z,proximo,11/30 - 10:00 PM EST,Sacramento Kings,New Orleans Pelicans,0,0,[],,,,,2026-11-27T18:38:57Z
+401910068,baloncesto,NBA,2026-12-02T00:00Z,proximo,12/1 - 7:00 PM EST,Cleveland Cavaliers,Indiana Pacers,0,0,[],,,,,2026-11-27T18:38:58Z
+401910069,baloncesto,NBA,2026-12-02T00:00Z,proximo,12/1 - 7:00 PM EST,Philadelphia 76ers,Memphis Grizzlies,0,0,[],,,,,2026-11-27T18:38:58Z
+401910070,baloncesto,NBA,2026-12-02T00:30Z,proximo,12/1 - 7:30 PM EST,Miami Heat,Atlanta Hawks,0,0,[],,,,,2026-11-27T18:38:58Z
+401910071,baloncesto,NBA,2026-12-02T01:00Z,proximo,12/1 - 8:00 PM EST,Chicago Bulls,New York Knicks,0,0,[],,,,,2026-11-27T18:38:58Z
+401910072,baloncesto,NBA,2026-12-02T01:30Z,proximo,12/1 - 8:30 PM EST,Houston Rockets,Toronto Raptors,0,0,[],,,,,2026-11-27T18:38:58Z
+401910073,baloncesto,NBA,2026-12-02T02:00Z,proximo,12/1 - 9:00 PM EST,Phoenix Suns,LA Clippers,0,0,[],,,,,2026-11-27T18:38:58Z
+401910075,baloncesto,NBA,2026-12-02T03:00Z,proximo,12/1 - 10:00 PM EST,Golden State Warriors,Utah Jazz,0,0,[],,,,,2026-11-27T18:38:58Z
+401910074,baloncesto,NBA,2026-12-02T04:00Z,proximo,12/1 - 11:00 PM EST,Portland Trail Blazers,Minnesota Timberwolves,0,0,[],,,,,2026-11-27T18:38:58Z
+401910076,baloncesto,NBA,2026-12-03T00:00Z,proximo,12/2 - 7:00 PM EST,Detroit Pistons,Memphis Grizzlies,0,0,[],,,,,2026-11-27T18:38:58Z
+401910077,baloncesto,NBA,2026-12-03T00:00Z,proximo,12/2 - 7:00 PM EST,Philadelphia 76ers,Denver Nuggets,0,0,[],,,,,2026-11-27T18:38:58Z
+401910078,baloncesto,NBA,2026-12-03T00:30Z,proximo,12/2 - 7:30 PM EST,Boston Celtics,Charlotte Hornets,0,0,[],,,,,2026-11-27T18:38:58Z
+401910079,baloncesto,NBA,2026-12-03T01:00Z,proximo,12/2 - 8:00 PM EST,Dallas Mavericks,Orlando Magic,0,0,[],,,,,2026-11-27T18:38:58Z
+401910080,baloncesto,NBA,2026-12-03T01:00Z,proximo,12/2 - 8:00 PM EST,Milwaukee Bucks,New York Knicks,0,0,[],,,,,2026-11-27T18:38:58Z
+401910081,baloncesto,NBA,2026-12-03T01:00Z,proximo,12/2 - 8:00 PM EST,New Orleans Pelicans,Los Angeles Lakers,0,0,[],,,,,2026-11-27T18:38:58Z
+401910082,baloncesto,NBA,2026-12-03T01:00Z,proximo,12/2 - 8:00 PM EST,Oklahoma City Thunder,Brooklyn Nets,0,0,[],,,,,2026-11-27T18:38:58Z
+401910083,baloncesto,NBA,2026-12-03T02:00Z,proximo,12/2 - 9:00 PM EST,Phoenix Suns,Sacramento Kings,0,0,[],,,,,2026-11-27T18:38:58Z
+401910084,baloncesto,NBA,2026-12-03T03:30Z,proximo,12/2 - 10:30 PM EST,LA Clippers,Minnesota Timberwolves,0,0,[],,,,,2026-11-27T18:38:58Z
+401910085,baloncesto,NBA,2026-12-04T00:00Z,proximo,12/3 - 7:00 PM EST,Atlanta Hawks,Indiana Pacers,0,0,[],,,,,2026-11-27T18:38:58Z
+401910086,baloncesto,NBA,2026-12-04T00:30Z,proximo,12/3 - 7:30 PM EST,Miami Heat,Washington Wizards,0,0,[],,,,,2026-11-27T18:38:58Z
+401910087,baloncesto,NBA,2026-12-04T01:00Z,proximo,12/3 - 8:00 PM EST,Chicago Bulls,Cleveland Cavaliers,0,0,[],,,,,2026-11-27T18:38:58Z
+401910088,baloncesto,NBA,2026-12-04T01:00Z,proximo,12/3 - 8:00 PM EST,San Antonio Spurs,Toronto Raptors,0,0,[],,,,,2026-11-27T18:38:58Z
+401910089,baloncesto,NBA,2026-12-04T03:00Z,proximo,12/3 - 10:00 PM EST,Portland Trail Blazers,Utah Jazz,0,0,[],,,,,2026-11-27T18:38:58Z
+401909450,baloncesto,NBA,2026-12-04T05:00Z,proximo,TBD,TBD,TBD,0,0,[],,,,,2026-11-27T18:38:59Z
+401909451,baloncesto,NBA,2026-12-04T05:00Z,proximo,TBD,TBD,TBD,0,0,[],,,,,2026-11-27T18:38:59Z
