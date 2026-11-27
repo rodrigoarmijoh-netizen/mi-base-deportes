@@ -3,10 +3,12 @@ import json
 import os
 import sqlite3
 import sys
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
-# Cabeceras estándar de navegador para evitar bloqueos 403 en GitHub Actions
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
     "Accept": "application/json, text/plain, */*",
@@ -14,41 +16,43 @@ HEADERS = {
     "Referer": "https://www.espn.com/",
 }
 
-# (sport_api, league_slug, nombre_liga, deporte_fallback_tsdb)
+# Cuántos años hacia atrás descargar en la carga histórica inicial (2026 -> incluye 2024, 2025 y 2026)
+ANIOS_ATRAS = 2
+
 CATALOGO = {
     "futbol": [
-        ("soccer", "chi.1", "Primera División Chile", "Soccer"),
-        ("soccer", "arg.1", "Liga Profesional Argentina", "Soccer"),
-        ("soccer", "bra.1", "Brasileirao", "Soccer"),
-        ("soccer", "conmebol.libertadores", "Copa Libertadores", "Soccer"),
-        ("soccer", "conmebol.sudamericana", "Copa Sudamericana", "Soccer"),
-        ("soccer", "esp.1", "LaLiga España", "Soccer"),
-        ("soccer", "eng.1", "Premier League", "Soccer"),
-        ("soccer", "ita.1", "Serie A Italia", "Soccer"),
-        ("soccer", "ger.1", "Bundesliga", "Soccer"),
-        ("soccer", "fra.1", "Ligue 1", "Soccer"),
-        ("soccer", "uefa.champions", "Champions League", "Soccer"),
-        ("soccer", "mex.1", "Liga MX", "Soccer"),
-        ("soccer", "usa.1", "MLS", "Soccer"),
+        ("soccer", "chi.1", "Primera División Chile"),
+        ("soccer", "arg.1", "Liga Profesional Argentina"),
+        ("soccer", "bra.1", "Brasileirao"),
+        ("soccer", "conmebol.libertadores", "Copa Libertadores"),
+        ("soccer", "conmebol.sudamericana", "Copa Sudamericana"),
+        ("soccer", "esp.1", "LaLiga España"),
+        ("soccer", "eng.1", "Premier League"),
+        ("soccer", "ita.1", "Serie A Italia"),
+        ("soccer", "ger.1", "Bundesliga"),
+        ("soccer", "fra.1", "Ligue 1"),
+        ("soccer", "uefa.champions", "Champions League"),
+        ("soccer", "mex.1", "Liga MX"),
+        ("soccer", "usa.1", "MLS"),
     ],
     "baloncesto": [
-        ("basketball", "nba", "NBA", "Basketball"),
+        ("basketball", "nba", "NBA"),
     ],
     "tenis": [
-        ("tennis", "atp", "ATP Tour", "Tennis"),
-        ("tennis", "wta", "WTA Tour", "Tennis"),
+        ("tennis", "atp", "ATP Tour"),
+        ("tennis", "wta", "WTA Tour"),
     ],
     "mma": [
-        ("mma", "ufc", "UFC", "Fighting"),
+        ("mma", "ufc", "UFC"),
     ],
     "futbol_americano": [
-        ("football", "nfl", "NFL", "American Football"),
+        ("football", "nfl", "NFL"),
     ],
     "beisbol": [
-        ("baseball", "mlb", "MLB", "Baseball"),
+        ("baseball", "mlb", "MLB"),
     ],
     "hockey": [
-        ("hockey", "nhl", "NHL", "Ice Hockey"),
+        ("hockey", "nhl", "NHL"),
     ],
 }
 
@@ -58,6 +62,15 @@ COLUMNAS = [
     "cuotas_casas", "mejor_cuota_local", "mejor_cuota_empate",
     "mejor_cuota_visitante", "linea_totales", "actualizado_utc"
 ]
+
+
+def crear_sesion():
+    session = requests.Session()
+    retries = Retry(total=3, backoff_factor=0.5, status_forcelist=[429, 500, 502, 503, 504])
+    adapter = HTTPAdapter(max_retries=retries, pool_connections=12, pool_maxsize=12)
+    session.mount("https://", adapter)
+    session.headers.update(HEADERS)
+    return session
 
 
 def americana_a_decimal(valor):
@@ -136,7 +149,7 @@ def marcador_participante(comp_obj):
     return "-".join(sets) if sets else ""
 
 
-def procesar_competicion(session, comp, sport_key, sport_api, league_slug, liga_nombre, event_id):
+def procesar_competicion(session, comp, sport_key, sport_api, league_slug, liga_nombre, event_id, permitir_detalle_cuotas=True):
     competitors = comp.get("competitors", [])
     if len(competitors) < 2:
         return None
@@ -149,6 +162,8 @@ def procesar_competicion(session, comp, sport_key, sport_api, league_slug, liga_
     estado = {"pre": "proximo", "in": "en_vivo", "post": "finalizado"}.get(raw_state, raw_state)
 
     comp_id = str(comp.get("id", event_id))
+    consultar_detalle = permitir_detalle_cuotas and (estado in ("proximo", "en_vivo"))
+
     casas, m_loc, m_emp, m_vis, linea = extraer_cuotas(
         session,
         sport_api,
@@ -156,7 +171,7 @@ def procesar_competicion(session, comp, sport_key, sport_api, league_slug, liga_
         event_id,
         comp_id,
         comp.get("odds", []),
-        consultar_detalle=(estado in ("proximo", "en_vivo")),
+        consultar_detalle=consultar_detalle,
     )
 
     return {
@@ -179,98 +194,103 @@ def procesar_competicion(session, comp, sport_key, sport_api, league_slug, liga_
     }
 
 
-def extraer_eventos_json(session, data, registros, sport_key, sport_api, slug, liga_nombre):
+def extraer_eventos_json(session, data, sport_key, sport_api, slug, liga_nombre, permitir_detalle_cuotas=True):
+    resultados = []
     for event in data.get("events", []):
         ev_id = str(event.get("id"))
         for comp in event.get("competitions", []):
-            fila = procesar_competicion(session, comp, sport_key, sport_api, slug, liga_nombre, ev_id)
+            fila = procesar_competicion(
+                session, comp, sport_key, sport_api, slug, liga_nombre, ev_id, permitir_detalle_cuotas
+            )
             if fila:
-                registros[fila["event_id"]] = fila
+                resultados.append(fila)
 
         for group in event.get("groupings", []):
             torneo = f"{liga_nombre} - {event.get('name', '')}"
             for comp in group.get("competitions", []):
-                fila = procesar_competicion(session, comp, sport_key, sport_api, slug, torneo, ev_id)
+                fila = procesar_competicion(
+                    session, comp, sport_key, sport_api, slug, torneo, ev_id, permitir_detalle_cuotas
+                )
                 if fila:
-                    registros[fila["event_id"]] = fila
+                    resultados.append(fila)
+    return resultados
 
 
-def fallback_thesportsdb(session, sport_key, tsdb_sport, fechas_iso):
-    """Fuente de respaldo gratuita sin API key si el endpoint principal no devuelve datos."""
-    registros = {}
-    for fecha in fechas_iso:
-        url = f"https://www.thesportsdb.com/api/v1/json/3/eventsday.php?d={fecha}&s={tsdb_sport}"
+def generar_bloques_mensuales(anio_inicio, fecha_limite):
+    """Genera rangos (clave_mes, YYYYMMDD-YYYYMMDD) desde enero de anio_inicio hasta fecha_limite."""
+    bloques = []
+    actual = datetime(anio_inicio, 1, 1, tzinfo=timezone.utc)
+    while actual <= fecha_limite:
+        if actual.month == 12:
+            siguiente_mes = datetime(actual.year + 1, 1, 1, tzinfo=timezone.utc)
+        else:
+            siguiente_mes = datetime(actual.year, actual.month + 1, 1, tzinfo=timezone.utc)
+
+        fin_bloque = min(siguiente_mes - timedelta(days=1), fecha_limite)
+        clave = actual.strftime("%Y-%m")
+        rango = f"{actual.strftime('%Y%m%d')}-{fin_bloque.strftime('%Y%m%d')}"
+        bloques.append((clave, rango, actual, fin_bloque))
+        actual = siguiente_mes
+    return bloques
+
+
+def consultar_rango_con_respaldo(session, base_url, sport_key, sport_api, slug, liga_nombre, rango, inicio_dt, fin_dt):
+    """Consulta un rango mensual; si la API rechaza el rango largo, lo subdivide en semanas."""
+    try:
+        resp = session.get(base_url, params={"dates": rango, "limit": 1000}, timeout=15)
+        if resp.status_code == 200:
+            return extraer_eventos_json(
+                session, resp.json(), sport_key, sport_api, slug, liga_nombre, permitir_detalle_cuotas=False
+            )
+    except Exception:
+        pass
+
+    eventos = []
+    cursor = inicio_dt
+    while cursor <= fin_dt:
+        fin_sem = min(cursor + timedelta(days=6), fin_dt)
+        sub_rango = f"{cursor.strftime('%Y%m%d')}-{fin_sem.strftime('%Y%m%d')}"
         try:
-            r = session.get(url, timeout=12)
-            if r.status_code != 200:
-                continue
-            eventos = r.json().get("events") or []
-            for ev in eventos:
-                ev_id = f"tsdb_{ev.get('idEvent')}"
-                h_score = ev.get("intHomeScore")
-                a_score = ev.get("intAwayScore")
-                finalizado = h_score is not None and a_score is not None and str(h_score) != ""
-                hora = ev.get("strTime") or "00:00:00"
-                registros[ev_id] = {
-                    "event_id": ev_id,
-                    "deporte": sport_key,
-                    "liga": ev.get("strLeague") or tsdb_sport,
-                    "fecha_utc": f"{fecha}T{hora}Z",
-                    "estado": "finalizado" if finalizado else "proximo",
-                    "detalle_estado": ev.get("strStatus") or ("Finalizado" if finalizado else "Programado"),
-                    "local": ev.get("strHomeTeam") or "TBD",
-                    "visitante": ev.get("strAwayTeam") or "TBD",
-                    "marcador_local": str(h_score) if finalizado else "",
-                    "marcador_visitante": str(a_score) if finalizado else "",
-                    "cuotas_casas": "[]",
-                    "mejor_cuota_local": "",
-                    "mejor_cuota_empate": "",
-                    "mejor_cuota_visitante": "",
-                    "linea_totales": "",
-                    "actualizado_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-                }
-        except Exception as e:
-            print(f"  [FALLBACK AVISO] {sport_key} ({fecha}): {e}")
-    return registros
+            r = session.get(base_url, params={"dates": sub_rango, "limit": 500}, timeout=12)
+            if r.status_code == 200:
+                eventos.extend(
+                    extraer_eventos_json(
+                        session, r.json(), sport_key, sport_api, slug, liga_nombre, permitir_detalle_cuotas=False
+                    )
+                )
+        except Exception:
+            pass
+        cursor = fin_sem + timedelta(days=1)
+    return eventos
 
 
-def rastrear_deporte(session, sport_key, ligas, fechas_compactas, fechas_iso):
-    registros = {}
-    tsdb_sport = ligas[0][3]
+def consultar_dia_activo(session, base_url, sport_key, sport_api, slug, liga_nombre, fecha_dia):
+    params = {"limit": 100}
+    if fecha_dia:
+        params["dates"] = fecha_dia
+    try:
+        r = session.get(base_url, params=params, timeout=12)
+        if r.status_code == 200:
+            return extraer_eventos_json(session, r.json(), sport_key, sport_api, slug, liga_nombre, True)
+    except Exception:
+        pass
+    return []
 
-    for sport_api, slug, liga_nombre, _ in ligas:
-        base_url = f"https://site.api.espn.com/apis/site/v2/sports/{sport_api}/{slug}/scoreboard"
-        antes = len(registros)
 
-        # 1. Consulta jornada actual/activa sin parámetro dates (funciona en todos los deportes)
+def cargar_estado_historico(ruta):
+    if os.path.exists(ruta):
         try:
-            resp = session.get(base_url, params={"limit": 100}, timeout=12)
-            if resp.status_code == 200:
-                extraer_eventos_json(session, resp.json(), registros, sport_key, sport_api, slug, liga_nombre)
-            else:
-                print(f"  [HTTP {resp.status_code}] {sport_key}/{slug} (base)")
-        except Exception as e:
-            print(f"  [ERROR] {sport_key}/{slug} (base): {e}")
+            with open(ruta, "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            return {}
+    return {}
 
-        # 2. Consulta día por día (YYYYMMDD) para resultados recientes y próximos partidos
-        if sport_key not in ("tenis", "mma"):
-            for f_str in fechas_compactas:
-                try:
-                    resp = session.get(base_url, params={"dates": f_str, "limit": 100}, timeout=12)
-                    if resp.status_code == 200:
-                        extraer_eventos_json(session, resp.json(), registros, sport_key, sport_api, slug, liga_nombre)
-                except Exception:
-                    continue
 
-        nuevos_liga = len(registros) - antes
-        print(f"  -> {liga_nombre}: {nuevos_liga} eventos")
-
-    # 3. Si la fuente principal no devolvió nada para este deporte, activar respaldo
-    if not registros:
-        print(f"  [RESPALDO] Usando fuente secundaria para {sport_key}...")
-        registros = fallback_thesportsdb(session, sport_key, tsdb_sport, fechas_iso)
-
-    return registros
+def guardar_estado_historico(ruta, estado):
+    os.makedirs(os.path.dirname(ruta), exist_ok=True)
+    with open(ruta, "w", encoding="utf-8") as f:
+        json.dump(estado, f, ensure_ascii=False, indent=2)
 
 
 def leer_csv_existente(ruta):
@@ -346,59 +366,144 @@ def actualizar_sqlite(db_path, todas_las_filas):
 
 def main():
     ahora = datetime.now(timezone.utc)
-    anio = ahora.strftime("%Y")
+    anio_actual = ahora.year
+    anio_inicio = anio_actual - ANIOS_ATRAS  # Ej: 2026 - 2 = 2024
 
-    # Ventana de -2 días a +4 días en formato individual
-    dias = [ahora + timedelta(days=offset) for offset in range(-2, 5)]
-    fechas_compactas = [d.strftime("%Y%m%d") for d in dias]
-    fechas_iso = [d.strftime("%Y-%m-%d") for d in dias]
+    # Meses cerrados hasta hace 16 días (los últimos 15 días los cubre la ventana activa)
+    corte_historico = ahora - timedelta(days=16)
+    bloques_mensuales = generar_bloques_mensuales(anio_inicio, corte_historico)
 
-    session = requests.Session()
-    session.headers.update(HEADERS)
+    # Ventana móvil activa (-15 días a +7 días inclusive) para cada actualización de 3 horas
+    dias_activos = [(ahora + timedelta(days=o)).strftime("%Y%m%d") for o in range(-15, 8)]
 
-    resumen = {"actualizado_utc": ahora.strftime("%Y-%m-%dT%H:%M:%SZ"), "deportes": {}}
+    ruta_estado = "data/.historial_completado.json"
+    estado_hist = cargar_estado_historico(ruta_estado)
+    session = crear_sesion()
+
+    resumen = {
+        "actualizado_utc": ahora.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "ventana_activa_dias": "-15 a +7",
+        "temporadas_cubiertas": [str(a) for a in range(anio_inicio, anio_actual + 1)],
+        "deportes": {},
+    }
     consolidadas = []
 
     for sport_key, ligas in CATALOGO.items():
-        print(f"\n=== Rastreando {sport_key.upper()} ===")
-        nuevos = rastrear_deporte(session, sport_key, ligas, fechas_compactas, fechas_iso)
-        ruta_hist = f"data/{sport_key}/resultados_{anio}.csv"
-        historial = leer_csv_existente(ruta_hist)
+        print(f"\n=== Procesando {sport_key.upper()} ===")
+        nuevos_eventos = {}
 
+        historial_por_anio = {}
+        for a in range(anio_inicio, anio_actual + 1):
+            historial_por_anio[str(a)] = leer_csv_existente(f"data/{sport_key}/resultados_{a}.csv")
+
+        for sport_api, slug, liga_nombre in ligas:
+            base_url = f"https://site.api.espn.com/apis/site/v2/sports/{sport_api}/{slug}/scoreboard"
+            clave_liga = f"{sport_key}:{slug}"
+            meses_hechos = set(estado_hist.get(clave_liga, []))
+
+            # 1. BACKFILL HISTÓRICO (solo meses cerrados aún no descargados)
+            tareas_hist = []
+            if sport_key in ("tenis", "mma"):
+                for a in range(anio_inicio, anio_actual + 1):
+                    clave_anio = f"anio-{a}"
+                    if a < anio_actual and clave_anio in meses_hechos:
+                        continue
+                    tareas_hist.append((clave_anio, str(a), None, None))
+            else:
+                for clave_mes, rango, ini_dt, fin_dt in bloques_mensuales:
+                    es_mes_actual = clave_mes == ahora.strftime("%Y-%m")
+                    if not es_mes_actual and clave_mes in meses_hechos:
+                        continue
+                    tareas_hist.append((clave_mes, rango, ini_dt, fin_dt))
+
+            if tareas_hist:
+                print(f"  [HISTORIAL] {liga_nombre}: descargando {len(tareas_hist)} bloques...")
+                with ThreadPoolExecutor(max_workers=6) as pool:
+                    futuros = {}
+                    for clave_b, rango_b, ini_dt, fin_dt in tareas_hist:
+                        if ini_dt is None:
+                            fut = pool.submit(
+                                lambda r=rango_b: extraer_eventos_json(
+                                    session,
+                                    session.get(base_url, params={"dates": r, "limit": 1000}, timeout=15).json(),
+                                    sport_key, sport_api, slug, liga_nombre, False
+                                )
+                            )
+                        else:
+                            fut = pool.submit(
+                                consultar_rango_con_respaldo,
+                                session, base_url, sport_key, sport_api, slug, liga_nombre, rango_b, ini_dt, fin_dt
+                            )
+                        futuros[fut] = clave_b
+
+                    for fut in as_completed(futuros):
+                        clave_b = futuros[fut]
+                        try:
+                            for ev in fut.result():
+                                nuevos_eventos[ev["event_id"]] = ev
+                            meses_hechos.add(clave_b)
+                        except Exception as e:
+                            print(f"    [AVISO] Fallo en bloque {clave_b} de {liga_nombre}: {e}")
+
+                estado_hist[clave_liga] = sorted(meses_hechos)
+
+            # 2. VENTANA ACTIVA (-15 a +7 días) EN PARALELO
+            fechas_consulta = [None] if sport_key in ("tenis", "mma") else [None] + dias_activos
+            with ThreadPoolExecutor(max_workers=6) as pool:
+                futuros_activos = [
+                    pool.submit(consultar_dia_activo, session, base_url, sport_key, sport_api, slug, liga_nombre, f_dia)
+                    for f_dia in fechas_consulta
+                ]
+                for fut in as_completed(futuros_activos):
+                    for ev in fut.result():
+                        nuevos_eventos[ev["event_id"]] = ev
+
+        # Clasificar eventos entre próximos/en vivo y resultados por año
         proximos = []
-        for ev_id, fila in nuevos.items():
+        for ev_id, fila in nuevos_eventos.items():
             if fila["estado"] == "finalizado":
-                if ev_id in historial and fila["cuotas_casas"] == "[]":
+                anio_ev = fila["fecha_utc"][:4] if len(fila["fecha_utc"]) >= 4 else str(anio_actual)
+                if anio_ev not in historial_por_anio:
+                    historial_por_anio[anio_ev] = leer_csv_existente(f"data/{sport_key}/resultados_{anio_ev}.csv")
+
+                if ev_id in historial_por_anio[anio_ev] and fila["cuotas_casas"] == "[]":
                     for k in ("cuotas_casas", "mejor_cuota_local", "mejor_cuota_empate", "mejor_cuota_visitante", "linea_totales"):
-                        fila[k] = historial[ev_id][k]
-                historial[ev_id] = fila
+                        fila[k] = historial_por_anio[anio_ev][ev_id][k]
+
+                historial_por_anio[anio_ev][ev_id] = fila
             else:
                 proximos.append(fila)
 
-        lista_hist = sorted(historial.values(), key=lambda x: x["fecha_utc"], reverse=True)
-        lista_prox = sorted(proximos, key=lambda x: x["fecha_utc"])
+        total_hist_deporte = 0
+        desglose_anios = {}
+        for anio_str, dict_eventos in sorted(historial_por_anio.items()):
+            lista_ordenada = sorted(dict_eventos.values(), key=lambda x: x["fecha_utc"], reverse=True)
+            guardar_csv(f"data/{sport_key}/resultados_{anio_str}.csv", lista_ordenada)
+            consolidadas.extend(lista_ordenada)
+            total_hist_deporte += len(lista_ordenada)
+            desglose_anios[anio_str] = len(lista_ordenada)
 
-        guardar_csv(ruta_hist, lista_hist)
+        lista_prox = sorted(proximos, key=lambda x: x["fecha_utc"])
         guardar_csv(f"data/{sport_key}/proximos.csv", lista_prox)
         guardar_json(f"data/{sport_key}/proximos.json", lista_prox)
-
-        consolidadas.extend(lista_hist)
         consolidadas.extend(lista_prox)
 
         resumen["deportes"][sport_key] = {
             "proximos_y_en_vivo": len(lista_prox),
-            "resultados_guardados": len(lista_hist),
+            "resultados_guardados": total_hist_deporte,
+            "por_temporada": desglose_anios,
         }
-        print(f"[TOTAL {sport_key}] {len(lista_prox)} próximos | {len(lista_hist)} finalizados")
+        print(f"[TOTAL {sport_key}] {len(lista_prox)} próximos | {total_hist_deporte} resultados {desglose_anios}")
 
     if not consolidadas:
-        print("\n[ERROR CRÍTICO] No se obtuvo ningún evento de ninguna fuente. Revisa los códigos HTTP arriba.")
+        print("\n[ERROR CRÍTICO] No se obtuvieron eventos.")
         sys.exit(1)
 
+    guardar_estado_historico(ruta_estado, estado_hist)
     actualizar_sqlite("data/deportes.db", consolidadas)
     with open("data/resumen.json", "w", encoding="utf-8") as f:
         json.dump(resumen, f, ensure_ascii=False, indent=2)
-    print(f"\n[COMPLETADO] {len(consolidadas)} eventos totales guardados en data/")
+    print(f"\n[COMPLETADO] {len(consolidadas)} eventos totales en base de datos.")
 
 
 if __name__ == "__main__":
