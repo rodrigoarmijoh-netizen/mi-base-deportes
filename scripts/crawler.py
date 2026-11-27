@@ -3,6 +3,7 @@ import json
 import os
 import sqlite3
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 import requests
@@ -16,7 +17,7 @@ HEADERS = {
     "Referer": "https://www.espn.com/",
 }
 
-# Cuántos años hacia atrás descargar en la carga histórica inicial (2026 -> incluye 2024, 2025 y 2026)
+# 2026 - 2 = descarga desde enero de 2024 (2024, 2025 y 2026)
 ANIOS_ATRAS = 2
 
 CATALOGO = {
@@ -66,8 +67,8 @@ COLUMNAS = [
 
 def crear_sesion():
     session = requests.Session()
-    retries = Retry(total=3, backoff_factor=0.5, status_forcelist=[429, 500, 502, 503, 504])
-    adapter = HTTPAdapter(max_retries=retries, pool_connections=12, pool_maxsize=12)
+    retries = Retry(total=3, backoff_factor=1.0, status_forcelist=[429, 500, 502, 503, 504])
+    adapter = HTTPAdapter(max_retries=retries, pool_connections=6, pool_maxsize=6)
     session.mount("https://", adapter)
     session.headers.update(HEADERS)
     return session
@@ -217,7 +218,6 @@ def extraer_eventos_json(session, data, sport_key, sport_api, slug, liga_nombre,
 
 
 def generar_bloques_mensuales(anio_inicio, fecha_limite):
-    """Genera rangos (clave_mes, YYYYMMDD-YYYYMMDD) desde enero de anio_inicio hasta fecha_limite."""
     bloques = []
     actual = datetime(anio_inicio, 1, 1, tzinfo=timezone.utc)
     while actual <= fecha_limite:
@@ -234,47 +234,40 @@ def generar_bloques_mensuales(anio_inicio, fecha_limite):
     return bloques
 
 
-def consultar_rango_con_respaldo(session, base_url, sport_key, sport_api, slug, liga_nombre, rango, inicio_dt, fin_dt):
-    """Consulta un rango mensual; si la API rechaza el rango largo, lo subdivide en semanas."""
+def consultar_rango_seguro(session, base_url, sport_key, sport_api, slug, liga_nombre, rango, inicio_dt, fin_dt, detalle_cuotas=False):
+    """Consulta el rango completo; si devuelve error, lo divide día por día. Retorna (ok, lista_eventos)."""
+    time.sleep(0.15)
     try:
         resp = session.get(base_url, params={"dates": rango, "limit": 1000}, timeout=15)
         if resp.status_code == 200:
-            return extraer_eventos_json(
-                session, resp.json(), sport_key, sport_api, slug, liga_nombre, permitir_detalle_cuotas=False
+            evs = extraer_eventos_json(
+                session, resp.json(), sport_key, sport_api, slug, liga_nombre, permitir_detalle_cuotas=detalle_cuotas
             )
+            return True, evs
     except Exception:
         pass
 
+    # Respaldo día por día si el rango largo es rechazado
     eventos = []
+    exitos = 0
     cursor = inicio_dt
     while cursor <= fin_dt:
-        fin_sem = min(cursor + timedelta(days=6), fin_dt)
-        sub_rango = f"{cursor.strftime('%Y%m%d')}-{fin_sem.strftime('%Y%m%d')}"
+        time.sleep(0.12)
+        dia_str = cursor.strftime("%Y%m%d")
         try:
-            r = session.get(base_url, params={"dates": sub_rango, "limit": 500}, timeout=12)
+            r = session.get(base_url, params={"dates": dia_str, "limit": 200}, timeout=12)
             if r.status_code == 200:
+                exitos += 1
                 eventos.extend(
                     extraer_eventos_json(
-                        session, r.json(), sport_key, sport_api, slug, liga_nombre, permitir_detalle_cuotas=False
+                        session, r.json(), sport_key, sport_api, slug, liga_nombre, permitir_detalle_cuotas=detalle_cuotas
                     )
                 )
         except Exception:
             pass
-        cursor = fin_sem + timedelta(days=1)
-    return eventos
+        cursor += timedelta(days=1)
 
-
-def consultar_dia_activo(session, base_url, sport_key, sport_api, slug, liga_nombre, fecha_dia):
-    params = {"limit": 100}
-    if fecha_dia:
-        params["dates"] = fecha_dia
-    try:
-        r = session.get(base_url, params=params, timeout=12)
-        if r.status_code == 200:
-            return extraer_eventos_json(session, r.json(), sport_key, sport_api, slug, liga_nombre, True)
-    except Exception:
-        pass
-    return []
+    return (exitos > 0), eventos
 
 
 def cargar_estado_historico(ruta):
@@ -367,14 +360,18 @@ def actualizar_sqlite(db_path, todas_las_filas):
 def main():
     ahora = datetime.now(timezone.utc)
     anio_actual = ahora.year
-    anio_inicio = anio_actual - ANIOS_ATRAS  # Ej: 2026 - 2 = 2024
+    anio_inicio = anio_actual - ANIOS_ATRAS  # 2024, 2025, 2026
 
-    # Meses cerrados hasta hace 16 días (los últimos 15 días los cubre la ventana activa)
+    # Meses históricos hasta hace 16 días
     corte_historico = ahora - timedelta(days=16)
     bloques_mensuales = generar_bloques_mensuales(anio_inicio, corte_historico)
 
-    # Ventana móvil activa (-15 días a +7 días inclusive) para cada actualización de 3 horas
-    dias_activos = [(ahora + timedelta(days=o)).strftime("%Y%m%d") for o in range(-15, 8)]
+    # Ventana móvil activa (-15 a +7 días) dividida en 3 bloques semanales rápidos
+    tramos_activos = [
+        (ahora - timedelta(days=15), ahora - timedelta(days=8)),
+        (ahora - timedelta(days=7), ahora),
+        (ahora + timedelta(days=1), ahora + timedelta(days=7)),
+    ]
 
     ruta_estado = "data/.historial_completado.json"
     estado_hist = cargar_estado_historico(ruta_estado)
@@ -401,64 +398,56 @@ def main():
             clave_liga = f"{sport_key}:{slug}"
             meses_hechos = set(estado_hist.get(clave_liga, []))
 
-            # 1. BACKFILL HISTÓRICO (solo meses cerrados aún no descargados)
+            # 1. BACKFILL HISTÓRICO (solo meses aún no completados)
             tareas_hist = []
-            if sport_key in ("tenis", "mma"):
-                for a in range(anio_inicio, anio_actual + 1):
-                    clave_anio = f"anio-{a}"
-                    if a < anio_actual and clave_anio in meses_hechos:
-                        continue
-                    tareas_hist.append((clave_anio, str(a), None, None))
-            else:
-                for clave_mes, rango, ini_dt, fin_dt in bloques_mensuales:
-                    es_mes_actual = clave_mes == ahora.strftime("%Y-%m")
-                    if not es_mes_actual and clave_mes in meses_hechos:
-                        continue
-                    tareas_hist.append((clave_mes, rango, ini_dt, fin_dt))
+            for clave_mes, rango, ini_dt, fin_dt in bloques_mensuales:
+                es_mes_actual = clave_mes == ahora.strftime("%Y-%m")
+                if not es_mes_actual and clave_mes in meses_hechos:
+                    continue
+                tareas_hist.append((clave_mes, rango, ini_dt, fin_dt))
 
             if tareas_hist:
-                print(f"  [HISTORIAL] {liga_nombre}: descargando {len(tareas_hist)} bloques...")
-                with ThreadPoolExecutor(max_workers=6) as pool:
-                    futuros = {}
-                    for clave_b, rango_b, ini_dt, fin_dt in tareas_hist:
-                        if ini_dt is None:
-                            fut = pool.submit(
-                                lambda r=rango_b: extraer_eventos_json(
-                                    session,
-                                    session.get(base_url, params={"dates": r, "limit": 1000}, timeout=15).json(),
-                                    sport_key, sport_api, slug, liga_nombre, False
-                                )
-                            )
-                        else:
-                            fut = pool.submit(
-                                consultar_rango_con_respaldo,
-                                session, base_url, sport_key, sport_api, slug, liga_nombre, rango_b, ini_dt, fin_dt
-                            )
-                        futuros[fut] = clave_b
-
+                print(f"  [HISTORIAL] {liga_nombre}: {len(tareas_hist)} bloques...")
+                with ThreadPoolExecutor(max_workers=2) as pool:
+                    futuros = {
+                        pool.submit(
+                            consultar_rango_seguro,
+                            session, base_url, sport_key, sport_api, slug, liga_nombre, rango_b, ini_dt, fin_dt, False
+                        ): clave_b
+                        for clave_b, rango_b, ini_dt, fin_dt in tareas_hist
+                    }
                     for fut in as_completed(futuros):
                         clave_b = futuros[fut]
                         try:
-                            for ev in fut.result():
+                            ok, lista_ev = fut.result()
+                            for ev in lista_ev:
                                 nuevos_eventos[ev["event_id"]] = ev
-                            meses_hechos.add(clave_b)
+                            if ok:
+                                meses_hechos.add(clave_b)
                         except Exception as e:
-                            print(f"    [AVISO] Fallo en bloque {clave_b} de {liga_nombre}: {e}")
+                            print(f"    [AVISO] {liga_nombre} ({clave_b}): {e}")
 
                 estado_hist[clave_liga] = sorted(meses_hechos)
 
-            # 2. VENTANA ACTIVA (-15 a +7 días) EN PARALELO
-            fechas_consulta = [None] if sport_key in ("tenis", "mma") else [None] + dias_activos
-            with ThreadPoolExecutor(max_workers=6) as pool:
-                futuros_activos = [
-                    pool.submit(consultar_dia_activo, session, base_url, sport_key, sport_api, slug, liga_nombre, f_dia)
-                    for f_dia in fechas_consulta
-                ]
-                for fut in as_completed(futuros_activos):
-                    for ev in fut.result():
+            # 2. VENTANA ACTIVA (-15 a +7 días) + CARTELERA ACTUAL
+            try:
+                time.sleep(0.15)
+                r_base = session.get(base_url, params={"limit": 150}, timeout=12)
+                if r_base.status_code == 200:
+                    for ev in extraer_eventos_json(session, r_base.json(), sport_key, sport_api, slug, liga_nombre, True):
                         nuevos_eventos[ev["event_id"]] = ev
+            except Exception as e:
+                print(f"  [AVISO] Base {liga_nombre}: {e}")
 
-        # Clasificar eventos entre próximos/en vivo y resultados por año
+            for ini_t, fin_t in tramos_activos:
+                rango_t = f"{ini_t.strftime('%Y%m%d')}-{fin_t.strftime('%Y%m%d')}"
+                _, evs_t = consultar_rango_seguro(
+                    session, base_url, sport_key, sport_api, slug, liga_nombre, rango_t, ini_t, fin_t, True
+                )
+                for ev in evs_t:
+                    nuevos_eventos[ev["event_id"]] = ev
+
+        # Clasificar eventos
         proximos = []
         for ev_id, fila in nuevos_eventos.items():
             if fila["estado"] == "finalizado":
