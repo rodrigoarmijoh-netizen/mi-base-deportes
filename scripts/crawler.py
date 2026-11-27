@@ -1,43 +1,190 @@
+import concurrent.futures
 import csv
+import datetime
+import io
 import json
 import os
+import re
 import sqlite3
-import sys
 import time
-from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timedelta, timezone
-import requests
-from requests.adapters import HTTPAdapter
-from urllib3.util.retry import Retry
+import unicodedata
+import urllib.error
+import urllib.parse
+import urllib.request
 
-HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "es-ES,es;q=0.9,en;q=0.8",
-    "Referer": "https://www.espn.com/",
+DATA_DIR = "data"
+DB_PATH = os.path.join(DATA_DIR, "deportes.db")
+CACHE_HISTORIAL_PATH = os.path.join(DATA_DIR, ".historial_v2_multiserver.json")
+ANIOS_HISTORICOS = [2024, 2025, 2026]
+
+HEADERS_HTTP = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+    "Accept": "application/json, text/csv, */*",
 }
 
-# 2026 - 2 = descarga desde enero de 2024 (2024, 2025 y 2026)
-ANIOS_ATRAS = 2
+COLUMNAS = [
+    "event_id",
+    "deporte",
+    "liga",
+    "fecha_utc",
+    "estado",
+    "detalle_estado",
+    "local",
+    "visitante",
+    "marcador_local",
+    "marcador_visitante",
+    "cuotas_casas",
+    "mejor_cuota_local",
+    "mejor_cuota_empate",
+    "mejor_cuota_visitante",
+    "linea_totales",
+    "actualizado_utc",
+]
 
-CATALOGO = {
-    "futbol": [
-        ("soccer", "chi.1", "Primera División Chile"),
-        ("soccer", "arg.1", "Liga Profesional Argentina"),
-        ("soccer", "bra.1", "Brasileirao"),
-        ("soccer", "conmebol.libertadores", "Copa Libertadores"),
-        ("soccer", "conmebol.sudamericana", "Copa Sudamericana"),
-        ("soccer", "esp.1", "LaLiga España"),
-        ("soccer", "eng.1", "Premier League"),
-        ("soccer", "ita.1", "Serie A Italia"),
-        ("soccer", "ger.1", "Bundesliga"),
-        ("soccer", "fra.1", "Ligue 1"),
-        ("soccer", "uefa.champions", "Champions League"),
-        ("soccer", "mex.1", "Liga MX"),
-        ("soccer", "usa.1", "MLS"),
-    ],
-    "baloncesto": [
+# ==============================================================================
+# SERVIDOR 1: FOOTBALL-DATA.CO.UK (Histórico 2024-2026 + Cuotas Bet365/Pinnacle)
+# ==============================================================================
+TEMPORADAS_FD = ["2324", "2425", "2526", "2627"]
+
+LIGAS_FD_EUROPA = {
+    "E0": "Premier League (Inglaterra)",
+    "E1": "EFL Championship (Inglaterra)",
+    "SP1": "LaLiga (España)",
+    "SP2": "LaLiga 2 (España)",
+    "I1": "Serie A (Italia)",
+    "I2": "Serie B (Italia)",
+    "D1": "Bundesliga (Alemania)",
+    "D2": "2. Bundesliga (Alemania)",
+    "F1": "Ligue 1 (Francia)",
+    "F2": "Ligue 2 (Francia)",
+    "N1": "Eredivisie (Países Bajos)",
+    "B1": "Jupiler Pro League (Bélgica)",
+    "P1": "Primeira Liga (Portugal)",
+    "T1": "Süper Lig (Turquía)",
+    "G1": "Super League (Grecia)",
+    "SC0": "Scottish Premiership (Escocia)",
+}
+
+LIGAS_FD_EXTRA = {
+    "ARG": "Liga Profesional (Argentina)",
+    "BRA": "Brasileirao Serie A (Brasil)",
+    "MEX": "Liga MX (México)",
+    "USA": "MLS (EE. UU. / Canadá)",
+    "JPN": "J1 League (Japón)",
+    "AUT": "Bundesliga (Austria)",
+    "DNK": "Superliga (Dinamarca)",
+    "NOR": "Eliteserien (Noruega)",
+    "SWE": "Allsvenskan (Suecia)",
+    "SWZ": "Super League (Suiza)",
+    "POL": "Ekstraklasa (Polonia)",
+    "ROU": "Liga I (Rumanía)",
+}
+
+# ==============================================================================
+# SERVIDOR 2: ESPN API (Top 25 Ligas + 19 Competencias Internacionales)
+# ==============================================================================
+LIGAS_FUTBOL_ESPN = {
+    # --- Top 25 Ligas Nacionales ---
+    "eng.1": "Premier League (Inglaterra)",
+    "esp.1": "LaLiga (España)",
+    "ita.1": "Serie A (Italia)",
+    "ger.1": "Bundesliga (Alemania)",
+    "fra.1": "Ligue 1 (Francia)",
+    "bra.1": "Brasileirao Serie A (Brasil)",
+    "arg.1": "Liga Profesional (Argentina)",
+    "por.1": "Primeira Liga (Portugal)",
+    "ned.1": "Eredivisie (Países Bajos)",
+    "eng.2": "EFL Championship (Inglaterra)",
+    "bel.1": "Jupiler Pro League (Bélgica)",
+    "mex.1": "Liga MX (México)",
+    "usa.1": "MLS (EE. UU. / Canadá)",
+    "tur.1": "Süper Lig (Turquía)",
+    "ksa.1": "Saudi Pro League (Arabia Saudita)",
+    "chi.1": "Primera División (Chile)",
+    "col.1": "Liga BetPlay (Colombia)",
+    "sco.1": "Scottish Premiership (Escocia)",
+    "aut.1": "Bundesliga (Austria)",
+    "sui.1": "Super League (Suiza)",
+    "den.1": "Superliga (Dinamarca)",
+    "gre.1": "Super League (Grecia)",
+    "jpn.1": "J1 League (Japón)",
+    "nor.1": "Eliteserien (Noruega)",
+    "pol.1": "Ekstraklasa (Polonia)",
+    # --- Ligas Sudamericanas Adicionales ---
+    "ecu.1": "LigaPro (Ecuador)",
+    "per.1": "Liga 1 (Perú)",
+    "uru.1": "Campeonato Uruguayo (Uruguay)",
+    # --- Competencias Internacionales de Clubes ---
+    "uefa.champions": "UEFA Champions League",
+    "uefa.europa": "UEFA Europa League",
+    "uefa.europa.conf": "UEFA Conference League",
+    "uefa.super_cup": "Supercopa de Europa UEFA",
+    "conmebol.libertadores": "CONMEBOL Copa Libertadores",
+    "conmebol.sudamericana": "CONMEBOL Copa Sudamericana",
+    "conmebol.recopa": "CONMEBOL Recopa Sudamericana",
+    "fifa.cwc": "Mundial de Clubes FIFA",
+    "fifa.intercontinental": "Copa Intercontinental FIFA",
+    "concacaf.champions": "Concacaf Champions Cup",
+    "concacaf.leagues.cup": "Leagues Cup",
+    # --- Competencias Internacionales de Selecciones ---
+    "fifa.world": "Copa Mundial de la FIFA",
+    "fifa.worldq.conmebol": "Eliminatorias CONMEBOL",
+    "fifa.worldq.uefa": "Eliminatorias UEFA",
+    "fifa.worldq.concacaf": "Eliminatorias CONCACAF",
+    "conmebol.america": "Copa América",
+    "uefa.euro": "Eurocopa UEFA",
+    "uefa.nations": "UEFA Nations League",
+    "fifa.friendly": "Amistosos Internacionales FIFA",
+}
+
+# Subconjunto de ligas sin cobertura CSV en Football-Data + torneos internacionales
+# para descargar histórico completo 2024-2026 desde ESPN sin redundancia innecesaria
+SLUGS_HISTORICO_ESPN = [
+    "chi.1",
+    "col.1",
+    "ksa.1",
+    "ecu.1",
+    "per.1",
+    "uru.1",
+    "uefa.champions",
+    "uefa.europa",
+    "uefa.europa.conf",
+    "uefa.super_cup",
+    "conmebol.libertadores",
+    "conmebol.sudamericana",
+    "conmebol.recopa",
+    "fifa.cwc",
+    "fifa.intercontinental",
+    "concacaf.champions",
+    "concacaf.leagues.cup",
+    "fifa.world",
+    "fifa.worldq.conmebol",
+    "fifa.worldq.uefa",
+    "fifa.worldq.concacaf",
+    "conmebol.america",
+    "uefa.euro",
+    "uefa.nations",
+    "fifa.friendly",
+]
+
+# ==============================================================================
+# SERVIDOR 3: OPENLIGADB (Respaldo Europeo Gratuito sin API Key)
+# ==============================================================================
+LIGAS_OPENLIGADB = {
+    "bl1": "Bundesliga (Alemania)",
+    "bl2": "2. Bundesliga (Alemania)",
+    "ucl": "UEFA Champions League",
+}
+
+# ==============================================================================
+# OTROS DEPORTES (Básquetbol, Tenis, MMA)
+# ==============================================================================
+CONFIG_OTROS_DEPORTES = {
+    "basquetbol": [
         ("basketball", "nba", "NBA"),
+        ("basketball", "wnba", "WNBA"),
+        ("basketball", "mens-college-basketball", "NCAA Básquetbol"),
+        ("basketball", "eur.1", "Euroliga"),
     ],
     "tenis": [
         ("tennis", "atp", "ATP Tour"),
@@ -46,279 +193,612 @@ CATALOGO = {
     "mma": [
         ("mma", "ufc", "UFC"),
     ],
-    "futbol_americano": [
-        ("football", "nfl", "NFL"),
-    ],
-    "beisbol": [
-        ("baseball", "mlb", "MLB"),
-    ],
-    "hockey": [
-        ("hockey", "nhl", "NHL"),
-    ],
 }
 
-COLUMNAS = [
-    "event_id", "deporte", "liga", "fecha_utc", "estado", "detalle_estado",
-    "local", "visitante", "marcador_local", "marcador_visitante",
-    "cuotas_casas", "mejor_cuota_local", "mejor_cuota_empate",
-    "mejor_cuota_visitante", "linea_totales", "actualizado_utc"
-]
+ALIAS_EQUIPOS = {
+    "man united": "manchester united",
+    "man city": "manchester city",
+    "nottm forest": "nottingham forest",
+    "ath madrid": "atletico madrid",
+    "ath bilbao": "athletic club",
+    "betis": "real betis",
+    "sociedad": "real sociedad",
+    "vallecano": "rayo vallecano",
+    "espanol": "espanyol",
+    "sp gijon": "sporting gijon",
+    "paris sg": "paris saint germain",
+    "ein frankfurt": "eintracht frankfurt",
+    "mgladbach": "borussia monchengladbach",
+    "leverkusen": "bayer leverkusen",
+    "dortmund": "borussia dortmund",
+    "wolves": "wolverhampton wanderers",
+    "newcastle": "newcastle united",
+    "west ham": "west ham united",
+    "tottenham": "tottenham hotspur",
+    "brighton": "brighton hove albion",
+    "inter": "internazionale",
+    "ac milan": "milan",
+    "sp lisbon": "sporting cp",
+}
 
 
-def crear_sesion():
-    session = requests.Session()
-    retries = Retry(total=3, backoff_factor=1.0, status_forcelist=[429, 500, 502, 503, 504])
-    adapter = HTTPAdapter(max_retries=retries, pool_connections=6, pool_maxsize=6)
-    session.mount("https://", adapter)
-    session.headers.update(HEADERS)
-    return session
+def asegurar_directorios():
+    for carpeta in [DATA_DIR, "futbol", "basquetbol", "tenis", "mma"]:
+        ruta = DATA_DIR if carpeta == DATA_DIR else os.path.join(DATA_DIR, carpeta)
+        os.makedirs(ruta, exist_ok=True)
 
 
-def americana_a_decimal(valor):
-    if valor is None:
-        return None
-    try:
-        num = float(valor)
-        if num > 0:
-            return round((num / 100.0) + 1.0, 3)
-        if num < 0:
-            return round((100.0 / abs(num)) + 1.0, 3)
-    except (ValueError, TypeError):
-        return None
+def obtener_json(url, timeout=15, reintentos=3):
+    for intento in range(reintentos):
+        try:
+            req = urllib.request.Request(url, headers=HEADERS_HTTP)
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return None
+            if e.code == 429:
+                time.sleep(2.0 * (intento + 1))
+            elif intento < reintentos - 1:
+                time.sleep(0.8 * (intento + 1))
+        except Exception:
+            if intento < reintentos - 1:
+                time.sleep(0.8 * (intento + 1))
     return None
 
 
-def extraer_cuotas(session, sport_api, league_slug, event_id, comp_id, fallback_odds, consultar_detalle):
-    casas = []
-    if consultar_detalle:
-        url = f"https://sports.core.api.espn.com/v2/sports/{sport_api}/leagues/{league_slug}/events/{event_id}/competitions/{comp_id}/odds"
+def obtener_texto(url, timeout=20, reintentos=3):
+    for intento in range(reintentos):
         try:
-            r = session.get(url, timeout=8)
-            if r.status_code == 200:
-                for item in r.json().get("items", []):
-                    proveedor = item.get("provider", {}).get("name")
-                    c_local = americana_a_decimal(item.get("homeTeamOdds", {}).get("moneyLine"))
-                    c_empate = americana_a_decimal(item.get("drawOdds", {}).get("moneyLine"))
-                    c_visita = americana_a_decimal(item.get("awayTeamOdds", {}).get("moneyLine"))
-                    totales = item.get("overUnder")
-                    if proveedor and (c_local or c_visita):
-                        casas.append({
-                            "casa": proveedor,
-                            "local": c_local,
-                            "empate": c_empate,
-                            "visitante": c_visita,
-                            "totales": totales,
-                        })
+            req = urllib.request.Request(url, headers=HEADERS_HTTP)
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                raw = resp.read()
+                try:
+                    return raw.decode("utf-8-sig")
+                except UnicodeDecodeError:
+                    return raw.decode("latin-1")
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return None
+            if intento < reintentos - 1:
+                time.sleep(1.0 * (intento + 1))
         except Exception:
-            pass
-
-    if not casas and fallback_odds:
-        for item in fallback_odds:
-            proveedor = item.get("provider", {}).get("name")
-            c_local = americana_a_decimal(item.get("homeTeamOdds", {}).get("moneyLine"))
-            c_empate = americana_a_decimal(item.get("drawOdds", {}).get("moneyLine"))
-            c_visita = americana_a_decimal(item.get("awayTeamOdds", {}).get("moneyLine"))
-            totales = item.get("overUnder")
-            if proveedor and (c_local or c_visita):
-                casas.append({
-                    "casa": proveedor,
-                    "local": c_local,
-                    "empate": c_empate,
-                    "visitante": c_visita,
-                    "totales": totales,
-                })
-
-    mejor_local = max([c["local"] for c in casas if c["local"]], default=None)
-    mejor_empate = max([c["empate"] for c in casas if c["empate"]], default=None)
-    mejor_visita = max([c["visitante"] for c in casas if c["visitante"]], default=None)
-    linea = next((c["totales"] for c in casas if c["totales"] is not None), None)
-
-    return casas, mejor_local, mejor_empate, mejor_visita, linea
+            if intento < reintentos - 1:
+                time.sleep(1.0 * (intento + 1))
+    return None
 
 
-def nombre_participante(comp_obj):
-    for clave in ("team", "athlete", "roster"):
-        if clave in comp_obj:
-            return comp_obj[clave].get("displayName") or comp_obj[clave].get("name") or "TBD"
-    return "TBD"
+def normalizar_texto(texto):
+    if not texto:
+        return ""
+    s = unicodedata.normalize("NFD", str(texto)).encode("ascii", "ignore").decode("ascii")
+    s = re.sub(r"[^a-zA-Z0-9\s]", "", s).lower().strip()
+    s = re.sub(r"\s+", " ", s)
+    return ALIAS_EQUIPOS.get(s, s)
 
 
-def marcador_participante(comp_obj):
-    if "score" in comp_obj and comp_obj["score"] != "":
-        return str(comp_obj["score"])
-    sets = [str(int(s.get("value", 0))) for s in comp_obj.get("linescores", []) if "value" in s]
-    return "-".join(sets) if sets else ""
-
-
-def procesar_competicion(session, comp, sport_key, sport_api, league_slug, liga_nombre, event_id, permitir_detalle_cuotas=True):
-    competitors = comp.get("competitors", [])
-    if len(competitors) < 2:
-        return None
-
-    home = next((c for c in competitors if c.get("homeAway") == "home"), competitors[0])
-    away = next((c for c in competitors if c.get("homeAway") == "away"), competitors[1])
-
-    status_info = comp.get("status", {}).get("type", {})
-    raw_state = status_info.get("state", "pre")
-    estado = {"pre": "proximo", "in": "en_vivo", "post": "finalizado"}.get(raw_state, raw_state)
-
-    comp_id = str(comp.get("id", event_id))
-    consultar_detalle = permitir_detalle_cuotas and (estado in ("proximo", "en_vivo"))
-
-    casas, m_loc, m_emp, m_vis, linea = extraer_cuotas(
-        session,
-        sport_api,
-        league_slug,
-        event_id,
-        comp_id,
-        comp.get("odds", []),
-        consultar_detalle=consultar_detalle,
+def clave_deduplicacion(fila):
+    fecha_dia = (fila.get("fecha_utc") or "")[:10]
+    return (
+        fila.get("deporte", ""),
+        fila.get("liga", ""),
+        fecha_dia,
+        normalizar_texto(fila.get("local", "")),
+        normalizar_texto(fila.get("visitante", "")),
     )
 
-    return {
-        "event_id": comp_id,
-        "deporte": sport_key,
-        "liga": liga_nombre,
-        "fecha_utc": comp.get("date", ""),
-        "estado": estado,
-        "detalle_estado": status_info.get("shortDetail", ""),
-        "local": nombre_participante(home),
-        "visitante": nombre_participante(away),
-        "marcador_local": marcador_participante(home),
-        "marcador_visitante": marcador_participante(away),
-        "cuotas_casas": json.dumps(casas, ensure_ascii=False),
-        "mejor_cuota_local": m_loc if m_loc is not None else "",
-        "mejor_cuota_empate": m_emp if m_emp is not None else "",
-        "mejor_cuota_visitante": m_vis if m_vis is not None else "",
-        "linea_totales": linea if linea is not None else "",
-        "actualizado_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-    }
+
+def a_float_seguro(val):
+    if val is None or val == "":
+        return None
+    try:
+        num = float(val)
+        return round(num, 2) if num > 1.0 else None
+    except (ValueError, TypeError):
+        return None
 
 
-def extraer_eventos_json(session, data, sport_key, sport_api, slug, liga_nombre, permitir_detalle_cuotas=True):
+def americana_a_decimal(cuota):
+    if cuota is None:
+        return None
+    try:
+        c = float(cuota)
+        if c == 0:
+            return None
+        if c > 0:
+            return round(1.0 + (c / 100.0), 2)
+        return round(1.0 + (100.0 / abs(c)), 2)
+    except (ValueError, TypeError):
+        return None
+
+
+def calcular_mejores_cuotas(cuotas_casas, linea_totales=None):
+    mejor_l, mejor_e, mejor_v = None, None, None
+    for c in cuotas_casas:
+        if c.get("local") and (mejor_l is None or c["local"] > mejor_l):
+            mejor_l = c["local"]
+        if c.get("empate") and (mejor_e is None or c["empate"] > mejor_e):
+            mejor_e = c["empate"]
+        if c.get("visitante") and (mejor_v is None or c["visitante"] > mejor_v):
+            mejor_v = c["visitante"]
+    return mejor_l, mejor_e, mejor_v, linea_totales
+
+
+# ==============================================================================
+# PARSER SERVIDOR 1: FOOTBALL-DATA.CO.UK
+# ==============================================================================
+def parsear_fecha_fd(fecha_str, hora_str=""):
+    if not fecha_str:
+        return None
+    fecha_str = fecha_str.strip()
+    hora_str = (hora_str or "15:00").strip()
+    if not re.match(r"^\d{1,2}:\d{2}$", hora_str):
+        hora_str = "15:00"
+    if len(hora_str) == 4:
+        hora_str = "0" + hora_str
+
+    for fmt in ("%d/%m/%Y", "%d/%m/%y", "%Y-%m-%d"):
+        try:
+            dt = datetime.datetime.strptime(fecha_str, fmt)
+            return f"{dt.strftime('%Y-%m-%d')}T{hora_str}:00Z"
+        except ValueError:
+            continue
+    return None
+
+
+def descargar_football_data():
     resultados = []
-    for event in data.get("events", []):
-        ev_id = str(event.get("id"))
-        for comp in event.get("competitions", []):
-            fila = procesar_competicion(
-                session, comp, sport_key, sport_api, slug, liga_nombre, ev_id, permitir_detalle_cuotas
-            )
-            if fila:
-                resultados.append(fila)
+    ahora_iso = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    urls = []
 
-        for group in event.get("groupings", []):
-            torneo = f"{liga_nombre} - {event.get('name', '')}"
-            for comp in group.get("competitions", []):
-                fila = procesar_competicion(
-                    session, comp, sport_key, sport_api, slug, torneo, ev_id, permitir_detalle_cuotas
+    for temp in TEMPORADAS_FD:
+        for div, nombre_liga in LIGAS_FD_EUROPA.items():
+            urls.append((f"https://www.football-data.co.uk/mmz4281/{temp}/{div}.csv", div, nombre_liga))
+
+    for code, nombre_liga in LIGAS_FD_EXTRA.items():
+        urls.append((f"https://www.football-data.co.uk/new/{code}.csv", code, nombre_liga))
+
+    def procesar_csv_url(item):
+        url, code, nombre_liga = item
+        contenido = obtener_texto(url)
+        if not contenido:
+            return []
+        filas_local = []
+        lector = csv.DictReader(io.StringIO(contenido))
+        for row in lector:
+            local = (row.get("HomeTeam") or row.get("Home") or "").strip()
+            visitante = (row.get("AwayTeam") or row.get("Away") or "").strip()
+            if not local or not visitante:
+                continue
+
+            fecha_utc = parsear_fecha_fd(row.get("Date"), row.get("Time"))
+            if not fecha_utc:
+                continue
+            anio = int(fecha_utc[:4])
+            if anio not in ANIOS_HISTORICOS:
+                continue
+
+            goles_l = row.get("FTHG") if row.get("FTHG") not in (None, "") else row.get("HG")
+            goles_v = row.get("FTAG") if row.get("FTAG") not in (None, "") else row.get("AG")
+            try:
+                ml = int(float(goles_l))
+                mv = int(float(goles_v))
+            except (ValueError, TypeError):
+                continue
+
+            cuotas_casas = []
+            b365_h = a_float_seguro(row.get("B365H"))
+            b365_d = a_float_seguro(row.get("B365D"))
+            b365_a = a_float_seguro(row.get("B365A"))
+            b365_over = a_float_seguro(row.get("B365>2.5"))
+            linea_totales = 2.5 if b365_over else None
+
+            if any([b365_h, b365_d, b365_a]):
+                cuotas_casas.append(
+                    {
+                        "casa": "Bet365",
+                        "local": b365_h,
+                        "empate": b365_d,
+                        "visitante": b365_a,
+                        "totales": f"O/U 2.5 (Over {b365_over})" if b365_over else None,
+                    }
                 )
-                if fila:
-                    resultados.append(fila)
+
+            ps_h = a_float_seguro(row.get("PSH") or row.get("PSCH"))
+            ps_d = a_float_seguro(row.get("PSD") or row.get("PSCD"))
+            ps_a = a_float_seguro(row.get("PSA") or row.get("PSCA"))
+            if any([ps_h, ps_d, ps_a]):
+                cuotas_casas.append(
+                    {
+                        "casa": "Pinnacle",
+                        "local": ps_h,
+                        "empate": ps_d,
+                        "visitante": ps_a,
+                        "totales": None,
+                    }
+                )
+
+            wh_h = a_float_seguro(row.get("WHH"))
+            wh_d = a_float_seguro(row.get("WHD"))
+            wh_a = a_float_seguro(row.get("WHA"))
+            if any([wh_h, wh_d, wh_a]):
+                cuotas_casas.append(
+                    {
+                        "casa": "William Hill",
+                        "local": wh_h,
+                        "empate": wh_d,
+                        "visitante": wh_a,
+                        "totales": None,
+                    }
+                )
+
+            if not cuotas_casas:
+                avg_h = a_float_seguro(row.get("AvgH"))
+                avg_d = a_float_seguro(row.get("AvgD"))
+                avg_a = a_float_seguro(row.get("AvgA"))
+                if any([avg_h, avg_d, avg_a]):
+                    cuotas_casas.append(
+                        {
+                            "casa": "Promedio Mercado",
+                            "local": avg_h,
+                            "empate": avg_d,
+                            "visitante": avg_a,
+                            "totales": None,
+                        }
+                    )
+
+            mejor_l, mejor_e, mejor_v, linea = calcular_mejores_cuotas(cuotas_casas, linea_totales)
+            eid = f"fd_{code}_{fecha_utc[:10].replace('-', '')}_{normalizar_texto(local)[:10]}_{normalizar_texto(visitante)[:10]}"
+
+            filas_local.append(
+                {
+                    "event_id": eid,
+                    "deporte": "futbol",
+                    "liga": nombre_liga,
+                    "fecha_utc": fecha_utc,
+                    "estado": "finalizado",
+                    "detalle_estado": "Finalizado (Football-Data)",
+                    "local": local,
+                    "visitante": visitante,
+                    "marcador_local": ml,
+                    "marcador_visitante": mv,
+                    "cuotas_casas": json.dumps(cuotas_casas, ensure_ascii=False),
+                    "mejor_cuota_local": mejor_l,
+                    "mejor_cuota_empate": mejor_e,
+                    "mejor_cuota_visitante": mejor_v,
+                    "linea_totales": linea,
+                    "actualizado_utc": ahora_iso,
+                }
+            )
+        return filas_local
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as executor:
+        for bloque in executor.map(procesar_csv_url, urls):
+            resultados.extend(bloque)
+
     return resultados
 
 
-def generar_bloques_mensuales(anio_inicio, fecha_limite):
-    bloques = []
-    actual = datetime(anio_inicio, 1, 1, tzinfo=timezone.utc)
-    while actual <= fecha_limite:
-        if actual.month == 12:
-            siguiente_mes = datetime(actual.year + 1, 1, 1, tzinfo=timezone.utc)
-        else:
-            siguiente_mes = datetime(actual.year, actual.month + 1, 1, tzinfo=timezone.utc)
+# ==============================================================================
+# PARSER SERVIDOR 3: OPENLIGADB (Bundesliga 1, Bundesliga 2, Champions League)
+# ==============================================================================
+def descargar_openligadb():
+    resultados = []
+    ahora_iso = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    temporadas = ["2023", "2024", "2025", "2026"]
 
-        fin_bloque = min(siguiente_mes - timedelta(days=1), fecha_limite)
-        clave = actual.strftime("%Y-%m")
-        rango = f"{actual.strftime('%Y%m%d')}-{fin_bloque.strftime('%Y%m%d')}"
-        bloques.append((clave, rango, actual, fin_bloque))
-        actual = siguiente_mes
-    return bloques
+    for slug, nombre_liga in LIGAS_OPENLIGADB.items():
+        for temp in temporadas:
+            url = f"https://api.openligadb.de/getmatchdata/{slug}/{temp}"
+            data = obtener_json(url, timeout=15)
+            if not isinstance(data, list):
+                continue
+            for m in data:
+                fecha_raw = m.get("matchDateTimeUTC") or ""
+                if not fecha_raw or len(fecha_raw) < 10:
+                    continue
+                anio = int(fecha_raw[:4])
+                if anio not in ANIOS_HISTORICOS:
+                    continue
+                fecha_utc = fecha_raw if fecha_raw.endswith("Z") else fecha_raw + "Z"
 
+                t1 = m.get("team1") or {}
+                t2 = m.get("team2") or {}
+                local = (t1.get("teamName") or "").strip()
+                visitante = (t2.get("teamName") or "").strip()
+                if not local or not visitante:
+                    continue
 
-def consultar_rango_seguro(session, base_url, sport_key, sport_api, slug, liga_nombre, rango, inicio_dt, fin_dt, detalle_cuotas=False):
-    """Consulta el rango completo; si devuelve error, lo divide día por día. Retorna (ok, lista_eventos)."""
-    time.sleep(0.15)
-    try:
-        resp = session.get(base_url, params={"dates": rango, "limit": 1000}, timeout=15)
-        if resp.status_code == 200:
-            evs = extraer_eventos_json(
-                session, resp.json(), sport_key, sport_api, slug, liga_nombre, permitir_detalle_cuotas=detalle_cuotas
-            )
-            return True, evs
-    except Exception:
-        pass
+                finalizado = bool(m.get("matchIsFinished"))
+                ml, mv = None, None
+                for res in m.get("matchResults") or []:
+                    if res.get("resultTypeID") == 2:
+                        ml = res.get("pointsTeam1")
+                        mv = res.get("pointsTeam2")
+                        break
+                if ml is None and (m.get("matchResults") or []):
+                    ultimo = m["matchResults"][-1]
+                    ml = ultimo.get("pointsTeam1")
+                    mv = ultimo.get("pointsTeam2")
 
-    # Respaldo día por día si el rango largo es rechazado
-    eventos = []
-    exitos = 0
-    cursor = inicio_dt
-    while cursor <= fin_dt:
-        time.sleep(0.12)
-        dia_str = cursor.strftime("%Y%m%d")
-        try:
-            r = session.get(base_url, params={"dates": dia_str, "limit": 200}, timeout=12)
-            if r.status_code == 200:
-                exitos += 1
-                eventos.extend(
-                    extraer_eventos_json(
-                        session, r.json(), sport_key, sport_api, slug, liga_nombre, permitir_detalle_cuotas=detalle_cuotas
-                    )
+                estado = "finalizado" if (finalizado and ml is not None) else "proximo"
+                resultados.append(
+                    {
+                        "event_id": f"oldb_{m.get('matchID')}",
+                        "deporte": "futbol",
+                        "liga": nombre_liga,
+                        "fecha_utc": fecha_utc,
+                        "estado": estado,
+                        "detalle_estado": "Finalizado (OpenLigaDB)" if estado == "finalizado" else "Programado",
+                        "local": local,
+                        "visitante": visitante,
+                        "marcador_local": ml,
+                        "marcador_visitante": mv,
+                        "cuotas_casas": "[]",
+                        "mejor_cuota_local": None,
+                        "mejor_cuota_empate": None,
+                        "mejor_cuota_visitante": None,
+                        "linea_totales": None,
+                        "actualizado_utc": ahora_iso,
+                    }
                 )
-        except Exception:
-            pass
-        cursor += timedelta(days=1)
-
-    return (exitos > 0), eventos
+    return resultados
 
 
-def cargar_estado_historico(ruta):
-    if os.path.exists(ruta):
-        try:
-            with open(ruta, "r", encoding="utf-8") as f:
-                return json.load(f)
-        except Exception:
-            return {}
-    return {}
+# ==============================================================================
+# PARSER SERVIDOR 2: ESPN API (Rango de fechas para evitar saturación)
+# ==============================================================================
+def extraer_cuotas_espn(deporte_api, liga_api, event_id, comp):
+    cuotas_casas = []
+    linea_totales = None
+
+    odds_list = comp.get("odds") or []
+    if not odds_list:
+        url_odds = (
+            f"https://sports.core.api.espn.com/v2/sports/{deporte_api}/leagues/{liga_api}"
+            f"/events/{event_id}/competitions/{event_id}/odds"
+        )
+        data_odds = obtener_json(url_odds, timeout=10, reintentos=2)
+        if data_odds and isinstance(data_odds.get("items"), list):
+            odds_list = data_odds["items"]
+
+    for item in odds_list:
+        if not isinstance(item, dict):
+            continue
+        prov = item.get("provider") or {}
+        nombre_casa = prov.get("name") or prov.get("displayName") or "Casa ESPN"
+
+        home_odds = item.get("homeTeamOdds") or {}
+        away_odds = item.get("awayTeamOdds") or {}
+        draw_odds = item.get("drawOdds") or {}
+
+        c_local = americana_a_decimal(home_odds.get("moneyLine"))
+        c_visit = americana_a_decimal(away_odds.get("moneyLine"))
+        c_empate = americana_a_decimal(draw_odds.get("moneyLine"))
+
+        over_under = item.get("overUnder")
+        if over_under is not None and linea_totales is None:
+            try:
+                linea_totales = float(over_under)
+            except (ValueError, TypeError):
+                pass
+
+        if any([c_local, c_empate, c_visit, over_under]):
+            cuotas_casas.append(
+                {
+                    "casa": nombre_casa,
+                    "local": c_local,
+                    "empate": c_empate,
+                    "visitante": c_visit,
+                    "totales": f"O/U {over_under}" if over_under is not None else None,
+                }
+            )
+
+    mejor_l, mejor_e, mejor_v, linea = calcular_mejores_cuotas(cuotas_casas, linea_totales)
+    return cuotas_casas, mejor_l, mejor_e, mejor_v, linea
 
 
-def guardar_estado_historico(ruta, estado):
-    os.makedirs(os.path.dirname(ruta), exist_ok=True)
-    with open(ruta, "w", encoding="utf-8") as f:
-        json.dump(estado, f, ensure_ascii=False, indent=2)
+def parsear_evento_espn(evento, deporte_es, deporte_api, liga_api, nombre_liga, buscar_cuotas=False):
+    ahora_iso = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    event_id = str(evento.get("id", ""))
+    fecha_utc = evento.get("date", "")
+    if not event_id or not fecha_utc:
+        return None
+
+    comps = evento.get("competitions") or []
+    if not comps:
+        return None
+    comp = comps[0]
+
+    status_obj = (comp.get("status") or evento.get("status") or {}).get("type") or {}
+    state = status_obj.get("state", "pre")
+    detalle_estado = status_obj.get("shortDetail") or status_obj.get("description") or ""
+
+    if state == "post":
+        estado = "finalizado"
+    elif state == "in":
+        estado = "en_vivo"
+    else:
+        estado = "proximo"
+
+    competitors = comp.get("competitors") or []
+    local, visitante = "", ""
+    marcador_local, marcador_visitante = None, None
+
+    if len(competitors) >= 2:
+        home_comp = next((c for c in competitors if c.get("homeAway") == "home"), competitors[0])
+        away_comp = next((c for c in competitors if c.get("homeAway") == "away"), competitors[1])
+
+        local = (home_comp.get("team") or home_comp.get("athlete") or {}).get("displayName", "").strip()
+        visitante = (away_comp.get("team") or away_comp.get("athlete") or {}).get("displayName", "").strip()
+
+        if estado in ("finalizado", "en_vivo"):
+            try:
+                marcador_local = int(float(home_comp.get("score")))
+            except (ValueError, TypeError):
+                marcador_local = None
+            try:
+                marcador_visitante = int(float(away_comp.get("score")))
+            except (ValueError, TypeError):
+                marcador_visitante = None
+
+    if not local or not visitante:
+        nombre_ev = evento.get("name", "")
+        if " vs " in nombre_ev:
+            partes = nombre_ev.split(" vs ", 1)
+            local, visitante = partes[0].strip(), partes[1].strip()
+        elif " at " in nombre_ev:
+            partes = nombre_ev.split(" at ", 1)
+            visitante, local = partes[0].strip(), partes[1].strip()
+
+    if not local or not visitante:
+        return None
+
+    cuotas_casas = []
+    mejor_l, mejor_e, mejor_v, linea_totales = None, None, None, None
+    if buscar_cuotas and estado in ("proximo", "en_vivo"):
+        cuotas_casas, mejor_l, mejor_e, mejor_v, linea_totales = extraer_cuotas_espn(
+            deporte_api, liga_api, event_id, comp
+        )
+
+    return {
+        "event_id": f"espn_{event_id}",
+        "deporte": deporte_es,
+        "liga": nombre_liga,
+        "fecha_utc": fecha_utc,
+        "estado": estado,
+        "detalle_estado": detalle_estado,
+        "local": local,
+        "visitante": visitante,
+        "marcador_local": marcador_local,
+        "marcador_visitante": marcador_visitante,
+        "cuotas_casas": json.dumps(cuotas_casas, ensure_ascii=False),
+        "mejor_cuota_local": mejor_l,
+        "mejor_cuota_empate": mejor_e,
+        "mejor_cuota_visitante": mejor_v,
+        "linea_totales": linea_totales,
+        "actualizado_utc": ahora_iso,
+    }
 
 
-def leer_csv_existente(ruta):
-    filas = {}
-    if os.path.exists(ruta):
-        with open(ruta, mode="r", encoding="utf-8", newline="") as f:
-            for row in csv.DictReader(f):
-                filas[row["event_id"]] = row
+def consultar_rango_espn(deporte_es, deporte_api, liga_api, nombre_liga, fecha_ini, fecha_fin, buscar_cuotas=False):
+    rango = f"{fecha_ini.strftime('%Y%m%d')}-{fecha_fin.strftime('%Y%m%d')}"
+    url = (
+        f"https://site.api.espn.com/apis/site/v2/sports/{deporte_api}/{liga_api}"
+        f"/scoreboard?dates={rango}&limit=500"
+    )
+    data = obtener_json(url, timeout=15)
+    if not data:
+        return []
+
+    filas = []
+    # Tenis agrupa eventos dentro de groupings -> competitions
+    if deporte_es == "tenis":
+        for ev in data.get("events") or []:
+            torneo = ev.get("name") or nombre_liga
+            for grp in ev.get("groupings") or []:
+                for comp in grp.get("competitions") or []:
+                    pseudo_ev = {
+                        "id": comp.get("id"),
+                        "date": comp.get("date") or ev.get("date"),
+                        "status": comp.get("status"),
+                        "competitions": [comp],
+                    }
+                    fila = parsear_evento_espn(
+                        pseudo_ev, deporte_es, deporte_api, liga_api, torneo, buscar_cuotas=buscar_cuotas
+                    )
+                    if fila:
+                        filas.append(fila)
+    else:
+        for ev in data.get("events") or []:
+            fila = parsear_evento_espn(
+                ev, deporte_es, deporte_api, liga_api, nombre_liga, buscar_cuotas=buscar_cuotas
+            )
+            if fila:
+                filas.append(fila)
     return filas
 
 
-def guardar_csv(ruta, lista_filas):
-    os.makedirs(os.path.dirname(ruta), exist_ok=True)
-    with open(ruta, mode="w", encoding="utf-8", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=COLUMNAS)
-        writer.writeheader()
-        writer.writerows(lista_filas)
+def descargar_ventana_activa_espn():
+    ahora = datetime.datetime.now(datetime.timezone.utc).date()
+    f_ini = ahora - datetime.timedelta(days=15)
+    f_fin = ahora + datetime.timedelta(days=10)
+
+    tareas = []
+    for slug, nombre_liga in LIGAS_FUTBOL_ESPN.items():
+        tareas.append(("futbol", "soccer", slug, nombre_liga))
+
+    for deporte_es, lista_ligas in CONFIG_OTROS_DEPORTES.items():
+        for dep_api, slug, nombre_liga in lista_ligas:
+            tareas.append((deporte_es, dep_api, slug, nombre_liga))
+
+    resultados = []
+
+    def ejecutar_tarea(t):
+        dep_es, dep_api, slug, n_liga = t
+        return consultar_rango_espn(dep_es, dep_api, slug, n_liga, f_ini, f_fin, buscar_cuotas=True)
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as executor:
+        for bloque in executor.map(ejecutar_tarea, tareas):
+            resultados.extend(bloque)
+
+    return resultados
 
 
-def guardar_json(ruta, lista_filas):
-    os.makedirs(os.path.dirname(ruta), exist_ok=True)
-    limpio = []
-    for r in lista_filas:
-        copia = dict(r)
-        copia["cuotas_casas"] = json.loads(copia["cuotas_casas"]) if copia["cuotas_casas"] else []
-        limpio.append(copia)
-    with open(ruta, mode="w", encoding="utf-8") as f:
-        json.dump(limpio, f, ensure_ascii=False, indent=2)
+def descargar_historico_espn(cache_completado):
+    ahora = datetime.datetime.now(datetime.timezone.utc).date()
+    resultados = []
+
+    # 1. Fútbol (ligas sin CSV en Football-Data + 19 torneos internacionales)
+    tareas_hist = []
+    for slug in SLUGS_HISTORICO_ESPN:
+        nombre_liga = LIGAS_FUTBOL_ESPN[slug]
+        for anio in ANIOS_HISTORICOS:
+            clave_cache = f"futbol_{slug}_{anio}"
+            if anio < ahora.year and cache_completado.get(clave_cache):
+                continue
+            tareas_hist.append(("futbol", "soccer", slug, nombre_liga, anio, clave_cache))
+
+    # 2. Básquetbol, Tenis y MMA
+    for deporte_es, lista_ligas in CONFIG_OTROS_DEPORTES.items():
+        for dep_api, slug, nombre_liga in lista_ligas:
+            for anio in ANIOS_HISTORICOS:
+                clave_cache = f"{deporte_es}_{slug}_{anio}"
+                if anio < ahora.year and cache_completado.get(clave_cache):
+                    continue
+                tareas_hist.append((deporte_es, dep_api, slug, nombre_liga, anio, clave_cache))
+
+    def procesar_anio(tarea):
+        dep_es, dep_api, slug, nombre_liga, anio, clave_cache = tarea
+        filas_anio = []
+        f_inicio = datetime.date(anio, 1, 1)
+        f_limite = min(datetime.date(anio, 12, 31), ahora)
+        cursor = f_inicio
+        while cursor <= f_limite:
+            fin_bloque = min(cursor + datetime.timedelta(days=45), f_limite)
+            filas_anio.extend(
+                consultar_rango_espn(dep_es, dep_api, slug, nombre_liga, cursor, fin_bloque, buscar_cuotas=False)
+            )
+            cursor = fin_bloque + datetime.timedelta(days=1)
+        return clave_cache, anio, filas_anio
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as executor:
+        for clave_cache, anio, filas_anio in executor.map(procesar_anio, tareas_hist):
+            resultados.extend(filas_anio)
+            if anio < ahora.year and len(filas_anio) > 0:
+                cache_completado[clave_cache] = True
+
+    return resultados
 
 
-def actualizar_sqlite(db_path, todas_las_filas):
-    os.makedirs(os.path.dirname(db_path), exist_ok=True)
-    conn = sqlite3.connect(db_path)
+# ==============================================================================
+# BASE DE DATOS SQLITE, DEDUPLICACIÓN Y EXPORTACIÓN CSV/JSON
+# ==============================================================================
+def inicializar_sqlite():
+    conn = sqlite3.connect(DB_PATH)
     cur = conn.cursor()
-    cur.execute("""
+    cur.execute(
+        """
         CREATE TABLE IF NOT EXISTS partidos (
             event_id TEXT PRIMARY KEY,
             deporte TEXT,
@@ -328,8 +808,8 @@ def actualizar_sqlite(db_path, todas_las_filas):
             detalle_estado TEXT,
             local TEXT,
             visitante TEXT,
-            marcador_local TEXT,
-            marcador_visitante TEXT,
+            marcador_local INTEGER,
+            marcador_visitante INTEGER,
             cuotas_casas TEXT,
             mejor_cuota_local REAL,
             mejor_cuota_empate REAL,
@@ -337,162 +817,175 @@ def actualizar_sqlite(db_path, todas_las_filas):
             linea_totales REAL,
             actualizado_utc TEXT
         )
-    """)
-    for r in todas_las_filas:
-        cur.execute("""
-            INSERT OR REPLACE INTO partidos VALUES (
-                :event_id, :deporte, :liga, :fecha_utc, :estado, :detalle_estado,
-                :local, :visitante, :marcador_local, :marcador_visitante,
-                :cuotas_casas, :mejor_cuota_local, :mejor_cuota_empate,
-                :mejor_cuota_visitante, :linea_totales, :actualizado_utc
-            )
-        """, {
-            **r,
-            "mejor_cuota_local": r["mejor_cuota_local"] or None,
-            "mejor_cuota_empate": r["mejor_cuota_empate"] or None,
-            "mejor_cuota_visitante": r["mejor_cuota_visitante"] or None,
-            "linea_totales": r["linea_totales"] or None,
-        })
+        """
+    )
+    conn.commit()
+    return conn
+
+
+def cargar_existentes_sqlite(conn):
+    cur = conn.cursor()
+    cur.execute(f"SELECT {', '.join(COLUMNAS)} FROM partidos")
+    filas = []
+    for row in cur.fetchall():
+        filas.append(dict(zip(COLUMNAS, row)))
+    return filas
+
+
+def fusionar_registros(existente, nuevo):
+    # Priorizar el registro con marcador finalizado o más casas de apuestas
+    res = dict(existente)
+    if nuevo.get("estado") == "finalizado" and existente.get("estado") != "finalizado":
+        res["estado"] = "finalizado"
+        res["detalle_estado"] = nuevo.get("detalle_estado") or res["detalle_estado"]
+        res["marcador_local"] = nuevo.get("marcador_local")
+        res["marcador_visitante"] = nuevo.get("marcador_visitante")
+    elif nuevo.get("estado") == "en_vivo" and existente.get("estado") == "proximo":
+        res["estado"] = "en_vivo"
+        res["detalle_estado"] = nuevo.get("detalle_estado") or res["detalle_estado"]
+        res["marcador_local"] = nuevo.get("marcador_local")
+        res["marcador_visitante"] = nuevo.get("marcador_visitante")
+
+    if res.get("marcador_local") is None and nuevo.get("marcador_local") is not None:
+        res["marcador_local"] = nuevo["marcador_local"]
+    if res.get("marcador_visitante") is None and nuevo.get("marcador_visitante") is not None:
+        res["marcador_visitante"] = nuevo["marcador_visitante"]
+
+    try:
+        cuotas_act = json.loads(res.get("cuotas_casas") or "[]")
+    except Exception:
+        cuotas_act = []
+    try:
+        cuotas_nva = json.loads(nuevo.get("cuotas_casas") or "[]")
+    except Exception:
+        cuotas_nva = []
+
+    if len(cuotas_nva) > len(cuotas_act):
+        res["cuotas_casas"] = nuevo["cuotas_casas"]
+        res["mejor_cuota_local"] = nuevo.get("mejor_cuota_local")
+        res["mejor_cuota_empate"] = nuevo.get("mejor_cuota_empate")
+        res["mejor_cuota_visitante"] = nuevo.get("mejor_cuota_visitante")
+        res["linea_totales"] = nuevo.get("linea_totales") or res.get("linea_totales")
+
+    res["actualizado_utc"] = nuevo.get("actualizado_utc") or res.get("actualizado_utc")
+    return res
+
+
+def guardar_sqlite_y_archivos(todos_los_partidos):
+    conn = inicializar_sqlite()
+    cur = conn.cursor()
+
+    cur.execute("DELETE FROM partidos")
+    placeholders = ", ".join(["?"] * len(COLUMNAS))
+    sql_insert = f"INSERT OR REPLACE INTO partidos ({', '.join(COLUMNAS)}) VALUES ({placeholders})"
+
+    valores = [tuple(p.get(col) for col in COLUMNAS) for p in todos_los_partidos]
+    cur.executemany(sql_insert, valores)
     conn.commit()
     conn.close()
 
-
-def main():
-    ahora = datetime.now(timezone.utc)
-    anio_actual = ahora.year
-    anio_inicio = anio_actual - ANIOS_ATRAS  # 2024, 2025, 2026
-
-    # Meses históricos hasta hace 16 días
-    corte_historico = ahora - timedelta(days=16)
-    bloques_mensuales = generar_bloques_mensuales(anio_inicio, corte_historico)
-
-    # Ventana móvil activa (-15 a +7 días) dividida en 3 bloques semanales rápidos
-    tramos_activos = [
-        (ahora - timedelta(days=15), ahora - timedelta(days=8)),
-        (ahora - timedelta(days=7), ahora),
-        (ahora + timedelta(days=1), ahora + timedelta(days=7)),
-    ]
-
-    ruta_estado = "data/.historial_completado.json"
-    estado_hist = cargar_estado_historico(ruta_estado)
-    session = crear_sesion()
-
     resumen = {
-        "actualizado_utc": ahora.strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "ventana_activa_dias": "-15 a +7",
-        "temporadas_cubiertas": [str(a) for a in range(anio_inicio, anio_actual + 1)],
+        "actualizado_utc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "total_partidos": len(todos_los_partidos),
         "deportes": {},
     }
-    consolidadas = []
 
-    for sport_key, ligas in CATALOGO.items():
-        print(f"\n=== Procesando {sport_key.upper()} ===")
-        nuevos_eventos = {}
+    for deporte in ["futbol", "basquetbol", "tenis", "mma"]:
+        carpeta_dep = os.path.join(DATA_DIR, deporte)
+        partidos_dep = [p for p in todos_los_partidos if p.get("deporte") == deporte]
+        partidos_dep.sort(key=lambda x: x.get("fecha_utc") or "")
 
-        historial_por_anio = {}
-        for a in range(anio_inicio, anio_actual + 1):
-            historial_por_anio[str(a)] = leer_csv_existente(f"data/{sport_key}/resultados_{a}.csv")
+        proximos = [p for p in partidos_dep if p.get("estado") in ("proximo", "en_vivo")]
+        finalizados = [p for p in partidos_dep if p.get("estado") == "finalizado"]
 
-        for sport_api, slug, liga_nombre in ligas:
-            base_url = f"https://site.api.espn.com/apis/site/v2/sports/{sport_api}/{slug}/scoreboard"
-            clave_liga = f"{sport_key}:{slug}"
-            meses_hechos = set(estado_hist.get(clave_liga, []))
+        with open(os.path.join(carpeta_dep, "proximos.json"), "w", encoding="utf-8") as f:
+            json.dump(proximos, f, ensure_ascii=False, indent=2)
 
-            # 1. BACKFILL HISTÓRICO (solo meses aún no completados)
-            tareas_hist = []
-            for clave_mes, rango, ini_dt, fin_dt in bloques_mensuales:
-                es_mes_actual = clave_mes == ahora.strftime("%Y-%m")
-                if not es_mes_actual and clave_mes in meses_hechos:
-                    continue
-                tareas_hist.append((clave_mes, rango, ini_dt, fin_dt))
+        escribir_csv(os.path.join(carpeta_dep, "proximos.csv"), proximos)
 
-            if tareas_hist:
-                print(f"  [HISTORIAL] {liga_nombre}: {len(tareas_hist)} bloques...")
-                with ThreadPoolExecutor(max_workers=2) as pool:
-                    futuros = {
-                        pool.submit(
-                            consultar_rango_seguro,
-                            session, base_url, sport_key, sport_api, slug, liga_nombre, rango_b, ini_dt, fin_dt, False
-                        ): clave_b
-                        for clave_b, rango_b, ini_dt, fin_dt in tareas_hist
-                    }
-                    for fut in as_completed(futuros):
-                        clave_b = futuros[fut]
-                        try:
-                            ok, lista_ev = fut.result()
-                            for ev in lista_ev:
-                                nuevos_eventos[ev["event_id"]] = ev
-                            if ok:
-                                meses_hechos.add(clave_b)
-                        except Exception as e:
-                            print(f"    [AVISO] {liga_nombre} ({clave_b}): {e}")
+        conteo_anios = {}
+        for anio in ANIOS_HISTORICOS:
+            prefijo = f"{anio}-"
+            del_anio = [p for p in finalizados if (p.get("fecha_utc") or "").startswith(prefijo)]
+            escribir_csv(os.path.join(carpeta_dep, f"resultados_{anio}.csv"), del_anio)
+            conteo_anios[str(anio)] = len(del_anio)
 
-                estado_hist[clave_liga] = sorted(meses_hechos)
-
-            # 2. VENTANA ACTIVA (-15 a +7 días) + CARTELERA ACTUAL
-            try:
-                time.sleep(0.15)
-                r_base = session.get(base_url, params={"limit": 150}, timeout=12)
-                if r_base.status_code == 200:
-                    for ev in extraer_eventos_json(session, r_base.json(), sport_key, sport_api, slug, liga_nombre, True):
-                        nuevos_eventos[ev["event_id"]] = ev
-            except Exception as e:
-                print(f"  [AVISO] Base {liga_nombre}: {e}")
-
-            for ini_t, fin_t in tramos_activos:
-                rango_t = f"{ini_t.strftime('%Y%m%d')}-{fin_t.strftime('%Y%m%d')}"
-                _, evs_t = consultar_rango_seguro(
-                    session, base_url, sport_key, sport_api, slug, liga_nombre, rango_t, ini_t, fin_t, True
-                )
-                for ev in evs_t:
-                    nuevos_eventos[ev["event_id"]] = ev
-
-        # Clasificar eventos
-        proximos = []
-        for ev_id, fila in nuevos_eventos.items():
-            if fila["estado"] == "finalizado":
-                anio_ev = fila["fecha_utc"][:4] if len(fila["fecha_utc"]) >= 4 else str(anio_actual)
-                if anio_ev not in historial_por_anio:
-                    historial_por_anio[anio_ev] = leer_csv_existente(f"data/{sport_key}/resultados_{anio_ev}.csv")
-
-                if ev_id in historial_por_anio[anio_ev] and fila["cuotas_casas"] == "[]":
-                    for k in ("cuotas_casas", "mejor_cuota_local", "mejor_cuota_empate", "mejor_cuota_visitante", "linea_totales"):
-                        fila[k] = historial_por_anio[anio_ev][ev_id][k]
-
-                historial_por_anio[anio_ev][ev_id] = fila
-            else:
-                proximos.append(fila)
-
-        total_hist_deporte = 0
-        desglose_anios = {}
-        for anio_str, dict_eventos in sorted(historial_por_anio.items()):
-            lista_ordenada = sorted(dict_eventos.values(), key=lambda x: x["fecha_utc"], reverse=True)
-            guardar_csv(f"data/{sport_key}/resultados_{anio_str}.csv", lista_ordenada)
-            consolidadas.extend(lista_ordenada)
-            total_hist_deporte += len(lista_ordenada)
-            desglose_anios[anio_str] = len(lista_ordenada)
-
-        lista_prox = sorted(proximos, key=lambda x: x["fecha_utc"])
-        guardar_csv(f"data/{sport_key}/proximos.csv", lista_prox)
-        guardar_json(f"data/{sport_key}/proximos.json", lista_prox)
-        consolidadas.extend(lista_prox)
-
-        resumen["deportes"][sport_key] = {
-            "proximos_y_en_vivo": len(lista_prox),
-            "resultados_guardados": total_hist_deporte,
-            "por_temporada": desglose_anios,
+        ligas_unicas = sorted(list({p.get("liga") for p in partidos_dep if p.get("liga")}))
+        resumen["deportes"][deporte] = {
+            "proximos": len(proximos),
+            "finalizados_por_anio": conteo_anios,
+            "total_ligas": len(ligas_unicas),
+            "ligas": ligas_unicas,
         }
-        print(f"[TOTAL {sport_key}] {len(lista_prox)} próximos | {total_hist_deporte} resultados {desglose_anios}")
 
-    if not consolidadas:
-        print("\n[ERROR CRÍTICO] No se obtuvieron eventos.")
-        sys.exit(1)
-
-    guardar_estado_historico(ruta_estado, estado_hist)
-    actualizar_sqlite("data/deportes.db", consolidadas)
-    with open("data/resumen.json", "w", encoding="utf-8") as f:
+    with open(os.path.join(DATA_DIR, "resumen.json"), "w", encoding="utf-8") as f:
         json.dump(resumen, f, ensure_ascii=False, indent=2)
-    print(f"\n[COMPLETADO] {len(consolidadas)} eventos totales en base de datos.")
+
+    return resumen
+
+
+def escribir_csv(ruta, filas):
+    with open(ruta, "w", newline="", encoding="utf-8-sig") as f:
+        writer = csv.DictWriter(f, fieldnames=COLUMNAS)
+        writer.writeheader()
+        for fila in filas:
+            writer.writerow({col: fila.get(col) for col in COLUMNAS})
+
+
+def main():
+    inicio = time.time()
+    asegurar_directorios()
+
+    cache_completado = {}
+    if os.path.exists(CACHE_HISTORIAL_PATH):
+        try:
+            with open(CACHE_HISTORIAL_PATH, "r", encoding="utf-8") as f:
+                cache_completado = json.load(f)
+        except Exception:
+            cache_completado = {}
+
+    conn = inicializar_sqlite()
+    existentes = cargar_existentes_sqlite(conn)
+    conn.close()
+
+    indice_maestro = {}
+    for fila in existentes:
+        indice_maestro[clave_deduplicacion(fila)] = fila
+
+    print("1/4 Descargando histórico y cuotas multi-casa desde Football-Data.co.uk...")
+    datos_fd = descargar_football_data()
+    print(f"    -> {len(datos_fd)} partidos obtenidos desde Football-Data.co.uk")
+
+    print("2/4 Descargando respaldo europeo desde OpenLigaDB...")
+    datos_oldb = descargar_openligadb()
+    print(f"    -> {len(datos_oldb)} partidos obtenidos desde OpenLigaDB")
+
+    print("3/4 Descargando cartelera activa y cuotas en vivo desde ESPN (Top 25 Ligas + Internacionales)...")
+    datos_espn_activos = descargar_ventana_activa_espn()
+    print(f"    -> {len(datos_espn_activos)} partidos activos obtenidos desde ESPN")
+
+    print("4/4 Descargando histórico incremental (2024-2026) de torneos internacionales y ligas extra...")
+    datos_espn_hist = descargar_historico_espn(cache_completado)
+    print(f"    -> {len(datos_espn_hist)} partidos históricos obtenidos desde ESPN")
+
+    # Fusionar respetando prioridad: Football-Data (cuotas históricas) -> OpenLigaDB -> ESPN
+    for lote in [datos_fd, datos_oldb, datos_espn_hist, datos_espn_activos]:
+        for fila in lote:
+            clave = clave_deduplicacion(fila)
+            if clave in indice_maestro:
+                indice_maestro[clave] = fusionar_registros(indice_maestro[clave], fila)
+            else:
+                indice_maestro[clave] = fila
+
+    todos = list(indice_maestro.values())
+    resumen = guardar_sqlite_y_archivos(todos)
+
+    with open(CACHE_HISTORIAL_PATH, "w", encoding="utf-8") as f:
+        json.dump(cache_completado, f, ensure_ascii=False, indent=2)
+
+    duracion = round(time.time() - inicio, 1)
+    print(f"\nActualización completada en {duracion}s. Resumen:")
+    print(json.dumps(resumen, ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":
