@@ -1,23 +1,5 @@
 [
   {
-    "event_id": "186832",
-    "deporte": "tenis",
-    "liga": "WTA Tour - IEB+ Argentina Open",
-    "fecha_utc": "2026-11-27T18:05Z",
-    "estado": "proximo",
-    "detalle_estado": "11/27 - 1:05 PM EST",
-    "local": "Carole Monnet",
-    "visitante": "Veronika Erjavec",
-    "marcador_local": "",
-    "marcador_visitante": "",
-    "cuotas_casas": [],
-    "mejor_cuota_local": "",
-    "mejor_cuota_empate": "",
-    "mejor_cuota_visitante": "",
-    "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:01:39Z"
-  },
-  {
     "event_id": "186829",
     "deporte": "tenis",
     "liga": "WTA Tour - IEB+ Argentina Open",
@@ -33,7 +15,25 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:01:39Z"
+    "actualizado_utc": "2026-11-27T18:09:13Z"
+  },
+  {
+    "event_id": "186832",
+    "deporte": "tenis",
+    "liga": "WTA Tour - IEB+ Argentina Open",
+    "fecha_utc": "2026-11-27T18:10Z",
+    "estado": "proximo",
+    "detalle_estado": "11/27 - 1:10 PM EST",
+    "local": "Carole Monnet",
+    "visitante": "Veronika Erjavec",
+    "marcador_local": "",
+    "marcador_visitante": "",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:09:13Z"
   },
   {
     "event_id": "186830",
@@ -51,7 +51,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:01:39Z"
+    "actualizado_utc": "2026-11-27T18:09:13Z"
   },
   {
     "event_id": "186831",
@@ -69,7 +69,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:01:40Z"
+    "actualizado_utc": "2026-11-27T18:09:13Z"
   },
   {
     "event_id": "186847",
@@ -87,7 +87,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:01:40Z"
+    "actualizado_utc": "2026-11-27T18:09:13Z"
   },
   {
     "event_id": "186842",
@@ -105,7 +105,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:01:40Z"
+    "actualizado_utc": "2026-11-27T18:09:13Z"
   },
   {
     "event_id": "186841",
@@ -123,7 +123,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:01:40Z"
+    "actualizado_utc": "2026-11-27T18:09:13Z"
   },
   {
     "event_id": "186848",
@@ -141,7 +141,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:01:40Z"
+    "actualizado_utc": "2026-11-27T18:09:13Z"
   },
   {
     "event_id": "186843",
@@ -159,7 +159,7 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:01:40Z"
+    "actualizado_utc": "2026-11-27T18:09:13Z"
   },
   {
     "event_id": "186849",
@@ -177,6 +177,6 @@
     "mejor_cuota_empate": "",
     "mejor_cuota_visitante": "",
     "linea_totales": "",
-    "actualizado_utc": "2026-11-27T18:01:40Z"
+    "actualizado_utc": "2026-11-27T18:09:13Z"
   }
 ]

@@ -1,11 +1,11 @@
 event_id,deporte,liga,fecha_utc,estado,detalle_estado,local,visitante,marcador_local,marcador_visitante,cuotas_casas,mejor_cuota_local,mejor_cuota_empate,mejor_cuota_visitante,linea_totales,actualizado_utc
-186832,tenis,WTA Tour - IEB+ Argentina Open,2026-11-27T18:05Z,proximo,11/27 - 1:05 PM EST,Carole Monnet,Veronika Erjavec,,,[],,,,,2026-11-27T18:01:39Z
-186829,tenis,WTA Tour - IEB+ Argentina Open,2026-11-27T18:05Z,proximo,11/27 - 1:05 PM EST,Varvara Lepchenko,Laura Samson,,,[],,,,,2026-11-27T18:01:39Z
-186830,tenis,WTA Tour - IEB+ Argentina Open,2026-11-27T19:30Z,proximo,11/27 - 2:30 PM EST,Guiomar Maristany Zuleta De Reales,Maria Lourdes Carle,,,[],,,,,2026-11-27T18:01:39Z
-186831,tenis,WTA Tour - IEB+ Argentina Open,2026-11-27T21:00Z,proximo,11/27 - 4:00 PM EST,Alicia Herrero Linana,Julia Riera,,,[],,,,,2026-11-27T18:01:40Z
-186847,tenis,WTA Tour - IEB+ Argentina Open,2026-11-27T21:00Z,proximo,11/27 - 4:00 PM EST,Nuria Brancaccio / Ipek Oz,Tenika McGiffin / Alexandra Osborne,,,[],,,,,2026-11-27T18:01:40Z
-186842,tenis,WTA Tour - IEB+ Argentina Open,2026-11-28T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:01:40Z
-186841,tenis,WTA Tour - IEB+ Argentina Open,2026-11-28T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:01:40Z
-186848,tenis,WTA Tour - IEB+ Argentina Open,2026-11-28T05:00Z,proximo,TBD,Lourdes Ayala / Sol Ailin Larraya Guidi,Ayana Akli / Abigail Rencheli,,,[],,,,,2026-11-27T18:01:40Z
-186843,tenis,WTA Tour - IEB+ Argentina Open,2026-11-29T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:01:40Z
-186849,tenis,WTA Tour - IEB+ Argentina Open,2026-11-29T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:01:40Z
+186829,tenis,WTA Tour - IEB+ Argentina Open,2026-11-27T18:05Z,proximo,11/27 - 1:05 PM EST,Varvara Lepchenko,Laura Samson,,,[],,,,,2026-11-27T18:09:13Z
+186832,tenis,WTA Tour - IEB+ Argentina Open,2026-11-27T18:10Z,proximo,11/27 - 1:10 PM EST,Carole Monnet,Veronika Erjavec,,,[],,,,,2026-11-27T18:09:13Z
+186830,tenis,WTA Tour - IEB+ Argentina Open,2026-11-27T19:30Z,proximo,11/27 - 2:30 PM EST,Guiomar Maristany Zuleta De Reales,Maria Lourdes Carle,,,[],,,,,2026-11-27T18:09:13Z
+186831,tenis,WTA Tour - IEB+ Argentina Open,2026-11-27T21:00Z,proximo,11/27 - 4:00 PM EST,Alicia Herrero Linana,Julia Riera,,,[],,,,,2026-11-27T18:09:13Z
+186847,tenis,WTA Tour - IEB+ Argentina Open,2026-11-27T21:00Z,proximo,11/27 - 4:00 PM EST,Nuria Brancaccio / Ipek Oz,Tenika McGiffin / Alexandra Osborne,,,[],,,,,2026-11-27T18:09:13Z
+186842,tenis,WTA Tour - IEB+ Argentina Open,2026-11-28T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:09:13Z
+186841,tenis,WTA Tour - IEB+ Argentina Open,2026-11-28T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:09:13Z
+186848,tenis,WTA Tour - IEB+ Argentina Open,2026-11-28T05:00Z,proximo,TBD,Lourdes Ayala / Sol Ailin Larraya Guidi,Ayana Akli / Abigail Rencheli,,,[],,,,,2026-11-27T18:09:13Z
+186843,tenis,WTA Tour - IEB+ Argentina Open,2026-11-29T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:09:13Z
+186849,tenis,WTA Tour - IEB+ Argentina Open,2026-11-29T05:00Z,proximo,TBD,TBD,TBD,,,[],,,,,2026-11-27T18:09:13Z

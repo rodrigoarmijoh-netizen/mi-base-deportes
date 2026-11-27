@@ -1,1 +1,5 @@
 event_id,deporte,liga,fecha_utc,estado,detalle_estado,local,visitante,marcador_local,marcador_visitante,cuotas_casas,mejor_cuota_local,mejor_cuota_empate,mejor_cuota_visitante,linea_totales,actualizado_utc
+401873082,futbol_americano,NFL,2026-11-27T01:20Z,finalizado,Final,Buffalo Bills,Kansas City Chiefs,13,10,[],,,,,2026-11-27T18:09:14Z
+401873080,futbol_americano,NFL,2026-11-26T21:30Z,finalizado,Final,Dallas Cowboys,Philadelphia Eagles,38,39,[],,,,,2026-11-27T18:09:14Z
+401873081,futbol_americano,NFL,2026-11-26T18:00Z,finalizado,Final,Detroit Lions,Chicago Bears,35,39,[],,,,,2026-11-27T18:09:14Z
+401873079,futbol_americano,NFL,2026-11-26T01:00Z,finalizado,Final,Los Angeles Rams,Green Bay Packers,26,13,[],,,,,2026-11-27T18:09:14Z

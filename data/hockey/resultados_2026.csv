@@ -1,1 +1,15 @@
 event_id,deporte,liga,fecha_utc,estado,detalle_estado,local,visitante,marcador_local,marcador_visitante,cuotas_casas,mejor_cuota_local,mejor_cuota_empate,mejor_cuota_visitante,linea_totales,actualizado_utc
+401892793,hockey,NHL,2026-11-26T03:00Z,finalizado,Final,Anaheim Ducks,San Jose Sharks,7,0,[],,,,,2026-11-27T18:09:17Z
+401892794,hockey,NHL,2026-11-26T02:40Z,finalizado,Final,Seattle Kraken,Chicago Blackhawks,1,3,[],,,,,2026-11-27T18:09:17Z
+401892792,hockey,NHL,2026-11-26T02:30Z,finalizado,Final,Colorado Avalanche,Montreal Canadiens,6,0,[],,,,,2026-11-27T18:09:17Z
+401892790,hockey,NHL,2026-11-26T01:00Z,finalizado,Final,Dallas Stars,Nashville Predators,1,3,[],,,,,2026-11-27T18:09:17Z
+401892791,hockey,NHL,2026-11-26T01:00Z,finalizado,Final,Minnesota Wild,Utah Mammoth,3,4,[],,,,,2026-11-27T18:09:17Z
+401892789,hockey,NHL,2026-11-26T00:30Z,finalizado,Final,Detroit Red Wings,Vancouver Canucks,5,1,[],,,,,2026-11-27T18:09:17Z
+401892781,hockey,NHL,2026-11-26T00:00Z,finalizado,Final,Boston Bruins,Winnipeg Jets,2,4,[],,,,,2026-11-27T18:09:17Z
+401892782,hockey,NHL,2026-11-26T00:00Z,finalizado,Final,Buffalo Sabres,New York Rangers,5,1,[],,,,,2026-11-27T18:09:17Z
+401892783,hockey,NHL,2026-11-26T00:00Z,finalizado,Final,Tampa Bay Lightning,Carolina Hurricanes,1,3,[],,,,,2026-11-27T18:09:17Z
+401892784,hockey,NHL,2026-11-26T00:00Z,finalizado,Final,Florida Panthers,Ottawa Senators,5,3,[],,,,,2026-11-27T18:09:17Z
+401892785,hockey,NHL,2026-11-26T00:00Z,finalizado,Final/SO,New York Islanders,St. Louis Blues,3,2,[],,,,,2026-11-27T18:09:17Z
+401892786,hockey,NHL,2026-11-26T00:00Z,finalizado,Final,Pittsburgh Penguins,Calgary Flames,3,6,[],,,,,2026-11-27T18:09:17Z
+401892787,hockey,NHL,2026-11-26T00:00Z,finalizado,Final,Washington Capitals,Philadelphia Flyers,7,3,[],,,,,2026-11-27T18:09:17Z
+401892788,hockey,NHL,2026-11-26T00:00Z,finalizado,Final/SO,Columbus Blue Jackets,New Jersey Devils,2,3,[],,,,,2026-11-27T18:09:17Z

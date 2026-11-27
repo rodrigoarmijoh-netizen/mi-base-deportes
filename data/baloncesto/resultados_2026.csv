@@ -1,1 +1,10 @@
 event_id,deporte,liga,fecha_utc,estado,detalle_estado,local,visitante,marcador_local,marcador_visitante,cuotas_casas,mejor_cuota_local,mejor_cuota_empate,mejor_cuota_visitante,linea_totales,actualizado_utc
+401909324,baloncesto,NBA,2026-11-26T03:00Z,finalizado,Final,Golden State Warriors,Sacramento Kings,129,110,[],,,,,2026-11-27T18:09:12Z
+401909325,baloncesto,NBA,2026-11-26T03:00Z,finalizado,Final,Portland Trail Blazers,San Antonio Spurs,116,111,[],,,,,2026-11-27T18:09:12Z
+401909323,baloncesto,NBA,2026-11-26T01:30Z,finalizado,Final,Houston Rockets,Phoenix Suns,116,104,[],,,,,2026-11-27T18:09:12Z
+401909321,baloncesto,NBA,2026-11-26T01:00Z,finalizado,Final,Memphis Grizzlies,LA Clippers,115,97,[],,,,,2026-11-27T18:09:12Z
+401909322,baloncesto,NBA,2026-11-26T01:00Z,finalizado,Final,Milwaukee Bucks,Brooklyn Nets,97,104,[],,,,,2026-11-27T18:09:12Z
+401909319,baloncesto,NBA,2026-11-26T00:30Z,finalizado,Final,New York Knicks,Cleveland Cavaliers,121,102,[],,,,,2026-11-27T18:09:12Z
+401909320,baloncesto,NBA,2026-11-26T00:30Z,finalizado,Final,Oklahoma City Thunder,Minnesota Timberwolves,106,113,[],,,,,2026-11-27T18:09:12Z
+401909318,baloncesto,NBA,2026-11-26T00:00Z,finalizado,Final,Charlotte Hornets,Chicago Bulls,105,107,[],,,,,2026-11-27T18:09:12Z
+401909317,baloncesto,NBA,2026-11-25T22:00Z,finalizado,Final,Philadelphia 76ers,Miami Heat,111,104,[],,,,,2026-11-27T18:09:12Z

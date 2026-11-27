@@ -1,33 +1,33 @@
 {
-  "actualizado_utc": "2026-11-27T18:01:36Z",
+  "actualizado_utc": "2026-11-27T18:08:49Z",
   "deportes": {
     "futbol": {
-      "proximos_y_en_vivo": 0,
+      "proximos_y_en_vivo": 81,
       "resultados_guardados": 0
     },
     "baloncesto": {
-      "proximos_y_en_vivo": 0,
-      "resultados_guardados": 0
+      "proximos_y_en_vivo": 41,
+      "resultados_guardados": 9
     },
     "tenis": {
       "proximos_y_en_vivo": 10,
       "resultados_guardados": 32
     },
     "mma": {
-      "proximos_y_en_vivo": 0,
+      "proximos_y_en_vivo": 14,
       "resultados_guardados": 0
     },
     "futbol_americano": {
-      "proximos_y_en_vivo": 0,
-      "resultados_guardados": 0
+      "proximos_y_en_vivo": 12,
+      "resultados_guardados": 4
     },
     "beisbol": {
       "proximos_y_en_vivo": 0,
-      "resultados_guardados": 0
+      "resultados_guardados": 1
     },
     "hockey": {
-      "proximos_y_en_vivo": 0,
-      "resultados_guardados": 0
+      "proximos_y_en_vivo": 45,
+      "resultados_guardados": 14
     }
   }
 }

@@ -1,1 +1,1036 @@
-[]
+[
+  {
+    "event_id": "401892795",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-27T18:00Z",
+    "estado": "en_vivo",
+    "detalle_estado": "19:27 - 1st",
+    "local": "Boston Bruins",
+    "visitante": "Toronto Maple Leafs",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.645,
+        "empate": null,
+        "visitante": 2.3,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 1.645,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 2.3,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892796",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-27T18:00Z",
+    "estado": "en_vivo",
+    "detalle_estado": "19:45 - 1st",
+    "local": "New Jersey Devils",
+    "visitante": "Calgary Flames",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.42,
+        "empate": null,
+        "visitante": 2.95,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 1.42,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 2.95,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892797",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-27T18:00Z",
+    "estado": "en_vivo",
+    "detalle_estado": "20:00 - 1st",
+    "local": "Nashville Predators",
+    "visitante": "Utah Mammoth",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.98,
+        "empate": null,
+        "visitante": 1.847,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 1.98,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 1.847,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892798",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-27T19:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/27 - 2:00 PM EST",
+    "local": "St. Louis Blues",
+    "visitante": "Dallas Stars",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 2.1,
+        "empate": null,
+        "visitante": 1.769,
+        "totales": 5.5
+      }
+    ],
+    "mejor_cuota_local": 2.1,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 1.769,
+    "linea_totales": 5.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892799",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-27T20:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/27 - 3:00 PM EST",
+    "local": "Tampa Bay Lightning",
+    "visitante": "Ottawa Senators",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.704,
+        "empate": null,
+        "visitante": 2.2,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 1.704,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 2.2,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892800",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-27T20:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/27 - 3:00 PM EST",
+    "local": "Philadelphia Flyers",
+    "visitante": "Vancouver Canucks",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.408,
+        "empate": null,
+        "visitante": 3.0,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 1.408,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 3.0,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892801",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-27T20:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/27 - 3:00 PM EST",
+    "local": "Washington Capitals",
+    "visitante": "Florida Panthers",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.952,
+        "empate": null,
+        "visitante": 1.87,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 1.952,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 1.87,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892802",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-27T20:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/27 - 3:00 PM EST",
+    "local": "Columbus Blue Jackets",
+    "visitante": "Detroit Red Wings",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.769,
+        "empate": null,
+        "visitante": 2.1,
+        "totales": 5.5
+      }
+    ],
+    "mejor_cuota_local": 1.769,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 2.1,
+    "linea_totales": 5.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892803",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-27T21:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/27 - 4:00 PM EST",
+    "local": "Minnesota Wild",
+    "visitante": "Colorado Avalanche",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.8,
+        "empate": null,
+        "visitante": 2.05,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 1.8,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 2.05,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892804",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-27T21:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/27 - 4:00 PM EST",
+    "local": "Anaheim Ducks",
+    "visitante": "Los Angeles Kings",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.952,
+        "empate": null,
+        "visitante": 1.87,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 1.952,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 1.87,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892805",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-27T21:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/27 - 4:00 PM EST",
+    "local": "San Jose Sharks",
+    "visitante": "Vegas Golden Knights",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 2.8,
+        "empate": null,
+        "visitante": 1.459,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 2.8,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 1.459,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892806",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-27T22:30Z",
+    "estado": "proximo",
+    "detalle_estado": "11/27 - 5:30 PM EST",
+    "local": "Chicago Blackhawks",
+    "visitante": "New York Rangers",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 2.45,
+        "empate": null,
+        "visitante": 1.571,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 2.45,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 1.571,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892807",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-28T00:30Z",
+    "estado": "proximo",
+    "detalle_estado": "11/27 - 7:30 PM EST",
+    "local": "New York Islanders",
+    "visitante": "Winnipeg Jets",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.8,
+        "empate": null,
+        "visitante": 2.05,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 1.8,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 2.05,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892808",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-28T01:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/27 - 8:00 PM EST",
+    "local": "Buffalo Sabres",
+    "visitante": "Pittsburgh Penguins",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.741,
+        "empate": null,
+        "visitante": 2.14,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 1.741,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 2.14,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892809",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-28T01:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/27 - 8:00 PM EST",
+    "local": "Edmonton Oilers",
+    "visitante": "Seattle Kraken",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.459,
+        "empate": null,
+        "visitante": 2.8,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 1.459,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 2.8,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892810",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-28T21:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/28 - 4:00 PM EST",
+    "local": "Vegas Golden Knights",
+    "visitante": "Montreal Canadiens",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.82,
+        "empate": null,
+        "visitante": 2.02,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 1.82,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 2.02,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892811",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-28T23:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/28 - 6:00 PM EST",
+    "local": "Florida Panthers",
+    "visitante": "Tampa Bay Lightning",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.87,
+        "empate": null,
+        "visitante": 1.952,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 1.87,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 1.952,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892812",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-29T00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/28 - 7:00 PM EST",
+    "local": "Detroit Red Wings",
+    "visitante": "Nashville Predators",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.893,
+        "empate": null,
+        "visitante": 1.926,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 1.893,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 1.926,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892813",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-29T00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/28 - 7:00 PM EST",
+    "local": "New Jersey Devils",
+    "visitante": "Winnipeg Jets",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.521,
+        "empate": null,
+        "visitante": 2.6,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 1.521,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 2.6,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892814",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-29T00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/28 - 7:00 PM EST",
+    "local": "New York Rangers",
+    "visitante": "Calgary Flames",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.541,
+        "empate": null,
+        "visitante": 2.54,
+        "totales": 5.5
+      }
+    ],
+    "mejor_cuota_local": 1.541,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 2.54,
+    "linea_totales": 5.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892815",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-29T00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/28 - 7:00 PM EST",
+    "local": "Pittsburgh Penguins",
+    "visitante": "Toronto Maple Leafs",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.82,
+        "empate": null,
+        "visitante": 2.02,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 1.82,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 2.02,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892816",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-29T00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/28 - 7:00 PM EST",
+    "local": "Carolina Hurricanes",
+    "visitante": "Ottawa Senators",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.42,
+        "empate": null,
+        "visitante": 2.95,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 1.42,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 2.95,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892817",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-29T00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/28 - 7:00 PM EST",
+    "local": "St. Louis Blues",
+    "visitante": "Washington Capitals",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.893,
+        "empate": null,
+        "visitante": 1.926,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 1.893,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 1.926,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892818",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-29T00:30Z",
+    "estado": "proximo",
+    "detalle_estado": "11/28 - 7:30 PM EST",
+    "local": "Philadelphia Flyers",
+    "visitante": "New York Islanders",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.98,
+        "empate": null,
+        "visitante": 1.847,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 1.98,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 1.847,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892819",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-29T01:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/28 - 8:00 PM EST",
+    "local": "Dallas Stars",
+    "visitante": "Utah Mammoth",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.617,
+        "empate": null,
+        "visitante": 2.36,
+        "totales": 5.5
+      }
+    ],
+    "mejor_cuota_local": 1.617,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 2.36,
+    "linea_totales": 5.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892820",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-29T02:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/28 - 9:00 PM EST",
+    "local": "Colorado Avalanche",
+    "visitante": "San Jose Sharks",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.36,
+        "empate": null,
+        "visitante": 3.25,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 1.36,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 3.25,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892821",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-29T02:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/28 - 9:00 PM EST",
+    "local": "Los Angeles Kings",
+    "visitante": "Anaheim Ducks",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 1.704,
+        "empate": null,
+        "visitante": 2.2,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 1.704,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 2.2,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892822",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-29T03:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/28 - 10:00 PM EST",
+    "local": "Seattle Kraken",
+    "visitante": "Edmonton Oilers",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [
+      {
+        "casa": "DraftKings",
+        "local": 2.42,
+        "empate": null,
+        "visitante": 1.588,
+        "totales": 6.5
+      }
+    ],
+    "mejor_cuota_local": 2.42,
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": 1.588,
+    "linea_totales": 6.5,
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892823",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-29T19:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/29 - 2:00 PM EST",
+    "local": "Chicago Blackhawks",
+    "visitante": "Minnesota Wild",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892824",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-29T22:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/29 - 5:00 PM EST",
+    "local": "Boston Bruins",
+    "visitante": "Vancouver Canucks",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892825",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-11-30T18:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/30 - 1:00 PM EST",
+    "local": "Nashville Predators",
+    "visitante": "Ottawa Senators",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892826",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-01T00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/30 - 7:00 PM EST",
+    "local": "New York Rangers",
+    "visitante": "Carolina Hurricanes",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892827",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-01T00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "11/30 - 7:00 PM EST",
+    "local": "Pittsburgh Penguins",
+    "visitante": "Columbus Blue Jackets",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892828",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-01T00:30Z",
+    "estado": "proximo",
+    "detalle_estado": "11/30 - 7:30 PM EST",
+    "local": "Toronto Maple Leafs",
+    "visitante": "Philadelphia Flyers",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892829",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-01T00:30Z",
+    "estado": "proximo",
+    "detalle_estado": "11/30 - 7:30 PM EST",
+    "local": "Winnipeg Jets",
+    "visitante": "Chicago Blackhawks",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892830",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-01T02:30Z",
+    "estado": "proximo",
+    "detalle_estado": "11/30 - 9:30 PM EST",
+    "local": "Utah Mammoth",
+    "visitante": "Montreal Canadiens",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:09:17Z"
+  },
+  {
+    "event_id": "401892831",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-02T00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/1 - 7:00 PM EST",
+    "local": "Detroit Red Wings",
+    "visitante": "Calgary Flames",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:09:18Z"
+  },
+  {
+    "event_id": "401892833",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-02T00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/1 - 7:00 PM EST",
+    "local": "New York Islanders",
+    "visitante": "Florida Panthers",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:09:18Z"
+  },
+  {
+    "event_id": "401892834",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-02T00:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/1 - 7:00 PM EST",
+    "local": "Washington Capitals",
+    "visitante": "Vancouver Canucks",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:09:18Z"
+  },
+  {
+    "event_id": "401892832",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-02T00:30Z",
+    "estado": "proximo",
+    "detalle_estado": "12/1 - 7:30 PM EST",
+    "local": "New Jersey Devils",
+    "visitante": "San Jose Sharks",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:09:18Z"
+  },
+  {
+    "event_id": "401892835",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-02T01:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/1 - 8:00 PM EST",
+    "local": "Boston Bruins",
+    "visitante": "Colorado Avalanche",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:09:18Z"
+  },
+  {
+    "event_id": "401892836",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-02T01:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/1 - 8:00 PM EST",
+    "local": "Edmonton Oilers",
+    "visitante": "Buffalo Sabres",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:09:18Z"
+  },
+  {
+    "event_id": "401892837",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-02T02:40Z",
+    "estado": "proximo",
+    "detalle_estado": "12/1 - 9:40 PM EST",
+    "local": "Seattle Kraken",
+    "visitante": "Dallas Stars",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:09:18Z"
+  },
+  {
+    "event_id": "401892838",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-02T03:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/1 - 10:00 PM EST",
+    "local": "Anaheim Ducks",
+    "visitante": "Minnesota Wild",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:09:18Z"
+  },
+  {
+    "event_id": "401892839",
+    "deporte": "hockey",
+    "liga": "NHL",
+    "fecha_utc": "2026-12-02T03:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/1 - 10:00 PM EST",
+    "local": "Los Angeles Kings",
+    "visitante": "Vegas Golden Knights",
+    "marcador_local": "0",
+    "marcador_visitante": "0",
+    "cuotas_casas": [],
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
+    "linea_totales": "",
+    "actualizado_utc": "2026-11-27T18:09:18Z"
+  }
+]
