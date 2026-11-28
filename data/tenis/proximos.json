@@ -933,7 +933,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-11-28T15:45:35Z"
+    "actualizado_utc": "2026-11-28T18:44:37Z"
   },
   {
     "event_id": "176451",
@@ -969,7 +969,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-11-28T15:45:35Z"
+    "actualizado_utc": "2026-11-28T18:44:37Z"
   },
   {
     "event_id": "176136",
@@ -1005,7 +1005,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-11-28T15:45:36Z"
+    "actualizado_utc": "2026-11-28T18:44:38Z"
   },
   {
     "event_id": "espn_181570",
@@ -1023,7 +1023,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-11-28T15:45:36Z"
+    "actualizado_utc": "2026-11-28T18:44:39Z"
   },
   {
     "event_id": "181581",
@@ -1077,7 +1077,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-11-28T15:45:36Z"
+    "actualizado_utc": "2026-11-28T18:44:39Z"
   },
   {
     "event_id": "185837",
@@ -1113,7 +1113,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-11-28T15:45:37Z"
+    "actualizado_utc": "2026-11-28T18:44:41Z"
   },
   {
     "event_id": "186829",
@@ -1242,42 +1242,6 @@
     "actualizado_utc": "2026-11-27T18:39:14Z"
   },
   {
-    "event_id": "espn_186841",
-    "deporte": "tenis",
-    "liga": "IEB+ Argentina Open",
-    "fecha_utc": "2026-11-28T15:00Z",
-    "estado": "proximo",
-    "detalle_estado": "11/28 - 10:00 AM EST",
-    "local": "Guiomar Maristany Zuleta De Reales",
-    "visitante": "Varvara Lepchenko",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-11-28T15:38:18Z"
-  },
-  {
-    "event_id": "espn_186842",
-    "deporte": "tenis",
-    "liga": "IEB+ Argentina Open",
-    "fecha_utc": "2026-11-28T17:00Z",
-    "estado": "proximo",
-    "detalle_estado": "11/28 - 12:00 PM EST",
-    "local": "Veronika Erjavec",
-    "visitante": "Julia Riera",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-11-28T15:38:19Z"
-  },
-  {
     "event_id": "186849",
     "deporte": "tenis",
     "liga": "WTA Tour - IEB+ Argentina Open",
@@ -1312,6 +1276,24 @@
     "mejor_cuota_visitante": null,
     "linea_totales": null,
     "actualizado_utc": "2026-11-28T15:38:20Z"
+  },
+  {
+    "event_id": "espn_186843",
+    "deporte": "tenis",
+    "liga": "IEB+ Argentina Open",
+    "fecha_utc": "2026-11-29T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "Veronika Erjavec",
+    "visitante": "Guiomar Maristany Zuleta De Reales",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-11-28T18:37:22Z"
   },
   {
     "event_id": "186854",
@@ -1365,7 +1347,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-11-28T15:38:36Z"
+    "actualizado_utc": "2026-11-28T18:37:36Z"
   },
   {
     "event_id": "espn_186890",
@@ -1383,7 +1365,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-11-28T15:39:15Z"
+    "actualizado_utc": "2026-11-28T18:38:08Z"
   },
   {
     "event_id": "186863",
@@ -1437,7 +1419,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-11-28T15:38:44Z"
+    "actualizado_utc": "2026-11-28T18:37:43Z"
   },
   {
     "event_id": "espn_186914",
@@ -1455,7 +1437,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-11-28T15:39:31Z"
+    "actualizado_utc": "2026-11-28T18:38:21Z"
   },
   {
     "event_id": "186885",
@@ -1491,7 +1473,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-11-28T15:38:54Z"
+    "actualizado_utc": "2026-11-28T18:37:51Z"
   },
   {
     "event_id": "186923",
@@ -1545,7 +1527,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-11-28T15:38:48Z"
+    "actualizado_utc": "2026-11-28T18:37:46Z"
   },
   {
     "event_id": "186886",
@@ -1599,7 +1581,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-11-28T15:38:56Z"
+    "actualizado_utc": "2026-11-28T18:37:53Z"
   },
   {
     "event_id": "espn_186918",
@@ -1617,7 +1599,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-11-28T15:39:26Z"
+    "actualizado_utc": "2026-11-28T18:38:17Z"
   },
   {
     "event_id": "186888",
@@ -1671,6 +1653,6 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-11-28T15:39:34Z"
+    "actualizado_utc": "2026-11-28T18:38:24Z"
   }
 ]
