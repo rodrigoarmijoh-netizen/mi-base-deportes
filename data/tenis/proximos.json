@@ -933,7 +933,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:54:00Z"
+    "actualizado_utc": "2026-12-02T22:48:06Z"
   },
   {
     "event_id": "176451",
@@ -969,7 +969,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:54:00Z"
+    "actualizado_utc": "2026-12-02T22:48:07Z"
   },
   {
     "event_id": "176136",
@@ -1005,7 +1005,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:54:01Z"
+    "actualizado_utc": "2026-12-02T22:48:07Z"
   },
   {
     "event_id": "espn_181570",
@@ -1023,7 +1023,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:54:02Z"
+    "actualizado_utc": "2026-12-02T22:48:08Z"
   },
   {
     "event_id": "181581",
@@ -1077,7 +1077,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:54:02Z"
+    "actualizado_utc": "2026-12-02T22:48:08Z"
   },
   {
     "event_id": "185837",
@@ -1113,7 +1113,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:54:03Z"
+    "actualizado_utc": "2026-12-02T22:48:09Z"
   },
   {
     "event_id": "186829",
@@ -1311,7 +1311,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:47:43Z"
+    "actualizado_utc": "2026-12-02T22:41:08Z"
   },
   {
     "event_id": "186863",
@@ -1365,7 +1365,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:47:30Z"
+    "actualizado_utc": "2026-12-02T22:40:52Z"
   },
   {
     "event_id": "186885",
@@ -1404,24 +1404,6 @@
     "actualizado_utc": "2026-12-02T11:09:07Z"
   },
   {
-    "event_id": "espn_186861",
-    "deporte": "tenis",
-    "liga": "Open Angers Loire Trélazé",
-    "fecha_utc": "2026-12-03T05:00Z",
-    "estado": "proximo",
-    "detalle_estado": "TBD",
-    "local": "TBD",
-    "visitante": "Weronika Falkowska",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-12-02T16:55:38Z"
-  },
-  {
     "event_id": "espn_186857",
     "deporte": "tenis",
     "liga": "Open Angers Loire Trélazé",
@@ -1437,25 +1419,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:47:34Z"
-  },
-  {
-    "event_id": "espn_186863",
-    "deporte": "tenis",
-    "liga": "Open Angers Loire Trélazé",
-    "fecha_utc": "2026-12-03T05:00Z",
-    "estado": "proximo",
-    "detalle_estado": "TBD",
-    "local": "TBD",
-    "visitante": "Clara Burel",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-12-02T16:55:39Z"
+    "actualizado_utc": "2026-12-02T22:40:57Z"
   },
   {
     "event_id": "espn_186874",
@@ -1473,7 +1437,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:47:32Z"
+    "actualizado_utc": "2026-12-02T22:40:54Z"
   },
   {
     "event_id": "espn_186913",
@@ -1491,7 +1455,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:47:44Z"
+    "actualizado_utc": "2026-12-02T22:41:09Z"
   },
   {
     "event_id": "espn_186910",
@@ -1509,7 +1473,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:47:44Z"
+    "actualizado_utc": "2026-12-02T22:41:10Z"
   },
   {
     "event_id": "espn_186908",
@@ -1527,7 +1491,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:47:45Z"
+    "actualizado_utc": "2026-12-02T22:41:11Z"
   },
   {
     "event_id": "espn_186909",
@@ -1545,7 +1509,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:47:46Z"
+    "actualizado_utc": "2026-12-02T22:41:12Z"
   },
   {
     "event_id": "espn_186861",
@@ -1563,7 +1527,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:47:31Z"
+    "actualizado_utc": "2026-12-02T22:40:53Z"
   },
   {
     "event_id": "espn_186863",
@@ -1581,7 +1545,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:47:33Z"
+    "actualizado_utc": "2026-12-02T22:40:55Z"
   },
   {
     "event_id": "186923",
@@ -1620,24 +1584,6 @@
     "actualizado_utc": "2026-11-27T18:39:15Z"
   },
   {
-    "event_id": "espn_186877",
-    "deporte": "tenis",
-    "liga": "Open Angers Loire Trélazé",
-    "fecha_utc": "2026-12-04T05:00Z",
-    "estado": "proximo",
-    "detalle_estado": "TBD",
-    "local": "TBD",
-    "visitante": "TBD",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:47:36Z"
-  },
-  {
     "event_id": "espn_186880",
     "deporte": "tenis",
     "liga": "Open Angers Loire Trélazé",
@@ -1653,7 +1599,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:47:35Z"
+    "actualizado_utc": "2026-12-02T22:40:58Z"
   },
   {
     "event_id": "espn_186879",
@@ -1671,7 +1617,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:47:36Z"
+    "actualizado_utc": "2026-12-02T22:40:59Z"
   },
   {
     "event_id": "espn_186877",
@@ -1689,7 +1635,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:47:37Z"
+    "actualizado_utc": "2026-12-02T22:41:01Z"
   },
   {
     "event_id": "espn_186901",
@@ -1707,7 +1653,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:47:47Z"
+    "actualizado_utc": "2026-12-02T22:41:13Z"
   },
   {
     "event_id": "espn_186916",
@@ -1725,7 +1671,25 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:47:49Z"
+    "actualizado_utc": "2026-12-02T22:41:15Z"
+  },
+  {
+    "event_id": "espn_186878",
+    "deporte": "tenis",
+    "liga": "Open Angers Loire Trélazé",
+    "fecha_utc": "2026-12-04T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-02T22:41:00Z"
   },
   {
     "event_id": "186886",
@@ -1779,7 +1743,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:47:41Z"
+    "actualizado_utc": "2026-12-02T22:41:06Z"
   },
   {
     "event_id": "espn_186918",
@@ -1797,7 +1761,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:47:51Z"
+    "actualizado_utc": "2026-12-02T22:41:19Z"
   },
   {
     "event_id": "186888",
@@ -1851,6 +1815,6 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-02T19:47:55Z"
+    "actualizado_utc": "2026-12-02T22:41:23Z"
   }
 ]
