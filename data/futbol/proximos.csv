@@ -91,79 +91,79 @@
 401879217,futbol,Premier League,2026-12-02T20:15Z,proximo,Scheduled,Newcastle United,Manchester United,0,0,"[{""casa"": ""DraftKings"", ""local"": 2.55, ""empate"": 3.8, ""visitante"": 2.5, ""totales"": 3.5}]",2.55,3.8,2.5,3.5,2026-11-27T18:37:58Z
 401882700,futbol,LaLiga España,2026-12-02T20:30Z,proximo,Scheduled,Barcelona,Atlético Madrid,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.377, ""empate"": 5.5, ""visitante"": 6.5, ""totales"": 3.5}]",1.377,5.5,6.5,3.5,2026-11-27T18:37:50Z
 401878749,futbol,Premier League,2026-12-03T20:00Z,proximo,Scheduled,Tottenham Hotspur,Fulham,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.87, ""empate"": 3.75, ""visitante"": 4.0, ""totales"": 2.5}]",1.87,3.75,4.0,2.5,2026-11-27T18:37:58Z
-oldb_83741,futbol,2. Bundesliga (Alemania),2026-12-04T17:30:00Z,proximo,Programado,DSC Arminia Bielefeld,Dynamo Dresden,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83742,futbol,2. Bundesliga (Alemania),2026-12-04T17:30:00Z,proximo,Programado,Energie Cottbus,VfL Osnabrück,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83255,futbol,Bundesliga (Alemania),2026-12-04T19:30:00Z,proximo,Programado,FC Bayern München,SC Paderborn 07,,,[],,,,,2026-12-02T04:57:38Z
+oldb_83741,futbol,2. Bundesliga (Alemania),2026-12-04T17:30:00Z,proximo,Programado,DSC Arminia Bielefeld,Dynamo Dresden,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83742,futbol,2. Bundesliga (Alemania),2026-12-04T17:30:00Z,proximo,Programado,Energie Cottbus,VfL Osnabrück,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83255,futbol,Bundesliga (Alemania),2026-12-04T19:30:00Z,proximo,Programado,FC Bayern München,SC Paderborn 07,,,[],,,,,2026-12-02T08:05:43Z
 401884718,futbol,Bundesliga,2026-12-04T19:30Z,proximo,Scheduled,Bayern Munich,SC Paderborn 07,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.056, ""empate"": 12.0, ""visitante"": 16.0, ""totales"": 4.5}]",1.056,12.0,16.0,4.5,2026-11-27T18:38:15Z
 401874984,futbol,Serie A Italia,2026-12-04T19:45Z,proximo,Scheduled,Bologna,AS Roma,0,0,"[{""casa"": ""DraftKings"", ""local"": 3.8, ""empate"": 3.65, ""visitante"": 1.8, ""totales"": 2.5}]",3.8,3.65,1.8,2.5,2026-11-27T18:38:06Z
 401876378,futbol,Ligue 1,2026-12-04T19:45Z,proximo,Scheduled,Toulouse,Paris Saint-Germain,0,0,"[{""casa"": ""DraftKings"", ""local"": 5.5, ""empate"": 4.9, ""visitante"": 1.476, ""totales"": 3.5}]",5.5,4.9,1.476,3.5,2026-11-27T18:38:23Z
 401882786,futbol,LaLiga España,2026-12-04T20:00Z,proximo,Scheduled,Alavés,Espanyol,0,0,"[{""casa"": ""DraftKings"", ""local"": 1.909, ""empate"": 3.45, ""visitante"": 4.1, ""totales"": 2.5}]",1.909,3.45,4.1,2.5,2026-11-27T18:37:50Z
-oldb_83733,futbol,2. Bundesliga (Alemania),2026-12-05T12:00:00Z,proximo,Programado,1. FC Kaiserslautern,SpVgg Greuther Fürth,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83735,futbol,2. Bundesliga (Alemania),2026-12-05T12:00:00Z,proximo,Programado,1. FC Nürnberg,VfL Bochum,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83738,futbol,2. Bundesliga (Alemania),2026-12-05T12:00:00Z,proximo,Programado,Karlsruher SC,Holstein Kiel,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83256,futbol,Bundesliga (Alemania),2026-12-05T14:30:00Z,proximo,Programado,RB Leipzig,1. FSV Mainz 05,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83257,futbol,Bundesliga (Alemania),2026-12-05T14:30:00Z,proximo,Programado,Bayer 04 Leverkusen,Borussia Mönchengladbach,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83258,futbol,Bundesliga (Alemania),2026-12-05T14:30:00Z,proximo,Programado,SC Freiburg,TSG Hoffenheim,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83260,futbol,Bundesliga (Alemania),2026-12-05T14:30:00Z,proximo,Programado,FC Augsburg,1. FC Köln,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83261,futbol,Bundesliga (Alemania),2026-12-05T14:30:00Z,proximo,Programado,1. FC Union Berlin,Hamburger SV,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83259,futbol,Bundesliga (Alemania),2026-12-05T17:30:00Z,proximo,Programado,Eintracht Frankfurt,SV Werder Bremen,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83731,futbol,2. Bundesliga (Alemania),2026-12-05T19:30:00Z,proximo,Programado,Hannover 96,Hertha BSC,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83726,futbol,2. Bundesliga (Alemania),2026-12-06T12:30:00Z,proximo,Programado,VfL Wolfsburg,1. FC Magdeburg,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83729,futbol,2. Bundesliga (Alemania),2026-12-06T12:30:00Z,proximo,Programado,FC St. Pauli,1. FC Heidenheim 1846,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83732,futbol,2. Bundesliga (Alemania),2026-12-06T12:30:00Z,proximo,Programado,SV Darmstadt 98,Eintracht Braunschweig,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83262,futbol,Bundesliga (Alemania),2026-12-06T14:30:00Z,proximo,Programado,FC Schalke 04,Borussia Dortmund,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83263,futbol,Bundesliga (Alemania),2026-12-06T16:30:00Z,proximo,Programado,SV 07 Elversberg,VfB Stuttgart,,,[],,,,,2026-12-02T04:57:38Z
-oldb_87478,futbol,UEFA Champions League,2026-12-08T17:45:00Z,proximo,Programado,Villarreal CF,Sabah,,,[],,,,,2026-12-02T04:57:38Z
-oldb_87479,futbol,UEFA Champions League,2026-12-08T17:45:00Z,proximo,Programado,Viking,Feyenoord Rotterdam,,,[],,,,,2026-12-02T04:57:38Z
-oldb_87480,futbol,UEFA Champions League,2026-12-08T20:00:00Z,proximo,Programado,FC Barcelona,Manchester City,,,[],,,,,2026-12-02T04:57:38Z
-oldb_87481,futbol,UEFA Champions League,2026-12-08T20:00:00Z,proximo,Programado,Aston Villa,Paris St. Germain,,,[],,,,,2026-12-02T04:57:38Z
-oldb_87482,futbol,UEFA Champions League,2026-12-08T20:00:00Z,proximo,Programado,FC Bayern München,Slavia Prag,,,[],,,,,2026-12-02T04:57:38Z
-oldb_87483,futbol,UEFA Champions League,2026-12-08T20:00:00Z,proximo,Programado,SSC Napoli,FC Brügge,,,[],,,,,2026-12-02T04:57:38Z
-oldb_87484,futbol,UEFA Champions League,2026-12-08T20:00:00Z,proximo,Programado,AS Rom,Sporting CP,,,[],,,,,2026-12-02T04:57:38Z
-oldb_87485,futbol,UEFA Champions League,2026-12-08T20:00:00Z,proximo,Programado,Manchester United FC,RB Leipzig,,,[],,,,,2026-12-02T04:57:38Z
-oldb_87486,futbol,UEFA Champions League,2026-12-08T20:00:00Z,proximo,Programado,AEK Athen,Galatasaray Istanbul,,,[],,,,,2026-12-02T04:57:38Z
-oldb_87487,futbol,UEFA Champions League,2026-12-09T17:45:00Z,proximo,Programado,Real Betis,Como 1907,,,[],,,,,2026-12-02T04:57:38Z
-oldb_87488,futbol,UEFA Champions League,2026-12-09T17:45:00Z,proximo,Programado,Slovan Bratislava,Shakhtar Donetsk,,,[],,,,,2026-12-02T04:57:38Z
-oldb_87489,futbol,UEFA Champions League,2026-12-09T20:00:00Z,proximo,Programado,FC Arsenal,Real Madrid,,,[],,,,,2026-12-02T04:57:38Z
-oldb_87490,futbol,UEFA Champions League,2026-12-09T20:00:00Z,proximo,Programado,Borussia Dortmund,Inter Mailand,,,[],,,,,2026-12-02T04:57:38Z
-oldb_87491,futbol,UEFA Champions League,2026-12-09T20:00:00Z,proximo,Programado,PSV Eindhoven,Atletico Madrid,,,[],,,,,2026-12-02T04:57:38Z
-oldb_87492,futbol,UEFA Champions League,2026-12-09T20:00:00Z,proximo,Programado,FC Liverpool,FC Porto,,,[],,,,,2026-12-02T04:57:38Z
-oldb_87493,futbol,UEFA Champions League,2026-12-09T20:00:00Z,proximo,Programado,RC Lens,FK Bodö/Glimt,,,[],,,,,2026-12-02T04:57:38Z
-oldb_87494,futbol,UEFA Champions League,2026-12-09T20:00:00Z,proximo,Programado,LASK,Fenerbahçe SK,,,[],,,,,2026-12-02T04:57:38Z
-oldb_87495,futbol,UEFA Champions League,2026-12-09T20:00:00Z,proximo,Programado,VfB Stuttgart,Lille OSC,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83747,futbol,2. Bundesliga (Alemania),2026-12-11T17:30:00Z,proximo,Programado,DSC Arminia Bielefeld,1. FC Kaiserslautern,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83748,futbol,2. Bundesliga (Alemania),2026-12-11T17:30:00Z,proximo,Programado,1. FC Magdeburg,1. FC Nürnberg,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83269,futbol,Bundesliga (Alemania),2026-12-11T19:30:00Z,proximo,Programado,Hamburger SV,FC Schalke 04,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83743,futbol,2. Bundesliga (Alemania),2026-12-12T12:00:00Z,proximo,Programado,Hertha BSC,SV Darmstadt 98,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83746,futbol,2. Bundesliga (Alemania),2026-12-12T12:00:00Z,proximo,Programado,Holstein Kiel,Hannover 96,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83749,futbol,2. Bundesliga (Alemania),2026-12-12T12:00:00Z,proximo,Programado,Eintracht Braunschweig,Karlsruher SC,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83264,futbol,Bundesliga (Alemania),2026-12-12T14:30:00Z,proximo,Programado,Borussia Dortmund,FC Augsburg,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83265,futbol,Bundesliga (Alemania),2026-12-12T14:30:00Z,proximo,Programado,VfB Stuttgart,1. FC Union Berlin,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83270,futbol,Bundesliga (Alemania),2026-12-12T14:30:00Z,proximo,Programado,1. FC Köln,RB Leipzig,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83272,futbol,Bundesliga (Alemania),2026-12-12T14:30:00Z,proximo,Programado,SC Paderborn 07,SV 07 Elversberg,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83268,futbol,Bundesliga (Alemania),2026-12-12T17:30:00Z,proximo,Programado,Borussia Mönchengladbach,Eintracht Frankfurt,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83745,futbol,2. Bundesliga (Alemania),2026-12-12T19:30:00Z,proximo,Programado,Dynamo Dresden,Energie Cottbus,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83744,futbol,2. Bundesliga (Alemania),2026-12-13T12:30:00Z,proximo,Programado,VfL Bochum,1. FC Heidenheim 1846,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83750,futbol,2. Bundesliga (Alemania),2026-12-13T12:30:00Z,proximo,Programado,SpVgg Greuther Fürth,VfL Wolfsburg,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83751,futbol,2. Bundesliga (Alemania),2026-12-13T12:30:00Z,proximo,Programado,VfL Osnabrück,FC St. Pauli,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83267,futbol,Bundesliga (Alemania),2026-12-13T14:30:00Z,proximo,Programado,1. FSV Mainz 05,SC Freiburg,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83266,futbol,Bundesliga (Alemania),2026-12-13T16:30:00Z,proximo,Programado,TSG Hoffenheim,FC Bayern München,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83271,futbol,Bundesliga (Alemania),2026-12-13T18:30:00Z,proximo,Programado,SV Werder Bremen,Bayer 04 Leverkusen,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83760,futbol,2. Bundesliga (Alemania),2026-12-18T17:30:00Z,proximo,Programado,1. FC Nürnberg,VfL Osnabrück,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83766,futbol,2. Bundesliga (Alemania),2026-12-18T17:30:00Z,proximo,Programado,Energie Cottbus,Holstein Kiel,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83273,futbol,Bundesliga (Alemania),2026-12-18T19:30:00Z,proximo,Programado,FC Bayern München,SV Werder Bremen,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83752,futbol,2. Bundesliga (Alemania),2026-12-19T12:00:00Z,proximo,Programado,VfL Wolfsburg,DSC Arminia Bielefeld,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83753,futbol,2. Bundesliga (Alemania),2026-12-19T12:00:00Z,proximo,Programado,FC St. Pauli,Hertha BSC,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83765,futbol,2. Bundesliga (Alemania),2026-12-19T12:00:00Z,proximo,Programado,Karlsruher SC,Dynamo Dresden,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83275,futbol,Bundesliga (Alemania),2026-12-19T14:30:00Z,proximo,Programado,Bayer 04 Leverkusen,Eintracht Frankfurt,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83277,futbol,Bundesliga (Alemania),2026-12-19T14:30:00Z,proximo,Programado,FC Augsburg,SC Paderborn 07,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83278,futbol,Bundesliga (Alemania),2026-12-19T14:30:00Z,proximo,Programado,1. FSV Mainz 05,1. FC Köln,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83281,futbol,Bundesliga (Alemania),2026-12-19T14:30:00Z,proximo,Programado,SV 07 Elversberg,Hamburger SV,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83274,futbol,Bundesliga (Alemania),2026-12-19T17:30:00Z,proximo,Programado,RB Leipzig,Borussia Dortmund,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83762,futbol,2. Bundesliga (Alemania),2026-12-19T19:30:00Z,proximo,Programado,VfL Bochum,1. FC Magdeburg,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83755,futbol,2. Bundesliga (Alemania),2026-12-20T12:30:00Z,proximo,Programado,1. FC Heidenheim 1846,Eintracht Braunschweig,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83756,futbol,2. Bundesliga (Alemania),2026-12-20T12:30:00Z,proximo,Programado,Hannover 96,1. FC Kaiserslautern,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83757,futbol,2. Bundesliga (Alemania),2026-12-20T12:30:00Z,proximo,Programado,SV Darmstadt 98,SpVgg Greuther Fürth,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83276,futbol,Bundesliga (Alemania),2026-12-20T14:30:00Z,proximo,Programado,SC Freiburg,VfB Stuttgart,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83279,futbol,Bundesliga (Alemania),2026-12-20T16:30:00Z,proximo,Programado,1. FC Union Berlin,TSG Hoffenheim,,,[],,,,,2026-12-02T04:57:38Z
-oldb_83280,futbol,Bundesliga (Alemania),2026-12-20T18:30:00Z,proximo,Programado,FC Schalke 04,Borussia Mönchengladbach,,,[],,,,,2026-12-02T04:57:38Z
+oldb_83733,futbol,2. Bundesliga (Alemania),2026-12-05T12:00:00Z,proximo,Programado,1. FC Kaiserslautern,SpVgg Greuther Fürth,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83735,futbol,2. Bundesliga (Alemania),2026-12-05T12:00:00Z,proximo,Programado,1. FC Nürnberg,VfL Bochum,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83738,futbol,2. Bundesliga (Alemania),2026-12-05T12:00:00Z,proximo,Programado,Karlsruher SC,Holstein Kiel,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83256,futbol,Bundesliga (Alemania),2026-12-05T14:30:00Z,proximo,Programado,RB Leipzig,1. FSV Mainz 05,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83257,futbol,Bundesliga (Alemania),2026-12-05T14:30:00Z,proximo,Programado,Bayer 04 Leverkusen,Borussia Mönchengladbach,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83258,futbol,Bundesliga (Alemania),2026-12-05T14:30:00Z,proximo,Programado,SC Freiburg,TSG Hoffenheim,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83260,futbol,Bundesliga (Alemania),2026-12-05T14:30:00Z,proximo,Programado,FC Augsburg,1. FC Köln,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83261,futbol,Bundesliga (Alemania),2026-12-05T14:30:00Z,proximo,Programado,1. FC Union Berlin,Hamburger SV,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83259,futbol,Bundesliga (Alemania),2026-12-05T17:30:00Z,proximo,Programado,Eintracht Frankfurt,SV Werder Bremen,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83731,futbol,2. Bundesliga (Alemania),2026-12-05T19:30:00Z,proximo,Programado,Hannover 96,Hertha BSC,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83726,futbol,2. Bundesliga (Alemania),2026-12-06T12:30:00Z,proximo,Programado,VfL Wolfsburg,1. FC Magdeburg,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83729,futbol,2. Bundesliga (Alemania),2026-12-06T12:30:00Z,proximo,Programado,FC St. Pauli,1. FC Heidenheim 1846,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83732,futbol,2. Bundesliga (Alemania),2026-12-06T12:30:00Z,proximo,Programado,SV Darmstadt 98,Eintracht Braunschweig,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83262,futbol,Bundesliga (Alemania),2026-12-06T14:30:00Z,proximo,Programado,FC Schalke 04,Borussia Dortmund,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83263,futbol,Bundesliga (Alemania),2026-12-06T16:30:00Z,proximo,Programado,SV 07 Elversberg,VfB Stuttgart,,,[],,,,,2026-12-02T08:05:43Z
+oldb_87478,futbol,UEFA Champions League,2026-12-08T17:45:00Z,proximo,Programado,Villarreal CF,Sabah,,,[],,,,,2026-12-02T08:05:43Z
+oldb_87479,futbol,UEFA Champions League,2026-12-08T17:45:00Z,proximo,Programado,Viking,Feyenoord Rotterdam,,,[],,,,,2026-12-02T08:05:43Z
+oldb_87480,futbol,UEFA Champions League,2026-12-08T20:00:00Z,proximo,Programado,FC Barcelona,Manchester City,,,[],,,,,2026-12-02T08:05:43Z
+oldb_87481,futbol,UEFA Champions League,2026-12-08T20:00:00Z,proximo,Programado,Aston Villa,Paris St. Germain,,,[],,,,,2026-12-02T08:05:43Z
+oldb_87482,futbol,UEFA Champions League,2026-12-08T20:00:00Z,proximo,Programado,FC Bayern München,Slavia Prag,,,[],,,,,2026-12-02T08:05:43Z
+oldb_87483,futbol,UEFA Champions League,2026-12-08T20:00:00Z,proximo,Programado,SSC Napoli,FC Brügge,,,[],,,,,2026-12-02T08:05:43Z
+oldb_87484,futbol,UEFA Champions League,2026-12-08T20:00:00Z,proximo,Programado,AS Rom,Sporting CP,,,[],,,,,2026-12-02T08:05:43Z
+oldb_87485,futbol,UEFA Champions League,2026-12-08T20:00:00Z,proximo,Programado,Manchester United FC,RB Leipzig,,,[],,,,,2026-12-02T08:05:43Z
+oldb_87486,futbol,UEFA Champions League,2026-12-08T20:00:00Z,proximo,Programado,AEK Athen,Galatasaray Istanbul,,,[],,,,,2026-12-02T08:05:43Z
+oldb_87487,futbol,UEFA Champions League,2026-12-09T17:45:00Z,proximo,Programado,Real Betis,Como 1907,,,[],,,,,2026-12-02T08:05:43Z
+oldb_87488,futbol,UEFA Champions League,2026-12-09T17:45:00Z,proximo,Programado,Slovan Bratislava,Shakhtar Donetsk,,,[],,,,,2026-12-02T08:05:43Z
+oldb_87489,futbol,UEFA Champions League,2026-12-09T20:00:00Z,proximo,Programado,FC Arsenal,Real Madrid,,,[],,,,,2026-12-02T08:05:43Z
+oldb_87490,futbol,UEFA Champions League,2026-12-09T20:00:00Z,proximo,Programado,Borussia Dortmund,Inter Mailand,,,[],,,,,2026-12-02T08:05:43Z
+oldb_87491,futbol,UEFA Champions League,2026-12-09T20:00:00Z,proximo,Programado,PSV Eindhoven,Atletico Madrid,,,[],,,,,2026-12-02T08:05:43Z
+oldb_87492,futbol,UEFA Champions League,2026-12-09T20:00:00Z,proximo,Programado,FC Liverpool,FC Porto,,,[],,,,,2026-12-02T08:05:43Z
+oldb_87493,futbol,UEFA Champions League,2026-12-09T20:00:00Z,proximo,Programado,RC Lens,FK Bodö/Glimt,,,[],,,,,2026-12-02T08:05:43Z
+oldb_87494,futbol,UEFA Champions League,2026-12-09T20:00:00Z,proximo,Programado,LASK,Fenerbahçe SK,,,[],,,,,2026-12-02T08:05:43Z
+oldb_87495,futbol,UEFA Champions League,2026-12-09T20:00:00Z,proximo,Programado,VfB Stuttgart,Lille OSC,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83747,futbol,2. Bundesliga (Alemania),2026-12-11T17:30:00Z,proximo,Programado,DSC Arminia Bielefeld,1. FC Kaiserslautern,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83748,futbol,2. Bundesliga (Alemania),2026-12-11T17:30:00Z,proximo,Programado,1. FC Magdeburg,1. FC Nürnberg,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83269,futbol,Bundesliga (Alemania),2026-12-11T19:30:00Z,proximo,Programado,Hamburger SV,FC Schalke 04,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83743,futbol,2. Bundesliga (Alemania),2026-12-12T12:00:00Z,proximo,Programado,Hertha BSC,SV Darmstadt 98,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83746,futbol,2. Bundesliga (Alemania),2026-12-12T12:00:00Z,proximo,Programado,Holstein Kiel,Hannover 96,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83749,futbol,2. Bundesliga (Alemania),2026-12-12T12:00:00Z,proximo,Programado,Eintracht Braunschweig,Karlsruher SC,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83264,futbol,Bundesliga (Alemania),2026-12-12T14:30:00Z,proximo,Programado,Borussia Dortmund,FC Augsburg,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83265,futbol,Bundesliga (Alemania),2026-12-12T14:30:00Z,proximo,Programado,VfB Stuttgart,1. FC Union Berlin,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83270,futbol,Bundesliga (Alemania),2026-12-12T14:30:00Z,proximo,Programado,1. FC Köln,RB Leipzig,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83272,futbol,Bundesliga (Alemania),2026-12-12T14:30:00Z,proximo,Programado,SC Paderborn 07,SV 07 Elversberg,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83268,futbol,Bundesliga (Alemania),2026-12-12T17:30:00Z,proximo,Programado,Borussia Mönchengladbach,Eintracht Frankfurt,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83745,futbol,2. Bundesliga (Alemania),2026-12-12T19:30:00Z,proximo,Programado,Dynamo Dresden,Energie Cottbus,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83744,futbol,2. Bundesliga (Alemania),2026-12-13T12:30:00Z,proximo,Programado,VfL Bochum,1. FC Heidenheim 1846,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83750,futbol,2. Bundesliga (Alemania),2026-12-13T12:30:00Z,proximo,Programado,SpVgg Greuther Fürth,VfL Wolfsburg,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83751,futbol,2. Bundesliga (Alemania),2026-12-13T12:30:00Z,proximo,Programado,VfL Osnabrück,FC St. Pauli,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83267,futbol,Bundesliga (Alemania),2026-12-13T14:30:00Z,proximo,Programado,1. FSV Mainz 05,SC Freiburg,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83266,futbol,Bundesliga (Alemania),2026-12-13T16:30:00Z,proximo,Programado,TSG Hoffenheim,FC Bayern München,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83271,futbol,Bundesliga (Alemania),2026-12-13T18:30:00Z,proximo,Programado,SV Werder Bremen,Bayer 04 Leverkusen,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83760,futbol,2. Bundesliga (Alemania),2026-12-18T17:30:00Z,proximo,Programado,1. FC Nürnberg,VfL Osnabrück,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83766,futbol,2. Bundesliga (Alemania),2026-12-18T17:30:00Z,proximo,Programado,Energie Cottbus,Holstein Kiel,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83273,futbol,Bundesliga (Alemania),2026-12-18T19:30:00Z,proximo,Programado,FC Bayern München,SV Werder Bremen,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83752,futbol,2. Bundesliga (Alemania),2026-12-19T12:00:00Z,proximo,Programado,VfL Wolfsburg,DSC Arminia Bielefeld,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83753,futbol,2. Bundesliga (Alemania),2026-12-19T12:00:00Z,proximo,Programado,FC St. Pauli,Hertha BSC,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83765,futbol,2. Bundesliga (Alemania),2026-12-19T12:00:00Z,proximo,Programado,Karlsruher SC,Dynamo Dresden,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83275,futbol,Bundesliga (Alemania),2026-12-19T14:30:00Z,proximo,Programado,Bayer 04 Leverkusen,Eintracht Frankfurt,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83277,futbol,Bundesliga (Alemania),2026-12-19T14:30:00Z,proximo,Programado,FC Augsburg,SC Paderborn 07,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83278,futbol,Bundesliga (Alemania),2026-12-19T14:30:00Z,proximo,Programado,1. FSV Mainz 05,1. FC Köln,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83281,futbol,Bundesliga (Alemania),2026-12-19T14:30:00Z,proximo,Programado,SV 07 Elversberg,Hamburger SV,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83274,futbol,Bundesliga (Alemania),2026-12-19T17:30:00Z,proximo,Programado,RB Leipzig,Borussia Dortmund,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83762,futbol,2. Bundesliga (Alemania),2026-12-19T19:30:00Z,proximo,Programado,VfL Bochum,1. FC Magdeburg,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83755,futbol,2. Bundesliga (Alemania),2026-12-20T12:30:00Z,proximo,Programado,1. FC Heidenheim 1846,Eintracht Braunschweig,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83756,futbol,2. Bundesliga (Alemania),2026-12-20T12:30:00Z,proximo,Programado,Hannover 96,1. FC Kaiserslautern,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83757,futbol,2. Bundesliga (Alemania),2026-12-20T12:30:00Z,proximo,Programado,SV Darmstadt 98,SpVgg Greuther Fürth,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83276,futbol,Bundesliga (Alemania),2026-12-20T14:30:00Z,proximo,Programado,SC Freiburg,VfB Stuttgart,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83279,futbol,Bundesliga (Alemania),2026-12-20T16:30:00Z,proximo,Programado,1. FC Union Berlin,TSG Hoffenheim,,,[],,,,,2026-12-02T08:05:43Z
+oldb_83280,futbol,Bundesliga (Alemania),2026-12-20T18:30:00Z,proximo,Programado,FC Schalke 04,Borussia Mönchengladbach,,,[],,,,,2026-12-02T08:05:43Z
