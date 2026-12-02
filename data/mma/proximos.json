@@ -141,7 +141,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-01T22:33:09Z"
+    "actualizado_utc": "2026-12-02T01:39:28Z"
   },
   {
     "event_id": "401936244",
@@ -268,5 +268,23 @@
     "mejor_cuota_visitante": null,
     "linea_totales": null,
     "actualizado_utc": "2026-11-27T18:39:21Z"
+  },
+  {
+    "event_id": "espn_600061401",
+    "deporte": "mma",
+    "liga": "UFC",
+    "fecha_utc": "2026-12-12T22:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/12 - 5:00 PM EST",
+    "local": "Chris Gutierrez",
+    "visitante": "Cody Haddon",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-02T01:39:28Z"
   }
 ]
