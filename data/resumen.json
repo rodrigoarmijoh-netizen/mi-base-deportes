@@ -1,13 +1,13 @@
 {
-  "actualizado_utc": "2026-12-03T11:23:42Z",
-  "total_partidos": 99037,
+  "actualizado_utc": "2026-12-03T14:01:50Z",
+  "total_partidos": 99048,
   "deportes": {
     "futbol": {
       "proximos": 168,
       "finalizados_por_anio": {
         "2024": 10025,
         "2025": 10005,
-        "2026": 9036
+        "2026": 9053
       },
       "total_ligas": 40,
       "ligas": [
@@ -68,11 +68,12 @@
       "finalizados_por_anio": {
         "2024": 21381,
         "2025": 21863,
-        "2026": 23993
+        "2026": 23987
       },
-      "total_ligas": 393,
+      "total_ligas": 394,
       "ligas": [
         "125 Jinan Open",
+        "125 Philippine Women's Open",
         "ABN Amro Open",
         "ASB Classic",
         "ATIK Antalya Open",
