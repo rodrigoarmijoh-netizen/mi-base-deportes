@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-03T08:18:13Z",
-  "total_partidos": 98994,
+  "actualizado_utc": "2026-12-03T11:23:42Z",
+  "total_partidos": 99037,
   "deportes": {
     "futbol": {
       "proximos": 168,
@@ -68,9 +68,9 @@
       "finalizados_por_anio": {
         "2024": 21381,
         "2025": 21863,
-        "2026": 23950
+        "2026": 23993
       },
-      "total_ligas": 392,
+      "total_ligas": 393,
       "ligas": [
         "125 Jinan Open",
         "ABN Amro Open",
@@ -216,6 +216,7 @@
         "Kinoshita Group Japan Open",
         "Kinoshita Group Japan Open Tennis Championships",
         "Korea Open",
+        "L&T Maha Open",
         "L&T Mumbai Open",
         "L'Open 35 de Saint Malo",
         "LP Open by IND",
