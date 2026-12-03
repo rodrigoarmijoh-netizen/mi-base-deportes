@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-03T14:01:50Z",
-  "total_partidos": 99048,
+  "actualizado_utc": "2026-12-03T17:02:31Z",
+  "total_partidos": 99011,
   "deportes": {
     "futbol": {
       "proximos": 168,
@@ -64,13 +64,13 @@
       "ligas": []
     },
     "tenis": {
-      "proximos": 101,
+      "proximos": 100,
       "finalizados_por_anio": {
         "2024": 21381,
         "2025": 21863,
-        "2026": 23987
+        "2026": 23951
       },
-      "total_ligas": 394,
+      "total_ligas": 393,
       "ligas": [
         "125 Jinan Open",
         "125 Philippine Women's Open",
@@ -266,7 +266,6 @@
         "Ostrava Open",
         "Palermo Ladies Open",
         "Parma Ladies Open presented by Iren",
-        "Philippine Women's Open",
         "Plava Laguna Croatia Open Umag",
         "Porsche Tennis Grand Prix",
         "Prudential Hong Kong Tennis Open",
