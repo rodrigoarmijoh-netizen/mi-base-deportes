@@ -141,7 +141,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-03T22:34:32Z"
+    "actualizado_utc": "2026-12-04T01:58:11Z"
   },
   {
     "event_id": "401936244",
@@ -286,5 +286,23 @@
     "mejor_cuota_visitante": null,
     "linea_totales": null,
     "actualizado_utc": "2026-12-03T22:34:32Z"
+  },
+  {
+    "event_id": "espn_600061401",
+    "deporte": "mma",
+    "liga": "UFC",
+    "fecha_utc": "2026-12-12T22:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/12 - 4:00 PM EST",
+    "local": "Roque Conceição",
+    "visitante": "Nilson Rojas",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-04T01:58:12Z"
   }
 ]
