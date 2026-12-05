@@ -126,24 +126,6 @@
     "actualizado_utc": "2026-11-27T18:39:21Z"
   },
   {
-    "event_id": "espn_600062700",
-    "deporte": "mma",
-    "liga": "UFC",
-    "fecha_utc": "2026-12-05T15:00Z",
-    "estado": "proximo",
-    "detalle_estado": "12/5 - 10:00 AM EST",
-    "local": "Robert Bryczek",
-    "visitante": "Anvarbek Daniyalbekov",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-12-05T12:50:02Z"
-  },
-  {
     "event_id": "401936244",
     "deporte": "mma",
     "liga": "UFC",
@@ -285,6 +267,6 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-05T12:50:02Z"
+    "actualizado_utc": "2026-12-05T15:39:01Z"
   }
 ]

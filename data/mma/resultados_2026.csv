@@ -1,5 +1,5 @@
 ﻿event_id,deporte,liga,fecha_utc,estado,detalle_estado,local,visitante,marcador_local,marcador_visitante,cuotas_casas,mejor_cuota_local,mejor_cuota_empate,mejor_cuota_visitante,linea_totales,actualizado_utc
-401848704,mma,UFC,2026-01-24T22:30Z,finalizado,Final,Adam Fugitt,Ty Miller,,,[],,,,,2026-12-05T12:56:58Z
+401848704,mma,UFC,2026-01-24T22:30Z,finalizado,Final,Adam Fugitt,Ty Miller,,,[],,,,,2026-12-05T15:46:26Z
 401838587,mma,UFC,2026-01-24T22:30Z,finalizado,Final,Josh Hokit,Denzel Freeman,,,[],,,,,2026-11-27T18:39:20Z
 401838586,mma,UFC,2026-01-25T00:00Z,finalizado,Final,Alex Perez,Charles Johnson,,,[],,,,,2026-11-27T18:39:20Z
 401838585,mma,UFC,2026-01-25T00:00Z,finalizado,Final,Nikita Krylov,Modestas Bukauskas,,,[],,,,,2026-11-27T18:39:20Z
@@ -10,7 +10,7 @@
 401836546,mma,UFC,2026-01-25T02:00Z,finalizado,Final,Derrick Lewis,Waldo Cortes Acosta,,,[],,,,,2026-11-27T18:39:20Z
 401836545,mma,UFC,2026-01-25T02:00Z,finalizado,Final,Song Yadong,Sean O'Malley,84,87,[],,,,,2026-11-27T18:39:20Z
 401836543,mma,UFC,2026-01-25T02:00Z,finalizado,Final,Justin Gaethje,Paddy Pimblett,146,139,[],,,,,2026-11-27T18:39:20Z
-401839015,mma,UFC,2026-01-31T22:00Z,finalizado,Final,Lawrence Lui,Sulangrangbo,86,85,[],,,,,2026-12-05T12:56:58Z
+401839015,mma,UFC,2026-01-31T22:00Z,finalizado,Final,Lawrence Lui,Sulangrangbo,86,85,[],,,,,2026-12-05T15:46:26Z
 401838934,mma,UFC,2026-01-31T22:00Z,finalizado,Final,Sebastian Szalay,Keiichiro Nakamura,,,[],,,,,2026-11-27T18:39:20Z
 401838933,mma,UFC,2026-01-31T22:00Z,finalizado,Final,Sangwook Kim,Dom Mar Fan,81,90,[],,,,,2026-11-27T18:39:20Z
 401838595,mma,UFC,2026-01-31T22:00Z,finalizado,Final,Yizha,Kaan Ofli,84,86,[],,,,,2026-11-27T18:39:20Z
@@ -23,7 +23,7 @@
 401838590,mma,UFC,2026-02-01T02:00Z,finalizado,Final,Rafael Fiziev,Mauricio Ruffy,,,[],,,,,2026-11-27T18:39:20Z
 401838589,mma,UFC,2026-02-01T02:00Z,finalizado,Final,Dan Hooker,Benoît Saint Denis,,,[],,,,,2026-11-27T18:39:20Z
 401836550,mma,UFC,2026-02-01T02:00Z,finalizado,Final,Alexander Volkanovski,Diego Lopes,148,137,[],,,,,2026-11-27T18:39:20Z
-401845810,mma,UFC,2026-02-07T22:00Z,finalizado,Final,Priscila Cachoeira,Klaudia Syguła,82,89,[],,,,,2026-12-05T12:56:58Z
+401845810,mma,UFC,2026-02-07T22:00Z,finalizado,Final,Priscila Cachoeira,Klaudia Syguła,82,89,[],,,,,2026-12-05T15:46:26Z
 401851842,mma,UFC,2026-02-07T22:00Z,finalizado,Final,Muin Gafurov,Jakub Wikłacz,,,[],,,,,2026-11-27T18:39:20Z
 401838299,mma,UFC,2026-02-07T22:00Z,finalizado,Final,Wang Cong,Eduarda Moura,88,83,[],,,,,2026-11-27T18:39:20Z
 401859845,mma,UFC,2026-02-07T22:00Z,finalizado,Final,Javid Basharat,Gianni Vazquez,87,84,[],,,,,2026-11-27T18:39:20Z
@@ -36,7 +36,7 @@
 401858858,mma,UFC,2026-02-08T01:00Z,finalizado,Final,Rizvan Kuniev,Jailton Almeida,89,82,[],,,,,2026-11-27T18:39:20Z
 401840098,mma,UFC,2026-02-08T01:00Z,finalizado,Final,Kyoji Horiguchi,Amir Albazi,89,82,[],,,,,2026-11-27T18:39:20Z
 401838298,mma,UFC,2026-02-08T01:00Z,finalizado,Final,Mario Bautista,Vinicius Oliveira,,,[],,,,,2026-11-27T18:39:20Z
-401848753,mma,UFC,2026-02-21T22:00Z,finalizado,Final,Juliana Miller,Carli Judice,83,88,[],,,,,2026-12-05T12:56:58Z
+401848753,mma,UFC,2026-02-21T22:00Z,finalizado,Final,Juliana Miller,Carli Judice,83,88,[],,,,,2026-12-05T15:46:27Z
 401838303,mma,UFC,2026-02-21T22:00Z,finalizado,Final,Jordan Leavitt,Yadier del Valle,87,84,[],,,,,2026-11-27T18:39:20Z
 401861554,mma,UFC,2026-02-21T22:00Z,finalizado,Final,Phil Rowe,Jean-Paul Lebosnoyani,85,86,[],,,,,2026-11-27T18:39:20Z
 401861555,mma,UFC,2026-02-21T22:00Z,finalizado,Final,Ramiz Brahimaj,Punahele Soriano,84,87,[],,,,,2026-11-27T18:39:20Z
@@ -50,7 +50,7 @@
 401848747,mma,UFC,2026-02-22T01:00Z,finalizado,Final,Dan Ige,Melquizael Costa,,,[],,,,,2026-11-27T18:39:20Z
 401860854,mma,UFC,2026-02-22T01:00Z,finalizado,Final,Geoff Neal,Uroš Medić,,,[],,,,,2026-11-27T18:39:20Z
 401838301,mma,UFC,2026-02-22T01:00Z,finalizado,Final,Sean Strickland,Anthony Hernandez,,,[],,,,,2026-11-27T18:39:20Z
-401847043,mma,UFC,2026-02-28T22:00Z,finalizado,Final,Wes Schultz,Damian Pinas,,,[],,,,,2026-12-05T12:56:58Z
+401847043,mma,UFC,2026-02-28T22:00Z,finalizado,Final,Wes Schultz,Damian Pinas,,,[],,,,,2026-12-05T15:46:27Z
 401859459,mma,UFC,2026-02-28T22:00Z,finalizado,Final,Francis Marshall,Erik Silva,,,[],,,,,2026-11-27T18:39:20Z
 401862682,mma,UFC,2026-02-28T22:00Z,finalizado,Final,Ernesta Kareckaite,Regina Tarin,82,89,[],,,,,2026-11-27T18:39:20Z
 401859981,mma,UFC,2026-02-28T22:00Z,finalizado,Final,Douglas Silva de Andrade,Javier Reyes,,,[],,,,,2026-11-27T18:39:20Z
@@ -63,7 +63,7 @@
 401851844,mma,UFC,2026-03-01T01:00Z,finalizado,Final,King Green,Daniel Zellhuber,,,[],,,,,2026-11-27T18:39:20Z
 401851843,mma,UFC,2026-03-01T01:00Z,finalizado,Final,Marlon Vera,David Martinez,84,87,[],,,,,2026-11-27T18:39:20Z
 401859833,mma,UFC,2026-03-01T01:00Z,finalizado,Final,Brandon Moreno,Lone'er Kavanagh,140,145,[],,,,,2026-11-27T18:39:20Z
-401848746,mma,UFC,2026-03-07T22:30Z,finalizado,Final,Rodolfo Bellato,Luke Fernandez,,,[],,,,,2026-12-05T12:56:58Z
+401848746,mma,UFC,2026-03-07T22:30Z,finalizado,Final,Rodolfo Bellato,Luke Fernandez,,,[],,,,,2026-12-05T15:46:27Z
 401863491,mma,UFC,2026-03-07T22:30Z,finalizado,Final,Diyar Nurgozhay,Rafael Tobias,88,83,[],,,,,2026-11-27T18:39:20Z
 401838266,mma,UFC,2026-03-07T22:30Z,finalizado,Final,Sumudaerji,Jesus Aguilar,90,81,[],,,,,2026-11-27T18:39:20Z
 401852687,mma,UFC,2026-03-08T00:00Z,finalizado,Final,Cody Durden,Nyamjargal Tumendemberel,82,89,[],,,,,2026-11-27T18:39:20Z
@@ -75,7 +75,7 @@
 401852635,mma,UFC,2026-03-08T02:00Z,finalizado,Final,Rob Font,Raul Rosas Jr.,81,90,[],,,,,2026-11-27T18:39:20Z
 401843257,mma,UFC,2026-03-08T02:00Z,finalizado,Final,Reinier de Ridder,Caio Borralho,81,90,[],,,,,2026-11-27T18:39:20Z
 401838265,mma,UFC,2026-03-08T02:00Z,finalizado,Final,Charles Oliveira,Max Holloway,150,135,[],,,,,2026-11-27T18:39:20Z
-401859218,mma,UFC,2026-03-14T21:00Z,finalizado,Final,Sam Hughes,Piera Rodriguez,81,90,[],,,,,2026-12-05T12:56:58Z
+401859218,mma,UFC,2026-03-14T21:00Z,finalizado,Final,Sam Hughes,Piera Rodriguez,81,90,[],,,,,2026-12-05T15:46:27Z
 401859846,mma,UFC,2026-03-14T21:00Z,finalizado,Final,Luan Lacerda,Hecher Sosa,82,89,[],,,,,2026-11-27T18:39:20Z
 401858983,mma,UFC,2026-03-14T21:00Z,finalizado,Final,Montse Rendon,Bia Mesquita,,,[],,,,,2026-11-27T18:39:20Z
 401863581,mma,UFC,2026-03-14T21:00Z,finalizado,Final,Brad Tavares,Eryk Anders,83,88,[],,,,,2026-11-27T18:39:20Z
@@ -89,7 +89,7 @@
 401862586,mma,UFC,2026-03-15T00:00Z,finalizado,Final,Andre Fili,Jose Miguel Delgado,85,86,[],,,,,2026-11-27T18:39:20Z
 401843260,mma,UFC,2026-03-15T00:00Z,finalizado,Final,Gillian Robertson,Amanda Lemos,87,84,[],,,,,2026-11-27T18:39:20Z
 401838355,mma,UFC,2026-03-15T00:00Z,finalizado,Final,Josh Emmett,Kevin Vallejos,,,[],,,,,2026-11-27T18:39:20Z
-401859204,mma,UFC,2026-03-21T17:00Z,finalizado,Final,Shanelle Dyer,Ravena Oliveira,,,[],,,,,2026-12-05T12:56:58Z
+401859204,mma,UFC,2026-03-21T17:00Z,finalizado,Final,Shanelle Dyer,Ravena Oliveira,,,[],,,,,2026-12-05T15:46:27Z
 401859203,mma,UFC,2026-03-21T17:00Z,finalizado,Final,Abdul-Kareem Al-Selwady,Shem Rock,90,81,[],,,,,2026-11-27T18:39:20Z
 401859200,mma,UFC,2026-03-21T17:00Z,finalizado,Final,Louie Sutherland,Brando Peričić,,,[],,,,,2026-11-27T18:39:20Z
 401859201,mma,UFC,2026-03-21T17:00Z,finalizado,Final,Antonio Trocoli,Mantas Kondratavičius,81,88,[],,,,,2026-11-27T18:39:20Z
@@ -102,7 +102,7 @@
 401859134,mma,UFC,2026-03-21T20:00Z,finalizado,Final,Michael Page,Sam Patterson,88,83,[],,,,,2026-11-27T18:39:20Z
 401838358,mma,UFC,2026-03-21T20:00Z,finalizado,Final,Luke Riley,Michael Aswell,90,81,[],,,,,2026-11-27T18:39:20Z
 401838357,mma,UFC,2026-03-21T20:00Z,finalizado,Final,Movsar Evloev,Lerone Murphy,143,139,[],,,,,2026-11-27T18:39:20Z
-401863938,mma,UFC,2026-03-28T21:00Z,finalizado,Final,Bruna Brasil,Alexia Thainara,81,90,[],,,,,2026-12-05T12:56:58Z
+401863938,mma,UFC,2026-03-28T21:00Z,finalizado,Final,Bruna Brasil,Alexia Thainara,81,90,[],,,,,2026-12-05T15:46:27Z
 401865595,mma,UFC,2026-03-28T21:00Z,finalizado,Final,Ricky Simon,Adrian Yañez,85,84,[],,,,,2026-11-27T18:39:20Z
 401860058,mma,UFC,2026-03-28T21:00Z,finalizado,Final,Bruno Lopes,Navajo Stirling,,,[],,,,,2026-11-27T18:39:20Z
 401838360,mma,UFC,2026-03-28T21:00Z,finalizado,Final,Casey O'Neill,Gabriella Fernandes,,,[],,,,,2026-11-27T18:39:20Z
@@ -115,7 +115,7 @@
 401855749,mma,UFC,2026-03-29T00:00Z,finalizado,Final,Michael Chiesa,Niko Price,,,[],,,,,2026-11-27T18:39:20Z
 401851845,mma,UFC,2026-03-29T00:00Z,finalizado,Final,Alexa Grasso,Maycee Barber,,,[],,,,,2026-11-27T18:39:20Z
 401838359,mma,UFC,2026-03-29T00:00Z,finalizado,Final,Israel Adesanya,Joe Pyfer,,,[],,,,,2026-11-27T18:39:20Z
-401867167,mma,UFC,2026-04-04T21:00Z,finalizado,Final,Kai Kamaka III,Dakota Hope,86,85,[],,,,,2026-12-05T12:56:58Z
+401867167,mma,UFC,2026-04-04T21:00Z,finalizado,Final,Kai Kamaka III,Dakota Hope,86,85,[],,,,,2026-12-05T15:46:27Z
 401862305,mma,UFC,2026-04-04T21:00Z,finalizado,Final,Melissa Gatto,Dione Barbosa,82,86,[],,,,,2026-11-27T18:39:20Z
 401864393,mma,UFC,2026-04-04T21:00Z,finalizado,Final,Tresean Gore,Azamat Bekoev,,,[],,,,,2026-11-27T18:39:20Z
 401862304,mma,UFC,2026-04-04T21:00Z,finalizado,Final,Hailey Cowan,Alice Pereira,,,[],,,,,2026-11-27T18:39:20Z
@@ -128,7 +128,7 @@
 401864369,mma,UFC,2026-04-05T00:00Z,finalizado,Final,Brendson Ribeiro,Abdul-Rakhman Yakhyaev,,,[],,,,,2026-11-27T18:39:20Z
 401862301,mma,UFC,2026-04-05T00:00Z,finalizado,Final,Virna Jandiroba,Tabatha Ricci,88,83,[],,,,,2026-11-27T18:39:20Z
 401861581,mma,UFC,2026-04-05T00:00Z,finalizado,Final,Renato Moicano,Chris Duncan,,,[],,,,,2026-11-27T18:39:20Z
-401867663,mma,UFC,2026-04-11T21:30Z,finalizado,Final,Charles Radtke,Francisco Prado,90,78,[],,,,,2026-12-05T12:56:58Z
+401867663,mma,UFC,2026-04-11T21:30Z,finalizado,Final,Charles Radtke,Francisco Prado,90,78,[],,,,,2026-12-05T15:46:27Z
 401863939,mma,UFC,2026-04-11T21:30Z,finalizado,Final,Kelvin Gastelum,Vicente Luque,,,[],,,,,2026-11-27T18:39:20Z
 401867662,mma,UFC,2026-04-11T21:30Z,finalizado,Final,Chris Padilla,MarQuel Mederos,85,83,[],,,,,2026-11-27T18:39:20Z
 401863172,mma,UFC,2026-04-11T23:00Z,finalizado,Final,Tatiana Suarez,Loopy Godínez,,,[],,,,,2026-11-27T18:39:20Z
@@ -140,7 +140,7 @@
 401862589,mma,UFC,2026-04-12T01:00Z,finalizado,Final,Curtis Blaydes,Josh Hokit,84,87,[],,,,,2026-11-27T18:39:20Z
 401862588,mma,UFC,2026-04-12T01:00Z,finalizado,Final,Paulo Costa,Azamat Murzakanov,,,[],,,,,2026-11-27T18:39:20Z
 401863171,mma,UFC,2026-04-12T01:00Z,finalizado,Final,Jiří Procházka,Carlos Ulberg,,,[],,,,,2026-11-27T18:39:20Z
-401867940,mma,UFC,2026-04-18T21:00Z,finalizado,Final,Jamie Siraj,John Yannis,,,[],,,,,2026-12-05T12:56:58Z
+401867940,mma,UFC,2026-04-18T21:00Z,finalizado,Final,Jamie Siraj,John Yannis,,,[],,,,,2026-12-05T15:46:27Z
 401867772,mma,UFC,2026-04-18T21:00Z,finalizado,Final,John Castaneda,Mark Vologdin,85,83,[],,,,,2026-11-27T18:39:20Z
 401864580,mma,UFC,2026-04-18T21:00Z,finalizado,Final,JJ Aldrich,Jamey-Lyn Horth,87,84,[],,,,,2026-11-27T18:39:20Z
 401862027,mma,UFC,2026-04-18T21:00Z,finalizado,Final,Daria Zhelezniakova,Melissa Croden,84,87,[],,,,,2026-11-27T18:39:20Z
@@ -152,7 +152,7 @@
 401867118,mma,UFC,2026-04-19T00:00Z,finalizado,Final,Mandel Nallo,Jai Herbert,,,[],,,,,2026-11-27T18:39:20Z
 401864359,mma,UFC,2026-04-19T00:00Z,finalizado,Final,Kyler Phillips,Charles Jourdain,84,87,[],,,,,2026-11-27T18:39:20Z
 401862026,mma,UFC,2026-04-19T00:00Z,finalizado,Final,Gilbert Burns,Mike Malott,,,[],,,,,2026-11-27T18:39:20Z
-401867120,mma,UFC,2026-04-25T21:00Z,finalizado,Final,Julia Polastri,Talita Alencar,84,87,[],,,,,2026-12-05T12:56:58Z
+401867120,mma,UFC,2026-04-25T21:00Z,finalizado,Final,Julia Polastri,Talita Alencar,84,87,[],,,,,2026-12-05T15:46:27Z
 401870030,mma,UFC,2026-04-25T21:00Z,finalizado,Final,Max Griffin,Victor Valenzuela,84,87,[],,,,,2026-11-27T18:39:20Z
 401870029,mma,UFC,2026-04-25T21:00Z,finalizado,Final,Lucas Brennan,Francis Marshall,81,90,[],,,,,2026-11-27T18:39:20Z
 401870028,mma,UFC,2026-04-25T21:00Z,finalizado,Final,Jafel Filho,Cody Durden,82,89,[],,,,,2026-11-27T18:39:20Z
@@ -165,7 +165,7 @@
 401867941,mma,UFC,2026-04-26T00:00Z,finalizado,Final,Alexander Hernandez,Rafa Garcia,83,88,[],,,,,2026-11-27T18:39:20Z
 401866200,mma,UFC,2026-04-26T00:00Z,finalizado,Final,Joselyne Edwards,Norma Dumont,88,83,[],,,,,2026-11-27T18:39:20Z
 401864569,mma,UFC,2026-04-26T00:00Z,finalizado,Final,Aljamain Sterling,Youssef Zalal,147,135,[],,,,,2026-11-27T18:39:20Z
-401867333,mma,UFC,2026-05-02T08:00Z,finalizado,Final,Dom Mar Fan,Kody Steele,,,[],,,,,2026-12-05T12:56:58Z
+401867333,mma,UFC,2026-05-02T08:00Z,finalizado,Final,Dom Mar Fan,Kody Steele,,,[],,,,,2026-12-05T15:46:27Z
 401867291,mma,UFC,2026-05-02T08:00Z,finalizado,Final,Themba Gorimbo,Jonathan Micallef,85,86,[],,,,,2026-11-27T18:39:20Z
 401867341,mma,UFC,2026-05-02T08:00Z,finalizado,Final,Wes Schultz,Ben Johnston,,,[],,,,,2026-11-27T18:39:20Z
 401867292,mma,UFC,2026-05-02T08:00Z,finalizado,Final,Vince Morales,Colby Thicknesse,84,87,[],,,,,2026-11-27T18:39:20Z
@@ -178,7 +178,7 @@
 401864919,mma,UFC,2026-05-02T11:00Z,finalizado,Final,Tim Elliott,Steve Erceg,84,87,[],,,,,2026-11-27T18:39:20Z
 401864360,mma,UFC,2026-05-02T11:00Z,finalizado,Final,Beneil Dariush,Quillan Salkilld,,,[],,,,,2026-11-27T18:39:20Z
 401863149,mma,UFC,2026-05-02T11:00Z,finalizado,Final,Carlos Prates,Jack Della Maddalena,,,[],,,,,2026-11-27T18:39:20Z
-401864917,mma,UFC,2026-05-09T21:00Z,finalizado,Final,Clayton Carpenter,Jose Ochoa,81,90,[],,,,,2026-12-05T12:56:58Z
+401864917,mma,UFC,2026-05-09T21:00Z,finalizado,Final,Clayton Carpenter,Jose Ochoa,81,90,[],,,,,2026-12-05T15:46:27Z
 401867335,mma,UFC,2026-05-09T21:00Z,finalizado,Final,Djorden Santos,Baisangur Susurkaev,,,[],,,,,2026-11-27T18:39:20Z
 401870071,mma,UFC,2026-05-09T21:00Z,finalizado,Final,Pat Sabatini,William Gomis,89,82,[],,,,,2026-11-27T18:39:20Z
 401867334,mma,UFC,2026-05-09T21:00Z,finalizado,Final,Roman Kopylov,Marco Tulio,87,84,[],,,,,2026-11-27T18:39:20Z
@@ -191,7 +191,7 @@
 401864354,mma,UFC,2026-05-10T01:00Z,finalizado,Final,Alexander Volkov,Waldo Cortes Acosta,88,83,[],,,,,2026-11-27T18:39:20Z
 401867610,mma,UFC,2026-05-10T01:00Z,finalizado,Final,Tatsuro Taira,Joshua Van,,,[],,,,,2026-11-27T18:39:20Z
 401864353,mma,UFC,2026-05-10T01:00Z,finalizado,Final,Sean Strickland,Khamzat Chimaev,143,142,[],,,,,2026-11-27T18:39:20Z
-401867336,mma,UFC,2026-05-16T21:00Z,finalizado,Final,Nicolle Caliari,Shauna Bannon,,,[],,,,,2026-12-05T12:56:58Z
+401867336,mma,UFC,2026-05-16T21:00Z,finalizado,Final,Nicolle Caliari,Shauna Bannon,,,[],,,,,2026-12-05T15:46:27Z
 401867340,mma,UFC,2026-05-16T21:00Z,finalizado,Final,Daniel Barez,Luis Gurule,81,90,[],,,,,2026-11-27T18:39:20Z
 401867338,mma,UFC,2026-05-16T21:00Z,finalizado,Final,Alice Ardelean,Polyana Viana,,,[],,,,,2026-11-27T18:39:20Z
 401869834,mma,UFC,2026-05-16T21:00Z,finalizado,Final,Cody Brundage,Andre Petroski,,,[],,,,,2026-11-27T18:39:20Z
@@ -204,7 +204,7 @@
 401869835,mma,UFC,2026-05-17T00:00Z,finalizado,Final,Malcolm Wellmaker,Juan Diaz,,,[],,,,,2026-11-27T18:39:20Z
 401867945,mma,UFC,2026-05-17T00:00Z,finalizado,Final,Dooho Choi,Daniel Santos,,,[],,,,,2026-11-27T18:39:20Z
 401864361,mma,UFC,2026-05-17T00:00Z,finalizado,Final,Arnold Allen,Melquizael Costa,149,136,[],,,,,2026-11-27T18:39:20Z
-401867169,mma,UFC,2026-05-30T08:00Z,finalizado,Final,Loma Lookboonmee,Jaqueline Amorim,,,[],,,,,2026-12-05T12:56:58Z
+401867169,mma,UFC,2026-05-30T08:00Z,finalizado,Final,Loma Lookboonmee,Jaqueline Amorim,,,[],,,,,2026-12-05T15:46:27Z
 401873935,mma,UFC,2026-05-30T08:00Z,finalizado,Final,Rodrigo Vera,Zhu Kangjie,,,[],,,,,2026-11-27T18:39:20Z
 401869331,mma,UFC,2026-05-30T08:00Z,finalizado,Final,Angela Hill,Jingnan Xiong,90,81,[],,,,,2026-11-27T18:39:20Z
 401873934,mma,UFC,2026-05-30T08:00Z,finalizado,Final,Rei Tsuruya,Luis Gurule,,,[],,,,,2026-11-27T18:39:20Z
@@ -217,7 +217,7 @@
 401864363,mma,UFC,2026-05-30T11:00Z,finalizado,Final,Sergei Pavlovich,Tallison Teixeira,,,[],,,,,2026-11-27T18:39:20Z
 401864362,mma,UFC,2026-05-30T11:00Z,finalizado,Final,Alonzo Menifield,Zhang Mingyang,,,[],,,,,2026-11-27T18:39:20Z
 401859897,mma,UFC,2026-05-30T11:00Z,finalizado,Final,Song Yadong,Deiveson Figueiredo,,,[],,,,,2026-11-27T18:39:20Z
-401870073,mma,UFC,2026-06-06T21:00Z,finalizado,Final,Ariane Carnelossi,Ketlen Souza,,,[],,,,,2026-12-05T12:56:58Z
+401870073,mma,UFC,2026-06-06T21:00Z,finalizado,Final,Ariane Carnelossi,Ketlen Souza,,,[],,,,,2026-12-05T15:46:27Z
 401864366,mma,UFC,2026-06-06T21:00Z,finalizado,Final,Yuneisy Duben,Jeisla Chaves,85,86,[],,,,,2026-11-27T18:39:20Z
 401870072,mma,UFC,2026-06-06T21:00Z,finalizado,Final,Joanderson Brito,Jordan Leavitt,,,[],,,,,2026-11-27T18:39:20Z
 401870074,mma,UFC,2026-06-06T21:00Z,finalizado,Final,Priscila Cachoeira,Chelsea Chandler,,,[],,,,,2026-11-27T18:39:20Z
@@ -229,14 +229,14 @@
 401870067,mma,UFC,2026-06-07T00:00Z,finalizado,Final,Farés Ziam,Tom Nolan,84,87,[],,,,,2026-11-27T18:39:20Z
 401870062,mma,UFC,2026-06-07T00:00Z,finalizado,Final,Brendan Allen,Edmen Shahbazyan,89,82,[],,,,,2026-11-27T18:39:20Z
 401864364,mma,UFC,2026-06-07T00:00Z,finalizado,Final,Belal Muhammad,Gabriel Bonfim,135,150,[],,,,,2026-11-27T18:39:20Z
-401863580,mma,UFC,2026-06-15T00:00Z,finalizado,Final,Steve Garcia,Diego Lopes,,,[],,,,,2026-12-05T12:56:58Z
+401863580,mma,UFC,2026-06-15T00:00Z,finalizado,Final,Steve Garcia,Diego Lopes,,,[],,,,,2026-12-05T15:46:27Z
 401863579,mma,UFC,2026-06-15T00:00Z,finalizado,Final,Kyle Daukaus,Bo Nickal,,,[],,,,,2026-11-27T18:39:20Z
 401863578,mma,UFC,2026-06-15T00:00Z,finalizado,Final,Michael Chandler,Mauricio Ruffy,,,[],,,,,2026-11-27T18:39:20Z
 401868926,mma,UFC,2026-06-15T00:00Z,finalizado,Final,Derrick Lewis,Josh Hokit,,,[],,,,,2026-11-27T18:39:20Z
 401863577,mma,UFC,2026-06-15T00:00Z,finalizado,Final,Aiemann Zahabi,Sean O'Malley,,,[],,,,,2026-11-27T18:39:20Z
 401863576,mma,UFC,2026-06-15T00:00Z,finalizado,Final,Ciryl Gane,Alex Pereira,,,[],,,,,2026-11-27T18:39:20Z
 401863575,mma,UFC,2026-06-15T00:00Z,finalizado,Final,Justin Gaethje,Ilia Topuria,,,[],,,,,2026-11-27T18:39:20Z
-401877162,mma,UFC,2026-06-20T21:00Z,finalizado,Final,Otari Tanzilovi,Shane Collins,81,90,[],,,,,2026-12-05T12:56:58Z
+401877162,mma,UFC,2026-06-20T21:00Z,finalizado,Final,Otari Tanzilovi,Shane Collins,81,90,[],,,,,2026-12-05T15:46:27Z
 401873605,mma,UFC,2026-06-20T21:00Z,finalizado,Final,Karol Rosa,Luana Santos,81,90,[],,,,,2026-11-27T18:39:20Z
 401877161,mma,UFC,2026-06-20T21:00Z,finalizado,Final,Leon Shahbazyan,Levan Chokheli,,,[],,,,,2026-11-27T18:39:20Z
 401873608,mma,UFC,2026-06-20T21:00Z,finalizado,Final,Gaston Bolaños,Michael Aswell,87,84,[],,,,,2026-11-27T18:39:20Z
@@ -248,7 +248,7 @@
 401871321,mma,UFC,2026-06-21T00:00Z,finalizado,Final,Christian Rodriguez,Hyder Amil,,,[],,,,,2026-11-27T18:39:20Z
 401871323,mma,UFC,2026-06-21T00:00Z,finalizado,Final,Ion Cutelaba,Navajo Stirling,,,[],,,,,2026-11-27T18:39:20Z
 401871319,mma,UFC,2026-06-21T00:00Z,finalizado,Final,Kyoji Horiguchi,Manel Kape,,,[],,,,,2026-11-27T18:39:20Z
-401879449,mma,UFC,2026-06-27T13:00Z,finalizado,Final,Tahir Abdullayev,Jefferson Nascimento,,,[],,,,,2026-12-05T12:56:58Z
+401879449,mma,UFC,2026-06-27T13:00Z,finalizado,Final,Tahir Abdullayev,Jefferson Nascimento,,,[],,,,,2026-12-05T15:46:27Z
 401872623,mma,UFC,2026-06-27T13:00Z,finalizado,Final,Jean Matsumoto,Bekzat Almakhan,87,84,[],,,,,2026-11-27T18:39:20Z
 401879380,mma,UFC,2026-06-27T13:00Z,finalizado,Final,Theodor Berggren,Daniil Donchenko,,,[],,,,,2026-11-27T18:39:20Z
 401874319,mma,UFC,2026-06-27T13:00Z,finalizado,Final,Javier Reyes,Kaan Ofli,,,[],,,,,2026-11-27T18:39:20Z
@@ -261,7 +261,7 @@
 401872674,mma,UFC,2026-06-27T16:00Z,finalizado,Final,Nazim Sadykhov,Matheus Camilo,,,[],,,,,2026-11-27T18:39:20Z
 401871791,mma,UFC,2026-06-27T16:00Z,finalizado,Final,Michel Pereira,Shara Magomedov,84,87,[],,,,,2026-11-27T18:39:20Z
 401870065,mma,UFC,2026-06-27T16:00Z,finalizado,Final,Rafael Fiziev,Manuel Torres,,,[],,,,,2026-11-27T18:39:20Z
-401883599,mma,UFC,2026-07-11T21:00Z,finalizado,Final,Cody Durden,Alessandro Costa,,,[],,,,,2026-12-05T12:56:58Z
+401883599,mma,UFC,2026-07-11T21:00Z,finalizado,Final,Cody Durden,Alessandro Costa,,,[],,,,,2026-12-05T15:46:28Z
 401874061,mma,UFC,2026-07-11T21:00Z,finalizado,Final,Zach Reese,Ryan Gandra,,,[],,,,,2026-11-27T18:39:20Z
 401886658,mma,UFC,2026-07-11T21:00Z,finalizado,Final,Farid Basharat,John Garza,89,82,[],,,,,2026-11-27T18:39:20Z
 401873379,mma,UFC,2026-07-11T21:00Z,finalizado,Final,Cesar Almeida,Damian Pinas,,,[],,,,,2026-11-27T18:39:20Z
@@ -275,7 +275,7 @@
 401873375,mma,UFC,2026-07-12T01:00Z,finalizado,Final,Cory Sandhagen,Mario Bautista,84,87,[],,,,,2026-11-27T18:39:20Z
 401873374,mma,UFC,2026-07-12T01:00Z,finalizado,Final,Paddy Pimblett,Benoît Saint Denis,,,[],,,,,2026-11-27T18:39:20Z
 401867788,mma,UFC,2026-07-12T01:00Z,finalizado,Final,Max Holloway,Conor McGregor,,,[],,,,,2026-11-27T18:39:20Z
-401889642,mma,UFC,2026-07-18T21:00Z,finalizado,Final,Dione Barbosa,Anna Melisano,,,[],,,,,2026-12-05T12:56:58Z
+401889642,mma,UFC,2026-07-18T21:00Z,finalizado,Final,Dione Barbosa,Anna Melisano,,,[],,,,,2026-12-05T15:46:28Z
 401889641,mma,UFC,2026-07-18T21:00Z,finalizado,Final,Alvin Hines,RJ Harris,,,[],,,,,2026-11-27T18:39:20Z
 401879057,mma,UFC,2026-07-18T21:00Z,finalizado,Final,Alden Coria,Stewart Nicoll,89,82,[],,,,,2026-11-27T18:39:20Z
 401892260,mma,UFC,2026-07-18T21:00Z,finalizado,Final,Damien Anderson,Ezra Elliott,83,88,[],,,,,2026-11-27T18:39:20Z
@@ -287,7 +287,7 @@
 401874064,mma,UFC,2026-07-19T00:00Z,finalizado,Final,Chase Hooper,Mitch Ramirez,,,[],,,,,2026-11-27T18:39:20Z
 401874062,mma,UFC,2026-07-19T00:00Z,finalizado,Final,Jared Cannonier,Christian Leroy Duncan,82,89,[],,,,,2026-11-27T18:39:20Z
 401872218,mma,UFC,2026-07-19T00:00Z,finalizado,Final,Kamaru Usman,Dricus Du Plessis,137,148,[],,,,,2026-11-27T18:39:20Z
-401898030,mma,UFC,2026-07-25T13:00Z,finalizado,Final,Cody Gibson,Abdul Hussein,,,[],,,,,2026-12-05T12:56:58Z
+401898030,mma,UFC,2026-07-25T13:00Z,finalizado,Final,Cody Gibson,Abdul Hussein,,,[],,,,,2026-12-05T15:46:28Z
 401886737,mma,UFC,2026-07-25T13:00Z,finalizado,Final,Mike Davis,Nurullo Aliev,81,90,[],,,,,2026-11-27T18:39:20Z
 401874314,mma,UFC,2026-07-25T13:00Z,finalizado,Final,Brendson Ribeiro,Magomed Tuchalov,84,87,[],,,,,2026-11-27T18:39:20Z
 401874317,mma,UFC,2026-07-25T13:00Z,finalizado,Final,Ismael Bonfim,Axel Sola,,,[],,,,,2026-11-27T18:39:20Z
@@ -299,7 +299,7 @@
 401886732,mma,UFC,2026-07-25T16:00Z,finalizado,Final,Magomed Zaynukov,Damian Rzepecki,90,81,[],,,,,2026-11-27T18:39:20Z
 401874315,mma,UFC,2026-07-25T16:00Z,finalizado,Final,Ramazan Temirov,Steve Erceg,,,[],,,,,2026-11-27T18:39:20Z
 401892276,mma,UFC,2026-07-25T16:00Z,finalizado,Final,Magomed Ankalaev,Bogdan Guskov,,,[],,,,,2026-11-27T18:39:20Z
-401902577,mma,UFC,2026-08-01T14:00Z,finalizado,Final,Stephanie Luciano,Marina Spasić,,,[],,,,,2026-12-05T12:56:58Z
+401902577,mma,UFC,2026-08-01T14:00Z,finalizado,Final,Stephanie Luciano,Marina Spasić,,,[],,,,,2026-12-05T15:46:28Z
 401902576,mma,UFC,2026-08-01T14:00Z,finalizado,Final,Alexander Poppeck,Jovan Leka,,,[],,,,,2026-11-27T18:39:21Z
 401881924,mma,UFC,2026-08-01T14:00Z,finalizado,Final,Hailey Cowan,Nina Milošević,,,[],,,,,2026-11-27T18:39:21Z
 401891535,mma,UFC,2026-08-01T14:00Z,finalizado,Final,Kyle Prepolec,Mateusz Rębecki,,,[],,,,,2026-11-27T18:39:21Z
@@ -313,7 +313,7 @@
 401873865,mma,UFC,2026-08-01T17:00Z,finalizado,Final,Marcin Tybura,Aleksandar Rakic,81,90,[],,,,,2026-11-27T18:39:21Z
 401892191,mma,UFC,2026-08-01T17:00Z,finalizado,Final,Jan Blachowicz,Navajo Stirling,,,[],,,,,2026-11-27T18:39:21Z
 401870843,mma,UFC,2026-08-01T17:00Z,finalizado,Final,Daniel Rodriguez,Uroš Medić,,,[],,,,,2026-11-27T18:39:21Z
-401905693,mma,UFC,2026-08-08T21:00Z,finalizado,Final,Gigi Canuto,Carol Foro,84,87,[],,,,,2026-12-05T12:56:58Z
+401905693,mma,UFC,2026-08-08T21:00Z,finalizado,Final,Gigi Canuto,Carol Foro,84,87,[],,,,,2026-12-05T15:46:28Z
 401902680,mma,UFC,2026-08-08T21:00Z,finalizado,Final,Juliana Miller,Ravena Oliveira,,,[],,,,,2026-11-27T18:39:21Z
 401906585,mma,UFC,2026-08-08T21:00Z,finalizado,Final,Miles Johns,Gianni Vazquez,,,[],,,,,2026-11-27T18:39:21Z
 401903508,mma,UFC,2026-08-08T21:00Z,finalizado,Final,Manoel Sousa,Richie Miranda,87,84,[],,,,,2026-11-27T18:39:21Z
@@ -325,12 +325,12 @@
 401902723,mma,UFC,2026-08-09T00:00Z,finalizado,Final,Darren Elkins,Yadier del Valle,,,[],,,,,2026-11-27T18:39:21Z
 401897977,mma,UFC,2026-08-09T00:00Z,finalizado,Final,Diego Ferreira,Billy Quarantillo,90,81,[],,,,,2026-11-27T18:39:21Z
 401886039,mma,UFC,2026-08-09T00:00Z,finalizado,Final,Mateusz Gamrot,Quillan Salkilld,,,[],,,,,2026-11-27T18:39:21Z
-401903470,mma,UFC,2026-08-11T23:00Z,finalizado,Final,Joe Kropschot,Jon Kunneman,89,82,[],,,,,2026-12-05T12:56:58Z
+401903470,mma,UFC,2026-08-11T23:00Z,finalizado,Final,Joe Kropschot,Jon Kunneman,89,82,[],,,,,2026-12-05T15:46:28Z
 401903469,mma,UFC,2026-08-11T23:00Z,finalizado,Final,Tom Pagliarulo,Ananias Mulumba,,,[],,,,,2026-11-27T18:39:21Z
 401903468,mma,UFC,2026-08-11T23:00Z,finalizado,Final,Bilal Hasan,Mridul Saikia,,,[],,,,,2026-11-27T18:39:21Z
 401903467,mma,UFC,2026-08-11T23:00Z,finalizado,Final,Abe Alsaghir,Fabrizio Escarrega,85,86,[],,,,,2026-11-27T18:39:21Z
 401891536,mma,UFC,2026-08-11T23:00Z,finalizado,Final,Anthony Wint,Matt Adams,,,[],,,,,2026-11-27T18:39:21Z
-401881926,mma,UFC,2026-08-15T21:30Z,finalizado,Final,Jeremiah Wells,Myktybek Orolbai,,,[],,,,,2026-12-05T12:56:58Z
+401881926,mma,UFC,2026-08-15T21:30Z,finalizado,Final,Jeremiah Wells,Myktybek Orolbai,,,[],,,,,2026-12-05T15:46:28Z
 401886763,mma,UFC,2026-08-15T21:30Z,finalizado,Final,Neil Magny,Ramiz Brahimaj,,,[],,,,,2026-11-27T18:39:21Z
 401905694,mma,UFC,2026-08-15T21:30Z,finalizado,Final,Lucas Fernando,Rafael Tobias,,,[],,,,,2026-11-27T18:39:21Z
 401869338,mma,UFC,2026-08-15T23:00Z,finalizado,Final,Vicente Luque,Tresean Gore,82,89,[],,,,,2026-11-27T18:39:21Z
@@ -342,12 +342,12 @@
 401886764,mma,UFC,2026-08-16T01:00Z,finalizado,Final,Jalin Turner,Kauê Fernandes,,,[],,,,,2026-11-27T18:39:21Z
 401878072,mma,UFC,2026-08-16T01:00Z,finalizado,Final,Mackenzie Dern,Gillian Robertson,146,139,[],,,,,2026-11-27T18:39:21Z
 401869336,mma,UFC,2026-08-16T01:00Z,finalizado,Final,Islam Makhachev,Ian Machado Garry,146,139,[],,,,,2026-11-27T18:39:21Z
-401903488,mma,UFC,2026-08-18T23:00Z,finalizado,Final,Roman Puga,Taner Trembley,87,84,[],,,,,2026-12-05T12:56:58Z
+401903488,mma,UFC,2026-08-18T23:00Z,finalizado,Final,Roman Puga,Taner Trembley,87,84,[],,,,,2026-12-05T15:46:28Z
 401903489,mma,UFC,2026-08-18T23:00Z,finalizado,Final,Alik Lorenz,Mahamed Aly,,,[],,,,,2026-11-27T18:39:21Z
 401903490,mma,UFC,2026-08-18T23:00Z,finalizado,Final,Logan Paxton,Cristian Pérez,,,[],,,,,2026-11-27T18:39:21Z
 401903492,mma,UFC,2026-08-18T23:00Z,finalizado,Final,Trent Miller,Douglas Rodrigues,,,[],,,,,2026-11-27T18:39:21Z
 401903502,mma,UFC,2026-08-18T23:00Z,finalizado,Final,Kaik Brito,Namo Fazil,,,[],,,,,2026-11-27T18:39:21Z
-401887543,mma,UFC,2026-08-22T21:00Z,finalizado,Final,Elise Reed,Shanelle Dyer,,,[],,,,,2026-12-05T12:56:59Z
+401887543,mma,UFC,2026-08-22T21:00Z,finalizado,Final,Elise Reed,Shanelle Dyer,,,[],,,,,2026-12-05T15:46:28Z
 401887542,mma,UFC,2026-08-22T21:00Z,finalizado,Final,Wes Schultz,Jackson McVey,,,[],,,,,2026-11-27T18:39:21Z
 401911626,mma,UFC,2026-08-22T21:00Z,finalizado,Final,Gauge Young,Stan Dorsainvil,84,87,[],,,,,2026-11-27T18:39:21Z
 401911628,mma,UFC,2026-08-22T21:00Z,finalizado,Final,Marcio Barbosa,Ryan Kuse,,,[],,,,,2026-11-27T18:39:21Z
@@ -360,12 +360,12 @@
 401887539,mma,UFC,2026-08-23T00:00Z,finalizado,Final,Roman Dolidze,Reinier de Ridder,,,[],,,,,2026-11-27T18:39:21Z
 401887540,mma,UFC,2026-08-23T00:00Z,finalizado,Final,Serghei Spivac,Vitor Petrino,81,90,[],,,,,2026-11-27T18:39:21Z
 401881939,mma,UFC,2026-08-23T00:00Z,finalizado,Final,Anthony Hernandez,Gregory Rodrigues,140,145,[],,,,,2026-11-27T18:39:21Z
-401907065,mma,UFC,2026-08-25T23:00Z,finalizado,Final,Carlos Petruzzella,Nick Galanti,,,[],,,,,2026-12-05T12:56:59Z
+401907065,mma,UFC,2026-08-25T23:00Z,finalizado,Final,Carlos Petruzzella,Nick Galanti,,,[],,,,,2026-12-05T15:46:28Z
 401907064,mma,UFC,2026-08-25T23:00Z,finalizado,Final,Ronald Humphrey,Alexis Miranda,,,[],,,,,2026-11-27T18:39:21Z
 401907063,mma,UFC,2026-08-25T23:00Z,finalizado,Final,Gary Balletto,Sean Clancy Jr.,,,[],,,,,2026-11-27T18:39:21Z
 401907018,mma,UFC,2026-08-25T23:00Z,finalizado,Final,Mario Piazzon,Guilherme Uriel,,,[],,,,,2026-11-27T18:39:21Z
 401891538,mma,UFC,2026-08-25T23:00Z,finalizado,Final,Bella Mir,Alex Apodaca,84,87,[],,,,,2026-11-27T18:39:21Z
-401913545,mma,UFC,2026-08-29T07:00Z,finalizado,Final,Ding Meng,Cam Nelson,84,87,[],,,,,2026-12-05T12:56:59Z
+401913545,mma,UFC,2026-08-29T07:00Z,finalizado,Final,Ding Meng,Cam Nelson,84,87,[],,,,,2026-12-05T15:46:28Z
 401905191,mma,UFC,2026-08-29T07:00Z,finalizado,Final,Jingnan Xiong,Julia Polastri,,,[],,,,,2026-11-27T18:39:21Z
 401913544,mma,UFC,2026-08-29T07:00Z,finalizado,Final,Lawrence Lui,Hector Santiago,,,[],,,,,2026-11-27T18:39:21Z
 401913543,mma,UFC,2026-08-29T07:00Z,finalizado,Final,Xiao Long,Francesco Nuzzi,,,[],,,,,2026-11-27T18:39:21Z
@@ -378,12 +378,12 @@
 401891333,mma,UFC,2026-08-29T10:00Z,finalizado,Final,Kai Asakura,Aoriqileng,,,[],,,,,2026-11-27T18:39:21Z
 401887535,mma,UFC,2026-08-29T10:00Z,finalizado,Final,Yan Xiaonan,Denise Gomes,,,[],,,,,2026-11-27T18:39:21Z
 401887532,mma,UFC,2026-08-29T10:00Z,finalizado,Final,Song Yadong,Umar Nurmagomedov,,,[],,,,,2026-11-27T18:39:21Z
-401911592,mma,UFC,2026-09-01T23:00Z,finalizado,Final,Adam Livingston,Hunter Smith,86,85,[],,,,,2026-12-05T12:56:59Z
+401911592,mma,UFC,2026-09-01T23:00Z,finalizado,Final,Adam Livingston,Hunter Smith,86,85,[],,,,,2026-12-05T15:46:28Z
 401911591,mma,UFC,2026-09-01T23:00Z,finalizado,Final,Gabriel Lorenço,Charlie Cleveland,,,[],,,,,2026-11-27T18:39:21Z
 401911590,mma,UFC,2026-09-01T23:00Z,finalizado,Final,Liam McCracken,Silvestre Sanchez,,,[],,,,,2026-11-27T18:39:21Z
 401911589,mma,UFC,2026-09-01T23:00Z,finalizado,Final,Brandon Holmes,Modestino Rodrigues,,,[],,,,,2026-11-27T18:39:21Z
 401891539,mma,UFC,2026-09-01T23:00Z,finalizado,Final,Patrick Rivera,Adam Darby,,,[],,,,,2026-11-27T18:39:21Z
-401913130,mma,UFC,2026-09-05T16:00Z,finalizado,Final,Sofia Montenegro,Delphine Benouaich,,,[],,,,,2026-12-05T12:56:59Z
+401913130,mma,UFC,2026-09-05T16:00Z,finalizado,Final,Sofia Montenegro,Delphine Benouaich,,,[],,,,,2026-12-05T15:46:28Z
 401902948,mma,UFC,2026-09-05T16:00Z,finalizado,Final,Luis Felipe Dias,Matthieu Letho Duclos,,,[],,,,,2026-11-27T18:39:21Z
 401911287,mma,UFC,2026-09-05T16:00Z,finalizado,Final,Nora Cornolle,Klaudia Syguła,90,81,[],,,,,2026-11-27T18:39:21Z
 401914474,mma,UFC,2026-09-05T16:00Z,finalizado,Final,Michael Aljarouj,Fabia Sintes,83,87,[],,,,,2026-11-27T18:39:21Z
@@ -397,12 +397,12 @@
 401898006,mma,UFC,2026-09-05T19:00Z,finalizado,Final,Michael Page,Nursulton Ruziboev,87,84,[],,,,,2026-11-27T18:39:21Z
 401911286,mma,UFC,2026-09-05T19:00Z,finalizado,Final,Farés Ziam,Axel Sola,,,[],,,,,2026-11-27T18:39:21Z
 401875226,mma,UFC,2026-09-05T19:00Z,finalizado,Final,Dan Hooker,Salahdine Parnasse,,,[],,,,,2026-11-27T18:39:21Z
-401916066,mma,UFC,2026-09-08T23:00Z,finalizado,Final,Colton Loud,Christian Natividad,,,[],,,,,2026-12-05T12:56:59Z
+401916066,mma,UFC,2026-09-08T23:00Z,finalizado,Final,Colton Loud,Christian Natividad,,,[],,,,,2026-12-05T15:46:28Z
 401916065,mma,UFC,2026-09-08T23:00Z,finalizado,Final,Kwon Won Il,Apollo Gomes,84,87,[],,,,,2026-11-27T18:39:21Z
 401916056,mma,UFC,2026-09-08T23:00Z,finalizado,Final,Christian Echols,Martin Kozák,,,[],,,,,2026-11-27T18:39:21Z
 401891540,mma,UFC,2026-09-08T23:00Z,finalizado,Final,Isaac Moreno,Reginaldo Junior,87,84,[],,,,,2026-11-27T18:39:21Z
 401914107,mma,UFC,2026-09-08T23:00Z,finalizado,Final,Quentin Pasley,Arlind Berisha,,,[],,,,,2026-11-27T18:39:21Z
-401897736,mma,UFC,2026-09-12T18:00Z,finalizado,Final,JJ Aldrich,Regina Tarin,84,87,[],,,,,2026-12-05T12:56:59Z
+401897736,mma,UFC,2026-09-12T18:00Z,finalizado,Final,JJ Aldrich,Regina Tarin,84,87,[],,,,,2026-12-05T15:46:28Z
 401916464,mma,UFC,2026-09-12T18:00Z,finalizado,Final,Jessie Rosas,Sean King III,,,[],,,,,2026-11-27T18:39:21Z
 401913547,mma,UFC,2026-09-12T18:00Z,finalizado,Final,Rafa Garcia,Rongzhu,84,87,[],,,,,2026-11-27T18:39:21Z
 401916463,mma,UFC,2026-09-12T18:00Z,finalizado,Final,Drakkar Klose,Tommy Gantt,,,[],,,,,2026-11-27T18:39:21Z
@@ -415,12 +415,12 @@
 401908491,mma,UFC,2026-09-12T21:00Z,finalizado,Final,Tommy McMillen,Marwan Rahiki,87,83,[],,,,,2026-11-27T18:39:21Z
 401897731,mma,UFC,2026-09-12T21:00Z,finalizado,Final,Brandon Moreno,Joseph Morales,88,83,[],,,,,2026-11-27T18:39:21Z
 401914462,mma,UFC,2026-09-12T21:00Z,finalizado,Final,Jean Silva,Jose Miguel Delgado,,,[],,,,,2026-11-27T18:39:21Z
-401918032,mma,UFC,2026-09-15T23:00Z,finalizado,Final,Antonio Monteiro,Tyshawn Williams,82,87,[],,,,,2026-12-05T12:56:59Z
+401918032,mma,UFC,2026-09-15T23:00Z,finalizado,Final,Antonio Monteiro,Tyshawn Williams,82,87,[],,,,,2026-12-05T15:46:28Z
 401918031,mma,UFC,2026-09-15T23:00Z,finalizado,Final,Hugo Guillon,Luis Hernandez,,,[],,,,,2026-11-27T18:39:21Z
 401918030,mma,UFC,2026-09-15T23:00Z,finalizado,Final,Ednilson Santos,Akbar Abdullaev,,,[],,,,,2026-11-27T18:39:21Z
 401918029,mma,UFC,2026-09-15T23:00Z,finalizado,Final,Oscar Ravello,Igor Cavalcanti,,,[],,,,,2026-11-27T18:39:21Z
 401891541,mma,UFC,2026-09-15T23:00Z,finalizado,Final,Zevan Hunt,Mayton Perea,,,[],,,,,2026-11-27T18:39:21Z
-401905382,mma,UFC,2026-09-19T21:30Z,finalizado,Final,Giga Chikadze,Joanderson Brito,,,[],,,,,2026-12-05T12:56:59Z
+401905382,mma,UFC,2026-09-19T21:30Z,finalizado,Final,Giga Chikadze,Joanderson Brito,,,[],,,,,2026-12-05T15:46:28Z
 401903511,mma,UFC,2026-09-19T21:30Z,finalizado,Final,Casey O'Neill,Eduarda Moura,,,[],,,,,2026-11-27T18:39:21Z
 401905381,mma,UFC,2026-09-19T21:30Z,finalizado,Final,Edmen Shahbazyan,Brunno Ferreira,88,83,[],,,,,2026-11-27T18:39:21Z
 401905385,mma,UFC,2026-09-19T23:00Z,finalizado,Final,Ozzy Diaz,Ryan Gandra,,,[],,,,,2026-11-27T18:39:21Z
@@ -432,12 +432,12 @@
 401905376,mma,UFC,2026-09-20T01:00Z,finalizado,Final,Patricio Pitbull,Dooho Choi,,,[],,,,,2026-11-27T18:39:21Z
 401905375,mma,UFC,2026-09-20T01:00Z,finalizado,Final,Arman Tsarukyan,Mauricio Ruffy,,,[],,,,,2026-11-27T18:39:21Z
 401903509,mma,UFC,2026-09-20T01:00Z,finalizado,Final,Alexandre Pantoja,Joshua Van,138,147,[],,,,,2026-11-27T18:39:21Z
-401921412,mma,UFC,2026-09-22T23:00Z,finalizado,Final,Damian Piwowarczyk,Emilio Quissua,,,[],,,,,2026-12-05T12:56:59Z
+401921412,mma,UFC,2026-09-22T23:00Z,finalizado,Final,Damian Piwowarczyk,Emilio Quissua,,,[],,,,,2026-12-05T15:46:28Z
 401921411,mma,UFC,2026-09-22T23:00Z,finalizado,Final,Callum Connor,Piero Guaylupo,81,90,[],,,,,2026-11-27T18:39:21Z
 401921410,mma,UFC,2026-09-22T23:00Z,finalizado,Final,Paris Moran,Marcos Degli,,,[],,,,,2026-11-27T18:39:21Z
 401921409,mma,UFC,2026-09-22T23:00Z,finalizado,Final,Jaden Ortega,Alvi Dasuyev,82,89,[],,,,,2026-11-27T18:39:21Z
 401891542,mma,UFC,2026-09-22T23:00Z,finalizado,Final,Norbert Növényi Jr.,Theo Haig,87,84,[],,,,,2026-11-27T18:39:21Z
-401914472,mma,UFC,2026-09-26T21:00Z,finalizado,Final,Vanessa Demopoulos,Yazmin Jauregui,,,[],,,,,2026-12-05T12:56:59Z
+401914472,mma,UFC,2026-09-26T21:00Z,finalizado,Final,Vanessa Demopoulos,Yazmin Jauregui,,,[],,,,,2026-12-05T15:46:28Z
 401914469,mma,UFC,2026-09-26T21:00Z,finalizado,Final,Alatengheili,John Castaneda,86,85,[],,,,,2026-11-27T18:39:21Z
 401914466,mma,UFC,2026-09-26T21:00Z,finalizado,Final,Ricky Simon,Montel Jackson,,,[],,,,,2026-11-27T18:39:21Z
 401914470,mma,UFC,2026-09-26T21:00Z,finalizado,Final,Elves Brener,Josiah Harrell,,,[],,,,,2026-11-27T18:39:21Z
@@ -449,11 +449,11 @@
 401924683,mma,UFC,2026-09-27T00:00Z,finalizado,Final,Sedriques Dumas,Luis Hernandez,,,[],,,,,2026-11-27T18:39:21Z
 401914471,mma,UFC,2026-09-27T00:00Z,finalizado,Final,Norma Dumont,Ailin Perez,84,87,[],,,,,2026-11-27T18:39:21Z
 401911630,mma,UFC,2026-09-27T00:00Z,finalizado,Final,Raoni Barcelos,Raul Rosas Jr.,,,[],,,,,2026-11-27T18:39:21Z
-401923732,mma,UFC,2026-09-29T23:00Z,finalizado,Final,Camila Reynoso,Aieza Bertolso,,,[],,,,,2026-12-05T12:56:59Z
+401923732,mma,UFC,2026-09-29T23:00Z,finalizado,Final,Camila Reynoso,Aieza Bertolso,,,[],,,,,2026-12-05T15:46:28Z
 401923731,mma,UFC,2026-09-29T23:00Z,finalizado,Final,Luca Borando,Ian Escuza,,,[],,,,,2026-11-27T18:39:21Z
 401923730,mma,UFC,2026-09-29T23:00Z,finalizado,Final,Zaurbek Sabanov,Adama Diop,,,[],,,,,2026-11-27T18:39:21Z
 401891663,mma,UFC,2026-09-29T23:00Z,finalizado,Final,George Staines,Loai Abushaar,,,[],,,,,2026-11-27T18:39:21Z
-401907089,mma,UFC,2026-10-03T20:00Z,finalizado,Final,Court McGee,Eric Nolan,,,[],,,,,2026-12-05T12:56:59Z
+401907089,mma,UFC,2026-10-03T20:00Z,finalizado,Final,Court McGee,Eric Nolan,,,[],,,,,2026-12-05T15:46:28Z
 401912275,mma,UFC,2026-10-03T20:00Z,finalizado,Final,Marvin Vettori,Ismail Naurdiev,84,87,[],,,,,2026-11-27T18:39:21Z
 401917346,mma,UFC,2026-10-03T20:00Z,finalizado,Final,Rafael Dos Anjos,Alexander Hernandez,,,[],,,,,2026-11-27T18:39:21Z
 401926808,mma,UFC,2026-10-03T20:00Z,finalizado,Final,Jacobe Smith,Bruce Whitehead,,,[],,,,,2026-11-27T18:39:21Z
@@ -467,12 +467,12 @@
 401917347,mma,UFC,2026-10-04T00:00Z,finalizado,Final,King Green,Esteban Ribovics,,,[],,,,,2026-11-27T18:39:21Z
 401907087,mma,UFC,2026-10-04T00:00Z,finalizado,Final,Deiveson Figueiredo,Payton Talbott,,,[],,,,,2026-11-27T18:39:21Z
 401912278,mma,UFC,2026-10-04T00:00Z,finalizado,Final,Natalia Silva,Wang Cong,145,140,[],,,,,2026-11-27T18:39:21Z
-401891664,mma,UFC,2026-10-06T23:00Z,finalizado,Final,Alivia Bierley,Summer Onley,88,83,[],,,,,2026-12-05T12:56:59Z
+401891664,mma,UFC,2026-10-06T23:00Z,finalizado,Final,Alivia Bierley,Summer Onley,88,83,[],,,,,2026-12-05T15:46:28Z
 401928605,mma,UFC,2026-10-06T23:00Z,finalizado,Final,Mateus Soares,Ryuho Miyaguchi,,,[],,,,,2026-11-27T18:39:21Z
 401928604,mma,UFC,2026-10-06T23:00Z,finalizado,Final,Roque Conceição,Alexander Chavez,,,[],,,,,2026-11-27T18:39:21Z
 401928603,mma,UFC,2026-10-06T23:00Z,finalizado,Final,Salhahuddin Everett,Ozzy Martin,,,[],,,,,2026-11-27T18:39:21Z
 401928606,mma,UFC,2026-10-06T23:00Z,finalizado,Final,Preston LaGrange,Nell Ariano,,,[],,,,,2026-11-27T18:39:21Z
-401924511,mma,UFC,2026-10-10T21:00Z,finalizado,Final,Melissa Gatto,Ernesta Kareckaite,83,85,[],,,,,2026-12-05T12:56:59Z
+401924511,mma,UFC,2026-10-10T21:00Z,finalizado,Final,Melissa Gatto,Ernesta Kareckaite,83,85,[],,,,,2026-12-05T15:46:28Z
 401924512,mma,UFC,2026-10-10T21:00Z,finalizado,Final,Daria Zhelezniakova,Alice Pereira,,,[],,,,,2026-11-27T18:39:21Z
 401927418,mma,UFC,2026-10-10T21:00Z,finalizado,Final,Allen Frye Jr.,RJ Harris,,,[],,,,,2026-11-27T18:39:21Z
 401927420,mma,UFC,2026-10-10T21:00Z,finalizado,Final,Brendson Ribeiro,Felipe Franco,,,[],,,,,2026-11-27T18:39:21Z
@@ -484,12 +484,12 @@
 401924510,mma,UFC,2026-10-11T00:00Z,finalizado,Final,Ketlen Souza,Loopy Godínez,84,87,[],,,,,2026-11-27T18:39:21Z
 401927415,mma,UFC,2026-10-11T00:00Z,finalizado,Final,Jai Herbert,Matheus Camilo,87,84,[],,,,,2026-11-27T18:39:21Z
 401916276,mma,UFC,2026-10-11T00:00Z,finalizado,Final,Brendan Allen,Christian Leroy Duncan,,,[],,,,,2026-11-27T18:39:21Z
-401928740,mma,UFC,2026-10-13T23:00Z,finalizado,Final,Jason Asher,Greg Foster,84,87,[],,,,,2026-12-05T12:56:59Z
+401928740,mma,UFC,2026-10-13T23:00Z,finalizado,Final,Jason Asher,Greg Foster,84,87,[],,,,,2026-12-05T15:46:28Z
 401928739,mma,UFC,2026-10-13T23:00Z,finalizado,Final,Davi Cabral,Douglas da Lapa,,,[],,,,,2026-11-27T18:39:21Z
 401928738,mma,UFC,2026-10-13T23:00Z,finalizado,Final,Will Rentz,Luis Francischinelli,,,[],,,,,2026-11-27T18:39:21Z
 401928737,mma,UFC,2026-10-13T23:00Z,finalizado,Final,Aline Pereira,Smilla Sundell,84,87,[],,,,,2026-11-27T18:39:21Z
 401891665,mma,UFC,2026-10-13T23:00Z,finalizado,Final,Ilias Bulaid,Erick Visconde,81,90,[],,,,,2026-11-27T18:39:21Z
-401919643,mma,UFC,2026-10-17T21:00Z,finalizado,Final,SuYoung You,Cody Chovancek,,,[],,,,,2026-12-05T12:56:59Z
+401919643,mma,UFC,2026-10-17T21:00Z,finalizado,Final,SuYoung You,Cody Chovancek,,,[],,,,,2026-12-05T15:46:28Z
 401908373,mma,UFC,2026-10-17T21:00Z,finalizado,Final,Chelsea Chandler,Melissa Croden,,,[],,,,,2026-11-27T18:39:21Z
 401914039,mma,UFC,2026-10-17T21:00Z,finalizado,Final,Chad Anheliger,Steven Koslow,,,[],,,,,2026-11-27T18:39:21Z
 401929675,mma,UFC,2026-10-17T21:00Z,finalizado,Final,Katlyn Cerminara,Mackenzie Stiller,,,[],,,,,2026-11-27T18:39:21Z
@@ -502,7 +502,7 @@
 401923630,mma,UFC,2026-10-18T00:00Z,finalizado,Final,Kyle Nelson,Cristian Pérez,,,[],,,,,2026-11-27T18:39:21Z
 401897729,mma,UFC,2026-10-18T00:00Z,finalizado,Final,Erin Blanchfield,Jasmine Jasudavicius,84,87,[],,,,,2026-11-27T18:39:21Z
 401897388,mma,UFC,2026-10-18T00:00Z,finalizado,Final,Mike Malott,Joaquin Buckley,,,[],,,,,2026-11-27T18:39:21Z
-401930917,mma,UFC,2026-10-24T14:00Z,finalizado,Final,Nicolle Caliari,Iasmin Lucindo,81,90,[],,,,,2026-12-05T12:56:59Z
+401930917,mma,UFC,2026-10-24T14:00Z,finalizado,Final,Nicolle Caliari,Iasmin Lucindo,81,90,[],,,,,2026-12-05T15:46:28Z
 401930916,mma,UFC,2026-10-24T14:00Z,finalizado,Final,Noah Gugnon,Kody Steele,,,[],,,,,2026-11-27T18:39:21Z
 401930915,mma,UFC,2026-10-24T14:00Z,finalizado,Final,Daniel Santos,Bolaji Oki,87,84,[],,,,,2026-11-27T18:39:21Z
 401930357,mma,UFC,2026-10-24T14:00Z,finalizado,Final,Abubakar Vagaev,Jacob Malkoun,87,84,[],,,,,2026-11-27T18:39:21Z
@@ -516,7 +516,7 @@
 401911634,mma,UFC,2026-10-24T18:00Z,finalizado,Final,Ramazan Temirov,Lone'er Kavanagh,,,[],,,,,2026-11-27T18:39:21Z
 401911633,mma,UFC,2026-10-24T18:00Z,finalizado,Final,Merab Dvalishvili,Petr Yan,141,144,[],,,,,2026-11-27T18:39:21Z
 401911632,mma,UFC,2026-10-24T18:00Z,finalizado,Final,Alexander Volkanovski,Movsar Evloev,,,[],,,,,2026-11-27T18:39:21Z
-401914105,mma,UFC,2026-10-31T21:00Z,finalizado,Final,Tainara Lisboa,Lucia Szabová,,,[],,,,,2026-12-05T12:56:59Z
+401914105,mma,UFC,2026-10-31T21:00Z,finalizado,Final,Tainara Lisboa,Lucia Szabová,,,[],,,,,2026-12-05T15:46:28Z
 401928105,mma,UFC,2026-10-31T21:00Z,finalizado,Final,Piera Rodriguez,Talita Alencar,90,81,[],,,,,2026-11-27T18:39:21Z
 401914106,mma,UFC,2026-10-31T21:00Z,finalizado,Final,Joe Kropschot,Nick Klein,,,[],,,,,2026-11-27T18:39:21Z
 401931617,mma,UFC,2026-10-31T21:00Z,finalizado,Final,Mickey Gall,Zach Reese,81,87,[],,,,,2026-11-27T18:39:21Z
@@ -528,7 +528,7 @@
 401931555,mma,UFC,2026-11-01T00:00Z,finalizado,Final,Ode' Osbourne,Cody Durden,84,87,[],,,,,2026-11-27T18:39:21Z
 401931616,mma,UFC,2026-11-01T00:00Z,finalizado,Final,Randy Brown,Jacobe Smith,78,90,[],,,,,2026-11-27T18:39:21Z
 401921310,mma,UFC,2026-11-01T00:00Z,finalizado,Final,Renato Moicano,Tom Nolan,,,[],,,,,2026-11-27T18:39:21Z
-401928118,mma,UFC,2026-11-07T22:00Z,finalizado,Final,Jonny Parsons,José Souza,,,[],,,,,2026-12-05T12:56:59Z
+401928118,mma,UFC,2026-11-07T22:00Z,finalizado,Final,Jonny Parsons,José Souza,,,[],,,,,2026-12-05T15:46:28Z
 401928117,mma,UFC,2026-11-07T22:00Z,finalizado,Final,Wellington Turman,Seokhyeon Ko,81,90,[],,,,,2026-11-27T18:39:21Z
 401932011,mma,UFC,2026-11-07T22:00Z,finalizado,Final,Andre Petroski,Mantas Kondratavičius,,,[],,,,,2026-11-27T18:39:21Z
 401933235,mma,UFC,2026-11-07T22:00Z,finalizado,Final,Austin Bashi,Carlos Calderon,,,[],,,,,2026-11-27T18:39:21Z
@@ -542,7 +542,7 @@
 401928119,mma,UFC,2026-11-08T01:00Z,finalizado,Final,Davey Grant,Elijah Smith,,,[],,,,,2026-11-27T18:39:21Z
 401928111,mma,UFC,2026-11-08T01:00Z,finalizado,Final,Tatiana Suarez,Virna Jandiroba,89,82,[],,,,,2026-11-27T18:39:21Z
 401932715,mma,UFC,2026-11-08T01:00Z,finalizado,Final,Johnny Walker,Waldo Cortes Acosta,,,[],,,,,2026-11-27T18:39:21Z
-401932013,mma,UFC,2026-11-14T22:00Z,finalizado,Final,Evan Elder,Samuel Sanches,90,78,[],,,,,2026-12-05T12:56:59Z
+401932013,mma,UFC,2026-11-14T22:00Z,finalizado,Final,Evan Elder,Samuel Sanches,90,78,[],,,,,2026-12-05T15:46:28Z
 401933936,mma,UFC,2026-11-14T22:00Z,finalizado,Final,Alatengheili,Juan Diaz,81,90,[],,,,,2026-11-27T18:39:22Z
 401922645,mma,UFC,2026-11-14T22:00Z,finalizado,Final,Macy Chiasson,Bia Mesquita,,,[],,,,,2026-11-27T18:39:22Z
 401931774,mma,UFC,2026-11-14T22:00Z,finalizado,Final,Jared Gordon,Melquizael Costa,84,87,[],,,,,2026-11-27T18:39:22Z
@@ -555,7 +555,7 @@
 401922639,mma,UFC,2026-11-15T02:00Z,finalizado,Final,Caio Borralho,Yousri Belgaroui,90,81,[],,,,,2026-11-27T18:39:22Z
 401922638,mma,UFC,2026-11-15T02:00Z,finalizado,Final,Amanda Nunes,Kayla Harrison,,,[],,,,,2026-11-27T18:39:22Z
 401913646,mma,UFC,2026-11-15T02:00Z,finalizado,Final,Josh Hokit,Ciryl Gane,141,144,[],,,,,2026-11-27T18:39:22Z
-401935762,mma,UFC,2026-11-21T15:00Z,finalizado,Final,Shoaib Yousaf,John Mitchell,,,[],,,,,2026-12-05T12:50:02Z
+401935762,mma,UFC,2026-11-21T15:00Z,finalizado,Final,Shoaib Yousaf,John Mitchell,,,[],,,,,2026-12-05T15:39:01Z
 401934356,mma,UFC,2026-11-21T15:00Z,finalizado,Final,Diyar Nurgozhay,Alik Lorenz,,,[],,,,,2026-11-27T18:39:22Z
 401934355,mma,UFC,2026-11-21T15:00Z,finalizado,Final,Nikolas Motta,Dom Mar Fan,79,89,[],,,,,2026-11-27T18:39:22Z
 401927853,mma,UFC,2026-11-21T15:00Z,finalizado,Final,Jake Matthews,Tahir Abdullayev,82,89,[],,,,,2026-11-27T18:39:22Z
@@ -567,3 +567,4 @@
 401922278,mma,UFC,2026-11-21T18:00Z,finalizado,Final,Brian Ortega,Dan Hooker,81,90,[],,,,,2026-11-27T18:39:22Z
 401927850,mma,UFC,2026-11-21T18:00Z,finalizado,Final,Aljamain Sterling,Kevin Vallejos,82,89,[],,,,,2026-11-27T18:39:22Z
 401922277,mma,UFC,2026-11-21T18:00Z,finalizado,Final,Jiří Procházka,Navajo Stirling,,,[],,,,,2026-11-27T18:39:22Z
+espn_600062700,mma,UFC,2026-12-05T15:00Z,finalizado,Final,Robert Bryczek,Anvarbek Daniyalbekov,,,[],,,,,2026-12-05T15:39:01Z

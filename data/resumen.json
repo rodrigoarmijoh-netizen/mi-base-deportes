@@ -1,13 +1,13 @@
 {
-  "actualizado_utc": "2026-12-05T12:57:19Z",
+  "actualizado_utc": "2026-12-05T15:46:49Z",
   "total_partidos": 99035,
   "deportes": {
     "futbol": {
-      "proximos": 165,
+      "proximos": 162,
       "finalizados_por_anio": {
         "2024": 10025,
         "2025": 10005,
-        "2026": 9072
+        "2026": 9075
       },
       "total_ligas": 40,
       "ligas": [
@@ -468,11 +468,11 @@
       ]
     },
     "mma": {
-      "proximos": 16,
+      "proximos": 15,
       "finalizados_por_anio": {
         "2024": 566,
         "2025": 572,
-        "2026": 568
+        "2026": 569
       },
       "total_ligas": 1,
       "ligas": [
