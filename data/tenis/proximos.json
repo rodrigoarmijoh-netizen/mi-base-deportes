@@ -933,7 +933,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-05T21:46:19Z"
+    "actualizado_utc": "2026-12-06T00:54:29Z"
   },
   {
     "event_id": "176451",
@@ -969,7 +969,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-05T21:46:20Z"
+    "actualizado_utc": "2026-12-06T00:54:29Z"
   },
   {
     "event_id": "176136",
@@ -1005,7 +1005,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-05T21:46:20Z"
+    "actualizado_utc": "2026-12-06T00:54:30Z"
   },
   {
     "event_id": "espn_181570",
@@ -1023,7 +1023,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-05T21:46:21Z"
+    "actualizado_utc": "2026-12-06T00:54:30Z"
   },
   {
     "event_id": "181581",
@@ -1077,7 +1077,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-05T21:46:21Z"
+    "actualizado_utc": "2026-12-06T00:54:30Z"
   },
   {
     "event_id": "185837",
@@ -1113,7 +1113,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-05T21:46:22Z"
+    "actualizado_utc": "2026-12-06T00:54:31Z"
   },
   {
     "event_id": "186829",
@@ -1311,7 +1311,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-05T21:39:48Z"
+    "actualizado_utc": "2026-12-06T00:47:38Z"
   },
   {
     "event_id": "186863",
@@ -1501,24 +1501,6 @@
     "estado": "proximo",
     "detalle_estado": "TBD",
     "local": "Ipek Oz",
-    "visitante": "TBD",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-12-05T18:42:13Z"
-  },
-  {
-    "event_id": "espn_186920",
-    "deporte": "tenis",
-    "liga": "Quito Open",
-    "fecha_utc": "2026-12-06T05:00Z",
-    "estado": "proximo",
-    "detalle_estado": "TBD",
-    "local": "Ipek Oz",
     "visitante": "Darja Semenistaja",
     "marcador_local": null,
     "marcador_visitante": null,
@@ -1527,25 +1509,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-05T21:39:48Z"
-  },
-  {
-    "event_id": "espn_186881",
-    "deporte": "tenis",
-    "liga": "Open Angers Loire Trélazé",
-    "fecha_utc": "2026-12-06T14:00Z",
-    "estado": "proximo",
-    "detalle_estado": "12/6 - 9:00 AM EST",
-    "local": "TBD",
-    "visitante": "Aliona Falei",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-12-05T18:42:10Z"
+    "actualizado_utc": "2026-12-06T00:47:39Z"
   },
   {
     "event_id": "espn_186881",
@@ -1563,7 +1527,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-05T21:39:47Z"
+    "actualizado_utc": "2026-12-06T00:47:37Z"
   },
   {
     "event_id": "espn_187590",
@@ -1581,7 +1545,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-05T21:40:02Z"
+    "actualizado_utc": "2026-12-06T00:47:57Z"
   },
   {
     "event_id": "espn_187606",
@@ -1599,7 +1563,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-05T21:40:16Z"
+    "actualizado_utc": "2026-12-06T00:48:15Z"
   },
   {
     "event_id": "espn_187605",
@@ -1617,6 +1581,6 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-05T21:40:18Z"
+    "actualizado_utc": "2026-12-06T00:48:17Z"
   }
 ]
