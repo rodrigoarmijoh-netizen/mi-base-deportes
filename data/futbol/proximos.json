@@ -1728,60 +1728,6 @@
     "actualizado_utc": "2026-11-27T18:37:50Z"
   },
   {
-    "event_id": "oldb_83743",
-    "deporte": "futbol",
-    "liga": "2. Bundesliga (Alemania)",
-    "fecha_utc": "2026-12-12T12:00:00Z",
-    "estado": "proximo",
-    "detalle_estado": "Programado",
-    "local": "Hertha BSC",
-    "visitante": "SV Darmstadt 98",
-    "marcador_local": 1,
-    "marcador_visitante": 1,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
-  },
-  {
-    "event_id": "oldb_83746",
-    "deporte": "futbol",
-    "liga": "2. Bundesliga (Alemania)",
-    "fecha_utc": "2026-12-12T12:00:00Z",
-    "estado": "proximo",
-    "detalle_estado": "Programado",
-    "local": "Holstein Kiel",
-    "visitante": "Hannover 96",
-    "marcador_local": 4,
-    "marcador_visitante": 0,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
-  },
-  {
-    "event_id": "oldb_83749",
-    "deporte": "futbol",
-    "liga": "2. Bundesliga (Alemania)",
-    "fecha_utc": "2026-12-12T12:00:00Z",
-    "estado": "proximo",
-    "detalle_estado": "Programado",
-    "local": "Eintracht Braunschweig",
-    "visitante": "Karlsruher SC",
-    "marcador_local": 4,
-    "marcador_visitante": 1,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
-  },
-  {
     "event_id": "oldb_83264",
     "deporte": "futbol",
     "liga": "Bundesliga (Alemania)",
@@ -1790,14 +1736,14 @@
     "detalle_estado": "Programado",
     "local": "Borussia Dortmund",
     "visitante": "FC Augsburg",
-    "marcador_local": null,
-    "marcador_visitante": null,
+    "marcador_local": 4,
+    "marcador_visitante": 1,
     "cuotas_casas": "[]",
     "mejor_cuota_local": null,
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83265",
@@ -1808,14 +1754,14 @@
     "detalle_estado": "Programado",
     "local": "VfB Stuttgart",
     "visitante": "1. FC Union Berlin",
-    "marcador_local": null,
-    "marcador_visitante": null,
+    "marcador_local": 1,
+    "marcador_visitante": 0,
     "cuotas_casas": "[]",
     "mejor_cuota_local": null,
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83270",
@@ -1826,14 +1772,14 @@
     "detalle_estado": "Programado",
     "local": "1. FC Köln",
     "visitante": "RB Leipzig",
-    "marcador_local": null,
-    "marcador_visitante": null,
+    "marcador_local": 3,
+    "marcador_visitante": 1,
     "cuotas_casas": "[]",
     "mejor_cuota_local": null,
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83272",
@@ -1844,14 +1790,14 @@
     "detalle_estado": "Programado",
     "local": "SC Paderborn 07",
     "visitante": "SV 07 Elversberg",
-    "marcador_local": null,
-    "marcador_visitante": null,
+    "marcador_local": 0,
+    "marcador_visitante": 4,
     "cuotas_casas": "[]",
     "mejor_cuota_local": null,
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83268",
@@ -1869,7 +1815,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83745",
@@ -1887,7 +1833,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83744",
@@ -1905,7 +1851,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83750",
@@ -1923,7 +1869,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83751",
@@ -1941,7 +1887,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83267",
@@ -1959,7 +1905,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83266",
@@ -1977,7 +1923,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83271",
@@ -1995,7 +1941,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83760",
@@ -2013,7 +1959,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83766",
@@ -2031,7 +1977,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83273",
@@ -2049,7 +1995,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83752",
@@ -2067,7 +2013,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83753",
@@ -2085,7 +2031,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83765",
@@ -2103,7 +2049,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83275",
@@ -2121,7 +2067,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83277",
@@ -2139,7 +2085,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83278",
@@ -2157,7 +2103,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83281",
@@ -2175,7 +2121,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83274",
@@ -2193,7 +2139,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83762",
@@ -2211,7 +2157,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83755",
@@ -2229,7 +2175,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83756",
@@ -2247,7 +2193,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83757",
@@ -2265,7 +2211,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83276",
@@ -2283,7 +2229,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83279",
@@ -2301,7 +2247,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   },
   {
     "event_id": "oldb_83280",
@@ -2319,6 +2265,6 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T12:57:25Z"
+    "actualizado_utc": "2026-12-12T15:54:07Z"
   }
 ]
