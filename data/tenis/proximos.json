@@ -933,7 +933,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T01:18:01Z"
+    "actualizado_utc": "2026-12-12T04:35:00Z"
   },
   {
     "event_id": "176451",
@@ -969,7 +969,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T01:18:01Z"
+    "actualizado_utc": "2026-12-12T04:35:00Z"
   },
   {
     "event_id": "176136",
@@ -1005,7 +1005,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T01:18:02Z"
+    "actualizado_utc": "2026-12-12T04:35:01Z"
   },
   {
     "event_id": "espn_181570",
@@ -1023,7 +1023,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T01:18:02Z"
+    "actualizado_utc": "2026-12-12T04:35:02Z"
   },
   {
     "event_id": "181581",
@@ -1077,7 +1077,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T01:18:02Z"
+    "actualizado_utc": "2026-12-12T04:35:02Z"
   },
   {
     "event_id": "185837",
@@ -1113,7 +1113,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T01:18:03Z"
+    "actualizado_utc": "2026-12-12T04:35:03Z"
   },
   {
     "event_id": "186829",
@@ -1311,7 +1311,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T01:10:40Z"
+    "actualizado_utc": "2026-12-12T04:28:12Z"
   },
   {
     "event_id": "186863",
@@ -1494,42 +1494,6 @@
     "actualizado_utc": "2026-11-27T18:39:17Z"
   },
   {
-    "event_id": "espn_187762",
-    "deporte": "tenis",
-    "liga": "Next Gen ATP Finals",
-    "fecha_utc": "2026-12-12T05:00Z",
-    "estado": "proximo",
-    "detalle_estado": "TBD",
-    "local": "Jan Kumstat",
-    "visitante": "TBD",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-12-11T21:58:56Z"
-  },
-  {
-    "event_id": "espn_187763",
-    "deporte": "tenis",
-    "liga": "Next Gen ATP Finals",
-    "fecha_utc": "2026-12-12T05:00Z",
-    "estado": "proximo",
-    "detalle_estado": "TBD",
-    "local": "TBD",
-    "visitante": "Rei Sakamoto",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-12-11T21:58:57Z"
-  },
-  {
     "event_id": "espn_187763",
     "deporte": "tenis",
     "liga": "Next Gen ATP Finals",
@@ -1545,7 +1509,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T01:10:40Z"
+    "actualizado_utc": "2026-12-12T04:28:12Z"
   },
   {
     "event_id": "espn_187762",
@@ -1563,7 +1527,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T01:10:42Z"
+    "actualizado_utc": "2026-12-12T04:28:13Z"
   },
   {
     "event_id": "espn_187590",
@@ -1581,7 +1545,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T01:10:58Z"
+    "actualizado_utc": "2026-12-12T04:28:30Z"
   },
   {
     "event_id": "espn_187606",
@@ -1599,7 +1563,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T01:11:16Z"
+    "actualizado_utc": "2026-12-12T04:28:48Z"
   },
   {
     "event_id": "espn_187605",
@@ -1617,6 +1581,6 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-12T01:11:18Z"
+    "actualizado_utc": "2026-12-12T04:28:50Z"
   }
 ]
