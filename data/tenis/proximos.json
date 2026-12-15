@@ -933,7 +933,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:20:35Z"
+    "actualizado_utc": "2026-12-15T04:35:11Z"
   },
   {
     "event_id": "176451",
@@ -969,7 +969,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:20:35Z"
+    "actualizado_utc": "2026-12-15T04:35:12Z"
   },
   {
     "event_id": "176136",
@@ -1005,7 +1005,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:20:36Z"
+    "actualizado_utc": "2026-12-15T04:35:13Z"
   },
   {
     "event_id": "espn_181570",
@@ -1023,7 +1023,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:20:36Z"
+    "actualizado_utc": "2026-12-15T04:35:14Z"
   },
   {
     "event_id": "181581",
@@ -1077,7 +1077,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:20:36Z"
+    "actualizado_utc": "2026-12-15T04:35:14Z"
   },
   {
     "event_id": "185837",
@@ -1113,7 +1113,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:20:37Z"
+    "actualizado_utc": "2026-12-15T04:35:15Z"
   },
   {
     "event_id": "186829",
@@ -1311,7 +1311,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:13:45Z"
+    "actualizado_utc": "2026-12-15T04:28:06Z"
   },
   {
     "event_id": "186863",
@@ -1509,7 +1509,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:13:50Z"
+    "actualizado_utc": "2026-12-15T04:28:12Z"
   },
   {
     "event_id": "espn_187589",
@@ -1527,7 +1527,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:13:47Z"
+    "actualizado_utc": "2026-12-15T04:28:09Z"
   },
   {
     "event_id": "espn_187590",
@@ -1545,7 +1545,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:13:46Z"
+    "actualizado_utc": "2026-12-15T04:28:08Z"
   },
   {
     "event_id": "espn_187592",
@@ -1563,7 +1563,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:13:49Z"
+    "actualizado_utc": "2026-12-15T04:28:11Z"
   },
   {
     "event_id": "espn_187596",
@@ -1581,7 +1581,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:13:48Z"
+    "actualizado_utc": "2026-12-15T04:28:10Z"
   },
   {
     "event_id": "espn_187595",
@@ -1599,7 +1599,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:13:51Z"
+    "actualizado_utc": "2026-12-15T04:28:13Z"
   },
   {
     "event_id": "espn_187609",
@@ -1617,25 +1617,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:13:58Z"
-  },
-  {
-    "event_id": "espn_187610",
-    "deporte": "tenis",
-    "liga": "Open BLS de Limoges",
-    "fecha_utc": "2026-12-16T05:00Z",
-    "estado": "proximo",
-    "detalle_estado": "TBD",
-    "local": "TBD",
-    "visitante": "Liv Boulard",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-12-14T21:53:32Z"
+    "actualizado_utc": "2026-12-15T04:28:21Z"
   },
   {
     "event_id": "espn_187594",
@@ -1653,7 +1635,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:13:53Z"
+    "actualizado_utc": "2026-12-15T04:28:16Z"
   },
   {
     "event_id": "espn_187598",
@@ -1671,7 +1653,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:13:57Z"
+    "actualizado_utc": "2026-12-15T04:28:20Z"
   },
   {
     "event_id": "espn_187608",
@@ -1689,25 +1671,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:13:59Z"
-  },
-  {
-    "event_id": "espn_187606",
-    "deporte": "tenis",
-    "liga": "Open BLS de Limoges",
-    "fecha_utc": "2026-12-16T05:00Z",
-    "estado": "proximo",
-    "detalle_estado": "TBD",
-    "local": "TBD",
-    "visitante": "Jenny Lim",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-12-14T21:53:39Z"
+    "actualizado_utc": "2026-12-15T04:28:23Z"
   },
   {
     "event_id": "espn_187588",
@@ -1725,7 +1689,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:14:02Z"
+    "actualizado_utc": "2026-12-15T04:28:26Z"
   },
   {
     "event_id": "espn_187599",
@@ -1743,7 +1707,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:14:03Z"
+    "actualizado_utc": "2026-12-15T04:28:27Z"
   },
   {
     "event_id": "espn_187615",
@@ -1761,7 +1725,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:14:00Z"
+    "actualizado_utc": "2026-12-15T04:28:24Z"
   },
   {
     "event_id": "espn_187610",
@@ -1779,7 +1743,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:13:52Z"
+    "actualizado_utc": "2026-12-15T04:28:15Z"
   },
   {
     "event_id": "espn_187606",
@@ -1797,7 +1761,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:14:01Z"
+    "actualizado_utc": "2026-12-15T04:28:25Z"
   },
   {
     "event_id": "espn_187605",
@@ -1815,6 +1779,6 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-15T01:14:08Z"
+    "actualizado_utc": "2026-12-15T04:28:33Z"
   }
 ]
