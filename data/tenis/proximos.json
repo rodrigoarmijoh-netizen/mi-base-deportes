@@ -933,7 +933,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-17T15:37:30Z"
+    "actualizado_utc": "2026-12-17T18:36:24Z"
   },
   {
     "event_id": "176451",
@@ -969,7 +969,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-17T15:37:30Z"
+    "actualizado_utc": "2026-12-17T18:36:25Z"
   },
   {
     "event_id": "176136",
@@ -1005,7 +1005,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-17T15:37:31Z"
+    "actualizado_utc": "2026-12-17T18:36:25Z"
   },
   {
     "event_id": "espn_181570",
@@ -1023,7 +1023,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-17T15:37:31Z"
+    "actualizado_utc": "2026-12-17T18:36:26Z"
   },
   {
     "event_id": "181581",
@@ -1077,7 +1077,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-17T15:37:31Z"
+    "actualizado_utc": "2026-12-17T18:36:26Z"
   },
   {
     "event_id": "185837",
@@ -1113,7 +1113,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-17T15:37:31Z"
+    "actualizado_utc": "2026-12-17T18:36:27Z"
   },
   {
     "event_id": "186829",
@@ -1311,7 +1311,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-17T15:31:14Z"
+    "actualizado_utc": "2026-12-17T18:30:07Z"
   },
   {
     "event_id": "186863",
@@ -1494,96 +1494,6 @@
     "actualizado_utc": "2026-11-27T18:39:17Z"
   },
   {
-    "event_id": "espn_187606",
-    "deporte": "tenis",
-    "liga": "Open BLS de Limoges",
-    "fecha_utc": "2026-12-17T05:00Z",
-    "estado": "en_vivo",
-    "detalle_estado": "1st",
-    "local": "Aneta Kucmova",
-    "visitante": "Jenny Lim",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-12-17T15:31:15Z"
-  },
-  {
-    "event_id": "espn_187613",
-    "deporte": "tenis",
-    "liga": "Open BLS de Limoges",
-    "fecha_utc": "2026-12-17T05:00Z",
-    "estado": "proximo",
-    "detalle_estado": "TBD",
-    "local": "Ekaterina Alexandrova",
-    "visitante": "Mia Ristic",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-12-17T15:31:16Z"
-  },
-  {
-    "event_id": "espn_187607",
-    "deporte": "tenis",
-    "liga": "Open BLS de Limoges",
-    "fecha_utc": "2026-12-17T13:00Z",
-    "estado": "proximo",
-    "detalle_estado": "12/17 - 8:00 AM EST",
-    "local": "Jessika Ponchet",
-    "visitante": "Anna-Lena Friedsam",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-12-17T15:31:15Z"
-  },
-  {
-    "event_id": "espn_187615",
-    "deporte": "tenis",
-    "liga": "Open BLS de Limoges",
-    "fecha_utc": "2026-12-17T16:00Z",
-    "estado": "proximo",
-    "detalle_estado": "12/17 - 11:00 AM EST",
-    "local": "Alice Tubello",
-    "visitante": "Sara Sorribes Tormo",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-12-17T15:31:17Z"
-  },
-  {
-    "event_id": "espn_187605",
-    "deporte": "tenis",
-    "liga": "Open BLS de Limoges",
-    "fecha_utc": "2026-12-18T05:00Z",
-    "estado": "proximo",
-    "detalle_estado": "TBD",
-    "local": "TBD",
-    "visitante": "TBD",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-12-17T15:31:18Z"
-  },
-  {
     "event_id": "espn_187604",
     "deporte": "tenis",
     "liga": "Open BLS de Limoges",
@@ -1599,7 +1509,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-17T15:31:21Z"
+    "actualizado_utc": "2026-12-17T18:30:08Z"
   },
   {
     "event_id": "espn_187611",
@@ -1636,5 +1546,59 @@
     "mejor_cuota_visitante": null,
     "linea_totales": null,
     "actualizado_utc": "2026-12-17T15:31:20Z"
+  },
+  {
+    "event_id": "espn_187605",
+    "deporte": "tenis",
+    "liga": "Open BLS de Limoges",
+    "fecha_utc": "2026-12-18T12:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/18 - 7:00 AM EST",
+    "local": "Joanna Garland",
+    "visitante": "Jessika Ponchet",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-17T18:30:09Z"
+  },
+  {
+    "event_id": "espn_187611",
+    "deporte": "tenis",
+    "liga": "Open BLS de Limoges",
+    "fecha_utc": "2026-12-18T13:00Z",
+    "estado": "proximo",
+    "detalle_estado": "12/18 - 8:00 AM EST",
+    "local": "Zhang Shuai",
+    "visitante": "Jenny Lim",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-17T18:30:10Z"
+  },
+  {
+    "event_id": "espn_187612",
+    "deporte": "tenis",
+    "liga": "Open BLS de Limoges",
+    "fecha_utc": "2026-12-18T14:30Z",
+    "estado": "proximo",
+    "detalle_estado": "12/18 - 9:30 AM EST",
+    "local": "Ekaterina Alexandrova",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-17T18:30:11Z"
   }
 ]
