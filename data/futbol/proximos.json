@@ -1728,24 +1728,6 @@
     "actualizado_utc": "2026-11-27T18:37:50Z"
   },
   {
-    "event_id": "oldb_83274",
-    "deporte": "futbol",
-    "liga": "Bundesliga (Alemania)",
-    "fecha_utc": "2026-12-19T17:30:00Z",
-    "estado": "proximo",
-    "detalle_estado": "Programado",
-    "local": "RB Leipzig",
-    "visitante": "Borussia Dortmund",
-    "marcador_local": 1,
-    "marcador_visitante": 0,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-12-19T18:25:23Z"
-  },
-  {
     "event_id": "oldb_83762",
     "deporte": "futbol",
     "liga": "2. Bundesliga (Alemania)",
@@ -1754,14 +1736,14 @@
     "detalle_estado": "Programado",
     "local": "VfL Bochum",
     "visitante": "1. FC Magdeburg",
-    "marcador_local": null,
-    "marcador_visitante": null,
+    "marcador_local": 2,
+    "marcador_visitante": 3,
     "cuotas_casas": "[]",
     "mejor_cuota_local": null,
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-19T18:25:23Z"
+    "actualizado_utc": "2026-12-19T21:21:57Z"
   },
   {
     "event_id": "oldb_83755",
@@ -1779,7 +1761,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-19T18:25:23Z"
+    "actualizado_utc": "2026-12-19T21:21:57Z"
   },
   {
     "event_id": "oldb_83756",
@@ -1797,7 +1779,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-19T18:25:23Z"
+    "actualizado_utc": "2026-12-19T21:21:57Z"
   },
   {
     "event_id": "oldb_83757",
@@ -1815,7 +1797,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-19T18:25:23Z"
+    "actualizado_utc": "2026-12-19T21:21:57Z"
   },
   {
     "event_id": "oldb_83276",
@@ -1833,7 +1815,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-19T18:25:23Z"
+    "actualizado_utc": "2026-12-19T21:21:57Z"
   },
   {
     "event_id": "oldb_83279",
@@ -1851,7 +1833,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-19T18:25:23Z"
+    "actualizado_utc": "2026-12-19T21:21:57Z"
   },
   {
     "event_id": "oldb_83280",
@@ -1869,6 +1851,6 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-19T18:25:23Z"
+    "actualizado_utc": "2026-12-19T21:21:57Z"
   }
 ]
