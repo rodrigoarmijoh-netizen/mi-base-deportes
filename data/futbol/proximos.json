@@ -1726,41 +1726,5 @@
     "mejor_cuota_visitante": 4.1,
     "linea_totales": 2.5,
     "actualizado_utc": "2026-11-27T18:37:50Z"
-  },
-  {
-    "event_id": "oldb_83279",
-    "deporte": "futbol",
-    "liga": "Bundesliga (Alemania)",
-    "fecha_utc": "2026-12-20T16:30:00Z",
-    "estado": "proximo",
-    "detalle_estado": "Programado",
-    "local": "1. FC Union Berlin",
-    "visitante": "TSG Hoffenheim",
-    "marcador_local": 0,
-    "marcador_visitante": 2,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-12-20T16:45:59Z"
-  },
-  {
-    "event_id": "oldb_83280",
-    "deporte": "futbol",
-    "liga": "Bundesliga (Alemania)",
-    "fecha_utc": "2026-12-20T18:30:00Z",
-    "estado": "proximo",
-    "detalle_estado": "Programado",
-    "local": "FC Schalke 04",
-    "visitante": "Borussia Mönchengladbach",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2026-12-20T16:45:59Z"
   }
 ]
