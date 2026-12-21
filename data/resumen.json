@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-21T03:55:54Z",
-  "total_partidos": 99504,
+  "actualizado_utc": "2026-12-21T14:14:14Z",
+  "total_partidos": 99583,
   "deportes": {
     "futbol": {
       "proximos": 96,
@@ -68,9 +68,9 @@
       "finalizados_por_anio": {
         "2024": 21381,
         "2025": 21863,
-        "2026": 24021
+        "2026": 24100
       },
-      "total_ligas": 394,
+      "total_ligas": 395,
       "ligas": [
         "125 Jinan Open",
         "125 Philippine Women's Open",
@@ -271,6 +271,7 @@
         "Porsche Tennis Grand Prix",
         "Prudential Hong Kong Tennis Open",
         "Puerto Vallarta Open",
+        "Qatar Doha Bank Open",
         "Qatar ExxonMobil Open",
         "Qatar Ladies Open",
         "Queretaro Open",
