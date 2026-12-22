@@ -1,13 +1,13 @@
 {
-  "actualizado_utc": "2026-12-21T22:29:29Z",
-  "total_partidos": 99504,
+  "actualizado_utc": "2026-12-22T05:31:15Z",
+  "total_partidos": 99655,
   "deportes": {
     "futbol": {
       "proximos": 96,
       "finalizados_por_anio": {
         "2024": 10025,
         "2025": 10005,
-        "2026": 9565
+        "2026": 9716
       },
       "total_ligas": 40,
       "ligas": [
