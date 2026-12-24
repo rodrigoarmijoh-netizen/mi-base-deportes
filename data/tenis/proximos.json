@@ -933,7 +933,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-23T18:44:57Z"
+    "actualizado_utc": "2026-12-24T01:16:12Z"
   },
   {
     "event_id": "176451",
@@ -969,7 +969,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-23T18:44:57Z"
+    "actualizado_utc": "2026-12-24T01:16:13Z"
   },
   {
     "event_id": "176136",
@@ -1005,7 +1005,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-23T18:44:58Z"
+    "actualizado_utc": "2026-12-24T01:16:14Z"
   },
   {
     "event_id": "espn_181570",
@@ -1023,7 +1023,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-23T18:44:59Z"
+    "actualizado_utc": "2026-12-24T01:16:15Z"
   },
   {
     "event_id": "181581",
@@ -1077,7 +1077,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-23T18:44:59Z"
+    "actualizado_utc": "2026-12-24T01:16:15Z"
   },
   {
     "event_id": "185837",
@@ -1113,7 +1113,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-23T18:45:00Z"
+    "actualizado_utc": "2026-12-24T01:16:16Z"
   },
   {
     "event_id": "186829",
@@ -1311,7 +1311,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-23T18:45:00Z"
+    "actualizado_utc": "2026-12-24T01:16:16Z"
   },
   {
     "event_id": "186863",
@@ -1492,5 +1492,77 @@
     "mejor_cuota_visitante": null,
     "linea_totales": null,
     "actualizado_utc": "2026-11-27T18:39:17Z"
+  },
+  {
+    "event_id": "espn_187953",
+    "deporte": "tenis",
+    "liga": "Brisbane International presented by ANZ",
+    "fecha_utc": "2027-01-03T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-24T01:08:40Z"
+  },
+  {
+    "event_id": "espn_187769",
+    "deporte": "tenis",
+    "liga": "Brisbane International presented by ANZ",
+    "fecha_utc": "2027-01-04T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-24T01:09:36Z"
+  },
+  {
+    "event_id": "espn_187985",
+    "deporte": "tenis",
+    "liga": "Brisbane International presented by ANZ",
+    "fecha_utc": "2027-01-05T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-24T01:09:48Z"
+  },
+  {
+    "event_id": "espn_187771",
+    "deporte": "tenis",
+    "liga": "Brisbane International presented by ANZ",
+    "fecha_utc": "2027-01-06T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-24T01:09:40Z"
   }
 ]
