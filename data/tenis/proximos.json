@@ -933,7 +933,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-24T18:24:37Z"
+    "actualizado_utc": "2026-12-25T01:13:58Z"
   },
   {
     "event_id": "176451",
@@ -969,7 +969,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-24T18:24:37Z"
+    "actualizado_utc": "2026-12-25T01:13:59Z"
   },
   {
     "event_id": "176136",
@@ -1005,7 +1005,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-24T18:24:38Z"
+    "actualizado_utc": "2026-12-25T01:14:00Z"
   },
   {
     "event_id": "espn_181570",
@@ -1023,7 +1023,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-24T18:24:38Z"
+    "actualizado_utc": "2026-12-25T01:14:00Z"
   },
   {
     "event_id": "181581",
@@ -1077,7 +1077,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-24T18:24:38Z"
+    "actualizado_utc": "2026-12-25T01:14:00Z"
   },
   {
     "event_id": "185837",
@@ -1113,7 +1113,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-24T18:24:39Z"
+    "actualizado_utc": "2026-12-25T01:14:01Z"
   },
   {
     "event_id": "186829",
@@ -1311,7 +1311,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-24T18:24:39Z"
+    "actualizado_utc": "2026-12-25T01:14:02Z"
   },
   {
     "event_id": "186863",
@@ -1509,7 +1509,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-24T18:17:11Z"
+    "actualizado_utc": "2026-12-25T01:03:23Z"
   },
   {
     "event_id": "espn_187769",
@@ -1527,7 +1527,61 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-24T18:18:02Z"
+    "actualizado_utc": "2026-12-25T01:04:30Z"
+  },
+  {
+    "event_id": "espn_188046",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-04T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-25T01:05:35Z"
+  },
+  {
+    "event_id": "espn_187829",
+    "deporte": "tenis",
+    "liga": "Bank of China Hong Kong Tennis Open",
+    "fecha_utc": "2027-01-04T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-25T01:07:03Z"
+  },
+  {
+    "event_id": "espn_188336",
+    "deporte": "tenis",
+    "liga": "Workday Canberra International",
+    "fecha_utc": "2027-01-04T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-25T01:06:59Z"
   },
   {
     "event_id": "espn_187985",
@@ -1545,7 +1599,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-24T18:18:13Z"
+    "actualizado_utc": "2026-12-25T01:04:44Z"
   },
   {
     "event_id": "espn_187771",
@@ -1563,6 +1617,168 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2026-12-24T18:18:06Z"
+    "actualizado_utc": "2026-12-25T01:04:34Z"
+  },
+  {
+    "event_id": "espn_188056",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-06T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-25T01:05:39Z"
+  },
+  {
+    "event_id": "espn_187815",
+    "deporte": "tenis",
+    "liga": "Bank of China Hong Kong Tennis Open",
+    "fecha_utc": "2027-01-06T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-25T01:07:07Z"
+  },
+  {
+    "event_id": "espn_188344",
+    "deporte": "tenis",
+    "liga": "Workday Canberra International",
+    "fecha_utc": "2027-01-06T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-25T01:07:08Z"
+  },
+  {
+    "event_id": "espn_188345",
+    "deporte": "tenis",
+    "liga": "Workday Canberra International",
+    "fecha_utc": "2027-01-08T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-25T01:07:14Z"
+  },
+  {
+    "event_id": "espn_188074",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-09T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-25T01:05:25Z"
+  },
+  {
+    "event_id": "espn_187845",
+    "deporte": "tenis",
+    "liga": "Bank of China Hong Kong Tennis Open",
+    "fecha_utc": "2027-01-10T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-25T01:07:09Z"
+  },
+  {
+    "event_id": "espn_187929",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-11T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-25T01:06:19Z"
+  },
+  {
+    "event_id": "espn_187915",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-13T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-25T01:06:24Z"
+  },
+  {
+    "event_id": "espn_187911",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-14T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2026-12-25T01:06:11Z"
   }
 ]
