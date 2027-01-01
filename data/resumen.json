@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2027-01-01T14:42:19Z",
-  "total_partidos": 99884,
+  "actualizado_utc": "2027-01-01T21:49:10Z",
+  "total_partidos": 99867,
   "deportes": {
     "futbol": {
       "proximos": 96,
@@ -64,7 +64,7 @@
       "ligas": []
     },
     "tenis": {
-      "proximos": 199,
+      "proximos": 182,
       "finalizados_por_anio": {
         "2024": 21381,
         "2025": 21863,
