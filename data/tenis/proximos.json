@@ -1494,240 +1494,6 @@
     "actualizado_utc": "2026-11-27T18:39:17Z"
   },
   {
-    "event_id": "espn_188989",
-    "deporte": "tenis",
-    "liga": "ASB Classic",
-    "fecha_utc": "2027-01-01T22:00Z",
-    "estado": "proximo",
-    "detalle_estado": "1/1 - 5:00 PM EST",
-    "local": "Mary Stoiana",
-    "visitante": "Ekaterine Gorgodze",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:37:02Z"
-  },
-  {
-    "event_id": "espn_188990",
-    "deporte": "tenis",
-    "liga": "ASB Classic",
-    "fecha_utc": "2027-01-01T22:00Z",
-    "estado": "proximo",
-    "detalle_estado": "1/1 - 5:00 PM EST",
-    "local": "Anna-Lena Friedsam",
-    "visitante": "Anna Siskova",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:37:03Z"
-  },
-  {
-    "event_id": "espn_188993",
-    "deporte": "tenis",
-    "liga": "ASB Classic",
-    "fecha_utc": "2027-01-01T22:00Z",
-    "estado": "proximo",
-    "detalle_estado": "1/1 - 5:00 PM EST",
-    "local": "Guiomar Maristany Zuleta De Reales",
-    "visitante": "Elyse Tse",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:37:04Z"
-  },
-  {
-    "event_id": "espn_188983",
-    "deporte": "tenis",
-    "liga": "ASB Classic",
-    "fecha_utc": "2027-01-01T23:30Z",
-    "estado": "proximo",
-    "detalle_estado": "1/1 - 6:30 PM EST",
-    "local": "Elizabeth Mandlik",
-    "visitante": "Veronika Erjavec",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:37:05Z"
-  },
-  {
-    "event_id": "espn_188985",
-    "deporte": "tenis",
-    "liga": "ASB Classic",
-    "fecha_utc": "2027-01-01T23:30Z",
-    "estado": "proximo",
-    "detalle_estado": "1/1 - 6:30 PM EST",
-    "local": "Julia Grabher",
-    "visitante": "Yeonwoo Ku",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:37:06Z"
-  },
-  {
-    "event_id": "espn_188986",
-    "deporte": "tenis",
-    "liga": "ASB Classic",
-    "fecha_utc": "2027-01-01T23:30Z",
-    "estado": "proximo",
-    "detalle_estado": "1/1 - 6:30 PM EST",
-    "local": "Irene Burillo",
-    "visitante": "Mai Hontama",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:37:07Z"
-  },
-  {
-    "event_id": "espn_189006",
-    "deporte": "tenis",
-    "liga": "Brisbane International presented by ANZ",
-    "fecha_utc": "2027-01-02T00:00Z",
-    "estado": "proximo",
-    "detalle_estado": "1/1 - 7:00 PM EST",
-    "local": "Toby Samuel",
-    "visitante": "Stefano Travaglia",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:50Z"
-  },
-  {
-    "event_id": "espn_189009",
-    "deporte": "tenis",
-    "liga": "Brisbane International presented by ANZ",
-    "fecha_utc": "2027-01-02T00:00Z",
-    "estado": "proximo",
-    "detalle_estado": "1/1 - 7:00 PM EST",
-    "local": "Marco Trungelliti",
-    "visitante": "Max Purcell",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:51Z"
-  },
-  {
-    "event_id": "espn_189010",
-    "deporte": "tenis",
-    "liga": "Brisbane International presented by ANZ",
-    "fecha_utc": "2027-01-02T00:00Z",
-    "estado": "proximo",
-    "detalle_estado": "1/1 - 7:00 PM EST",
-    "local": "SoonWoo Kwon",
-    "visitante": "Henrique Rocha",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:52Z"
-  },
-  {
-    "event_id": "espn_188988",
-    "deporte": "tenis",
-    "liga": "ASB Classic",
-    "fecha_utc": "2027-01-02T01:00Z",
-    "estado": "proximo",
-    "detalle_estado": "1/1 - 8:00 PM EST",
-    "local": "Robin Montgomery",
-    "visitante": "Nadia Podoroska",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:37:09Z"
-  },
-  {
-    "event_id": "espn_188991",
-    "deporte": "tenis",
-    "liga": "ASB Classic",
-    "fecha_utc": "2027-01-02T01:00Z",
-    "estado": "proximo",
-    "detalle_estado": "1/1 - 8:00 PM EST",
-    "local": "Oksana Selekhmeteva",
-    "visitante": "Monique Barry",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:37:10Z"
-  },
-  {
-    "event_id": "espn_188992",
-    "deporte": "tenis",
-    "liga": "ASB Classic",
-    "fecha_utc": "2027-01-02T01:00Z",
-    "estado": "proximo",
-    "detalle_estado": "1/1 - 8:00 PM EST",
-    "local": "Caroline Dolehide",
-    "visitante": "Ayla Aksu Kahraman",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:37:11Z"
-  },
-  {
-    "event_id": "espn_189002",
-    "deporte": "tenis",
-    "liga": "Brisbane International presented by ANZ",
-    "fecha_utc": "2027-01-02T01:30Z",
-    "estado": "proximo",
-    "detalle_estado": "1/1 - 8:30 PM EST",
-    "local": "Jacob Fearnley",
-    "visitante": "Alexandre Muller",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:53Z"
-  },
-  {
     "event_id": "espn_189004",
     "deporte": "tenis",
     "liga": "Brisbane International presented by ANZ",
@@ -1743,33 +1509,15 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:54Z"
-  },
-  {
-    "event_id": "espn_189007",
-    "deporte": "tenis",
-    "liga": "Brisbane International presented by ANZ",
-    "fecha_utc": "2027-01-02T01:30Z",
-    "estado": "proximo",
-    "detalle_estado": "1/1 - 8:30 PM EST",
-    "local": "Cruz Hewitt",
-    "visitante": "Bu Yunchaokete",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:56Z"
+    "actualizado_utc": "2027-01-02T04:44:18Z"
   },
   {
     "event_id": "espn_188982",
     "deporte": "tenis",
     "liga": "ASB Classic",
     "fecha_utc": "2027-01-02T02:30Z",
-    "estado": "proximo",
-    "detalle_estado": "1/1 - 9:30 PM EST",
+    "estado": "en_vivo",
+    "detalle_estado": "2nd",
     "local": "Lisa Pigato",
     "visitante": "Sara Sorribes Tormo",
     "marcador_local": null,
@@ -1779,7 +1527,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:37:12Z"
+    "actualizado_utc": "2027-01-02T04:45:24Z"
   },
   {
     "event_id": "espn_188984",
@@ -1804,8 +1552,8 @@
     "deporte": "tenis",
     "liga": "ASB Classic",
     "fecha_utc": "2027-01-02T02:30Z",
-    "estado": "proximo",
-    "detalle_estado": "1/1 - 9:30 PM EST",
+    "estado": "en_vivo",
+    "detalle_estado": "1st",
     "local": "Justina Mikulskyte",
     "visitante": "Emiliana Arango",
     "marcador_local": null,
@@ -1815,15 +1563,15 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:37:14Z"
+    "actualizado_utc": "2027-01-02T04:45:25Z"
   },
   {
     "event_id": "espn_188962",
     "deporte": "tenis",
     "liga": "Brisbane International presented by ANZ",
     "fecha_utc": "2027-01-02T03:00Z",
-    "estado": "proximo",
-    "detalle_estado": "1/1 - 10:00 PM EST",
+    "estado": "en_vivo",
+    "detalle_estado": "1st",
     "local": "Maria Timofeeva",
     "visitante": "Jil Teichmann",
     "marcador_local": null,
@@ -1833,15 +1581,15 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:34:53Z"
+    "actualizado_utc": "2027-01-02T04:43:22Z"
   },
   {
     "event_id": "espn_188963",
     "deporte": "tenis",
     "liga": "Brisbane International presented by ANZ",
     "fecha_utc": "2027-01-02T03:00Z",
-    "estado": "proximo",
-    "detalle_estado": "1/1 - 10:00 PM EST",
+    "estado": "en_vivo",
+    "detalle_estado": "1st",
     "local": "Zhang Shuai",
     "visitante": "Elizara Yaneva",
     "marcador_local": null,
@@ -1851,7 +1599,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:34:54Z"
+    "actualizado_utc": "2027-01-02T04:43:23Z"
   },
   {
     "event_id": "espn_189005",
@@ -1869,7 +1617,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:57Z"
+    "actualizado_utc": "2027-01-02T04:44:19Z"
   },
   {
     "event_id": "espn_189011",
@@ -1887,7 +1635,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:58Z"
+    "actualizado_utc": "2027-01-02T04:44:21Z"
   },
   {
     "event_id": "espn_189000",
@@ -1905,7 +1653,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:59Z"
+    "actualizado_utc": "2027-01-02T04:44:22Z"
   },
   {
     "event_id": "espn_189001",
@@ -1923,7 +1671,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:36:00Z"
+    "actualizado_utc": "2027-01-02T04:44:23Z"
   },
   {
     "event_id": "espn_189003",
@@ -1941,7 +1689,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:36:01Z"
+    "actualizado_utc": "2027-01-02T04:44:24Z"
   },
   {
     "event_id": "espn_189008",
@@ -1959,15 +1707,15 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:36:02Z"
+    "actualizado_utc": "2027-01-02T04:44:25Z"
   },
   {
     "event_id": "espn_188960",
     "deporte": "tenis",
     "liga": "Brisbane International presented by ANZ",
     "fecha_utc": "2027-01-02T05:00Z",
-    "estado": "proximo",
-    "detalle_estado": "TBD",
+    "estado": "en_vivo",
+    "detalle_estado": "3rd",
     "local": "Rebecca Sramkova",
     "visitante": "Lucia Bronzetti",
     "marcador_local": null,
@@ -1977,17 +1725,17 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:34:51Z"
+    "actualizado_utc": "2027-01-02T04:43:21Z"
   },
   {
-    "event_id": "espn_188961",
+    "event_id": "espn_187778",
     "deporte": "tenis",
     "liga": "Brisbane International presented by ANZ",
-    "fecha_utc": "2027-01-02T05:00Z",
+    "fecha_utc": "2027-01-03T04:00Z",
     "estado": "proximo",
-    "detalle_estado": "TBD",
-    "local": "Olivia Gadecki",
-    "visitante": "Noma Noha Akugue",
+    "detalle_estado": "1/2 - 11:00 PM EST",
+    "local": "Diego Dedura",
+    "visitante": "Jaime Faria",
     "marcador_local": null,
     "marcador_visitante": null,
     "cuotas_casas": "[]",
@@ -1995,43 +1743,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:34:48Z"
-  },
-  {
-    "event_id": "espn_188964",
-    "deporte": "tenis",
-    "liga": "Brisbane International presented by ANZ",
-    "fecha_utc": "2027-01-02T05:00Z",
-    "estado": "proximo",
-    "detalle_estado": "TBD",
-    "local": "Aliaksandra Sasnovich",
-    "visitante": "Lizette Cabrera",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:34:50Z"
-  },
-  {
-    "event_id": "espn_188965",
-    "deporte": "tenis",
-    "liga": "Brisbane International presented by ANZ",
-    "fecha_utc": "2027-01-02T05:00Z",
-    "estado": "proximo",
-    "detalle_estado": "TBD",
-    "local": "Irina-Camelia Begu-Crivoi",
-    "visitante": "Kayla Day",
-    "marcador_local": null,
-    "marcador_visitante": null,
-    "cuotas_casas": "[]",
-    "mejor_cuota_local": null,
-    "mejor_cuota_empate": null,
-    "mejor_cuota_visitante": null,
-    "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:34:52Z"
+    "actualizado_utc": "2027-01-02T04:44:26Z"
   },
   {
     "event_id": "espn_187960",
@@ -2049,7 +1761,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:34:55Z"
+    "actualizado_utc": "2027-01-02T04:43:26Z"
   },
   {
     "event_id": "espn_187963",
@@ -2067,7 +1779,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:34:57Z"
+    "actualizado_utc": "2027-01-02T04:43:25Z"
   },
   {
     "event_id": "espn_187969",
@@ -2085,7 +1797,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:34:58Z"
+    "actualizado_utc": "2027-01-02T04:43:27Z"
   },
   {
     "event_id": "espn_187971",
@@ -2103,7 +1815,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:34:59Z"
+    "actualizado_utc": "2027-01-02T04:43:28Z"
   },
   {
     "event_id": "espn_187977",
@@ -2121,7 +1833,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:00Z"
+    "actualizado_utc": "2027-01-02T04:43:29Z"
   },
   {
     "event_id": "espn_187978",
@@ -2139,7 +1851,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:01Z"
+    "actualizado_utc": "2027-01-02T04:43:31Z"
   },
   {
     "event_id": "espn_187981",
@@ -2157,7 +1869,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:02Z"
+    "actualizado_utc": "2027-01-02T04:43:32Z"
   },
   {
     "event_id": "espn_187982",
@@ -2175,7 +1887,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:03Z"
+    "actualizado_utc": "2027-01-02T04:43:33Z"
   },
   {
     "event_id": "espn_189012",
@@ -2193,7 +1905,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:36:09Z"
+    "actualizado_utc": "2027-01-02T04:44:33Z"
   },
   {
     "event_id": "espn_188994",
@@ -2212,6 +1924,168 @@
     "mejor_cuota_visitante": null,
     "linea_totales": null,
     "actualizado_utc": "2027-01-01T21:37:21Z"
+  },
+  {
+    "event_id": "espn_189012",
+    "deporte": "tenis",
+    "liga": "Brisbane International presented by ANZ",
+    "fecha_utc": "2027-01-03T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "Jacob Fearnley",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:44:27Z"
+  },
+  {
+    "event_id": "espn_189014",
+    "deporte": "tenis",
+    "liga": "Brisbane International presented by ANZ",
+    "fecha_utc": "2027-01-03T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "Stefano Travaglia",
+    "visitante": "Bu Yunchaokete",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:44:30Z"
+  },
+  {
+    "event_id": "espn_189015",
+    "deporte": "tenis",
+    "liga": "Brisbane International presented by ANZ",
+    "fecha_utc": "2027-01-03T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "Max Purcell",
+    "visitante": "Henrique Rocha",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:44:31Z"
+  },
+  {
+    "event_id": "espn_188994",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-03T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "Yeonwoo Ku",
+    "visitante": "Elizabeth Mandlik",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:26Z"
+  },
+  {
+    "event_id": "espn_188995",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-03T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "Oksana Selekhmeteva",
+    "visitante": "Caroline Dolehide",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:27Z"
+  },
+  {
+    "event_id": "espn_188996",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-03T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "Aishi Das",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:28Z"
+  },
+  {
+    "event_id": "espn_188997",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-03T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "Nadia Podoroska",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:30Z"
+  },
+  {
+    "event_id": "espn_188998",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-03T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "Mary Stoiana",
+    "visitante": "Anna Siskova",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:31Z"
+  },
+  {
+    "event_id": "espn_188999",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-03T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "Guiomar Maristany Zuleta De Reales",
+    "visitante": "Mai Hontama",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:32Z"
   },
   {
     "event_id": "espn_188046",
@@ -2247,7 +2121,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:39:44Z"
+    "actualizado_utc": "2027-01-02T04:47:26Z"
   },
   {
     "event_id": "espn_188336",
@@ -2265,7 +2139,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:39:41Z"
+    "actualizado_utc": "2027-01-02T04:47:42Z"
   },
   {
     "event_id": "espn_187769",
@@ -2283,7 +2157,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:36:10Z"
+    "actualizado_utc": "2027-01-02T04:44:34Z"
   },
   {
     "event_id": "espn_187770",
@@ -2301,7 +2175,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:36:12Z"
+    "actualizado_utc": "2027-01-02T04:44:35Z"
   },
   {
     "event_id": "espn_187772",
@@ -2319,7 +2193,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:36:13Z"
+    "actualizado_utc": "2027-01-02T04:44:36Z"
   },
   {
     "event_id": "espn_187773",
@@ -2337,7 +2211,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:36:14Z"
+    "actualizado_utc": "2027-01-02T04:44:37Z"
   },
   {
     "event_id": "espn_187774",
@@ -2355,7 +2229,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:36:15Z"
+    "actualizado_utc": "2027-01-02T04:44:39Z"
   },
   {
     "event_id": "espn_187775",
@@ -2391,7 +2265,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:36:17Z"
+    "actualizado_utc": "2027-01-02T04:44:41Z"
   },
   {
     "event_id": "espn_187778",
@@ -2427,7 +2301,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:36:19Z"
+    "actualizado_utc": "2027-01-02T04:44:42Z"
   },
   {
     "event_id": "espn_187782",
@@ -2445,7 +2319,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:36:21Z"
+    "actualizado_utc": "2027-01-02T04:44:43Z"
   },
   {
     "event_id": "espn_187784",
@@ -2463,7 +2337,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:36:22Z"
+    "actualizado_utc": "2027-01-02T04:44:44Z"
   },
   {
     "event_id": "espn_187786",
@@ -2481,7 +2355,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:36:23Z"
+    "actualizado_utc": "2027-01-02T04:44:45Z"
   },
   {
     "event_id": "espn_187788",
@@ -2499,7 +2373,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:36:24Z"
+    "actualizado_utc": "2027-01-02T04:44:47Z"
   },
   {
     "event_id": "espn_187789",
@@ -2517,7 +2391,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:36:25Z"
+    "actualizado_utc": "2027-01-02T04:44:48Z"
   },
   {
     "event_id": "espn_187790",
@@ -2535,7 +2409,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:36:26Z"
+    "actualizado_utc": "2027-01-02T04:44:49Z"
   },
   {
     "event_id": "espn_187953",
@@ -2553,7 +2427,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:05Z"
+    "actualizado_utc": "2027-01-02T04:43:34Z"
   },
   {
     "event_id": "espn_187954",
@@ -2571,7 +2445,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:06Z"
+    "actualizado_utc": "2027-01-02T04:43:35Z"
   },
   {
     "event_id": "espn_187958",
@@ -2589,7 +2463,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:07Z"
+    "actualizado_utc": "2027-01-02T04:43:36Z"
   },
   {
     "event_id": "espn_187961",
@@ -2607,7 +2481,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:08Z"
+    "actualizado_utc": "2027-01-02T04:43:37Z"
   },
   {
     "event_id": "espn_187965",
@@ -2625,7 +2499,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:09Z"
+    "actualizado_utc": "2027-01-02T04:43:39Z"
   },
   {
     "event_id": "espn_187966",
@@ -2643,7 +2517,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:11Z"
+    "actualizado_utc": "2027-01-02T04:43:40Z"
   },
   {
     "event_id": "espn_187968",
@@ -2661,7 +2535,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:12Z"
+    "actualizado_utc": "2027-01-02T04:43:41Z"
   },
   {
     "event_id": "espn_187973",
@@ -2679,7 +2553,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:13Z"
+    "actualizado_utc": "2027-01-02T04:43:42Z"
   },
   {
     "event_id": "espn_187792",
@@ -2697,7 +2571,295 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:36:28Z"
+    "actualizado_utc": "2027-01-02T04:44:50Z"
+  },
+  {
+    "event_id": "espn_188046",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-04T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "Sonay Kartal",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:33Z"
+  },
+  {
+    "event_id": "espn_188047",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-04T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "Kaitlin Quevedo",
+    "visitante": "Lanlana Tararudee",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:35Z"
+  },
+  {
+    "event_id": "espn_188048",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-04T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "Sinja Kraus",
+    "visitante": "Darja Vidmanova",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:36Z"
+  },
+  {
+    "event_id": "espn_188049",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-04T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "Catherine McNally",
+    "visitante": "Camila Osorio",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:37Z"
+  },
+  {
+    "event_id": "espn_188050",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-04T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "Janice Tjen",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:38Z"
+  },
+  {
+    "event_id": "espn_188051",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-04T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "Alexandra Eala",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:39Z"
+  },
+  {
+    "event_id": "espn_188052",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-04T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "Antonia Ruzic",
+    "visitante": "Tereza Valentova",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:40Z"
+  },
+  {
+    "event_id": "espn_188053",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-04T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "Sloane Stephens",
+    "visitante": "Anna Blinkova",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:42Z"
+  },
+  {
+    "event_id": "espn_188054",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-04T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "Alina Charaeva",
+    "visitante": "TBD",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:43Z"
+  },
+  {
+    "event_id": "espn_188055",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-04T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "Wang Xinyu",
+    "visitante": "Julieta Pareja",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:44Z"
+  },
+  {
+    "event_id": "espn_188057",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-04T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "Valentina Ivanov",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:45Z"
+  },
+  {
+    "event_id": "espn_188067",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-04T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "Elina Svitolina",
+    "visitante": "Bianca Andreescu",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:46Z"
+  },
+  {
+    "event_id": "espn_188068",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-04T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "TBD",
+    "visitante": "Harriet Dart",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:47Z"
+  },
+  {
+    "event_id": "espn_188069",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-04T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "Magda Linette",
+    "visitante": "Wang Xiyu",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:48Z"
+  },
+  {
+    "event_id": "espn_188070",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-04T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "Claire Liu",
+    "visitante": "Iva Jovic",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:50Z"
+  },
+  {
+    "event_id": "espn_188072",
+    "deporte": "tenis",
+    "liga": "ASB Classic",
+    "fecha_utc": "2027-01-04T05:00Z",
+    "estado": "proximo",
+    "detalle_estado": "TBD",
+    "local": "Katie Volynets",
+    "visitante": "Sofia Kenin",
+    "marcador_local": null,
+    "marcador_visitante": null,
+    "cuotas_casas": "[]",
+    "mejor_cuota_local": null,
+    "mejor_cuota_empate": null,
+    "mejor_cuota_visitante": null,
+    "linea_totales": null,
+    "actualizado_utc": "2027-01-02T04:45:51Z"
   },
   {
     "event_id": "espn_187992",
@@ -2715,7 +2877,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:14Z"
+    "actualizado_utc": "2027-01-02T04:43:43Z"
   },
   {
     "event_id": "espn_187994",
@@ -2733,7 +2895,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:15Z"
+    "actualizado_utc": "2027-01-02T04:43:44Z"
   },
   {
     "event_id": "espn_187995",
@@ -2751,7 +2913,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:16Z"
+    "actualizado_utc": "2027-01-02T04:43:45Z"
   },
   {
     "event_id": "espn_187996",
@@ -2769,7 +2931,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:18Z"
+    "actualizado_utc": "2027-01-02T04:43:46Z"
   },
   {
     "event_id": "espn_187997",
@@ -2787,7 +2949,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:19Z"
+    "actualizado_utc": "2027-01-02T04:43:48Z"
   },
   {
     "event_id": "espn_187998",
@@ -2805,7 +2967,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:20Z"
+    "actualizado_utc": "2027-01-02T04:43:49Z"
   },
   {
     "event_id": "espn_187999",
@@ -2823,7 +2985,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:21Z"
+    "actualizado_utc": "2027-01-02T04:43:50Z"
   },
   {
     "event_id": "espn_188000",
@@ -2841,7 +3003,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:22Z"
+    "actualizado_utc": "2027-01-02T04:43:51Z"
   },
   {
     "event_id": "espn_187771",
@@ -2859,7 +3021,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:36:57Z"
+    "actualizado_utc": "2027-01-02T04:45:19Z"
   },
   {
     "event_id": "espn_188056",
@@ -2877,7 +3039,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:38:12Z"
+    "actualizado_utc": "2027-01-02T04:46:12Z"
   },
   {
     "event_id": "espn_187815",
@@ -2895,7 +3057,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:39:49Z"
+    "actualizado_utc": "2027-01-02T04:47:41Z"
   },
   {
     "event_id": "espn_188344",
@@ -2913,7 +3075,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:39:50Z"
+    "actualizado_utc": "2027-01-02T04:47:51Z"
   },
   {
     "event_id": "espn_187985",
@@ -2931,7 +3093,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:23Z"
+    "actualizado_utc": "2027-01-02T04:43:52Z"
   },
   {
     "event_id": "espn_187986",
@@ -2949,7 +3111,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:24Z"
+    "actualizado_utc": "2027-01-02T04:43:53Z"
   },
   {
     "event_id": "espn_187987",
@@ -2967,7 +3129,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:26Z"
+    "actualizado_utc": "2027-01-02T04:43:54Z"
   },
   {
     "event_id": "espn_187988",
@@ -2985,7 +3147,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:27Z"
+    "actualizado_utc": "2027-01-02T04:43:56Z"
   },
   {
     "event_id": "espn_187989",
@@ -3003,7 +3165,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:28Z"
+    "actualizado_utc": "2027-01-02T04:43:57Z"
   },
   {
     "event_id": "espn_187990",
@@ -3021,7 +3183,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:29Z"
+    "actualizado_utc": "2027-01-02T04:43:58Z"
   },
   {
     "event_id": "espn_187991",
@@ -3039,7 +3201,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:30Z"
+    "actualizado_utc": "2027-01-02T04:43:59Z"
   },
   {
     "event_id": "espn_187993",
@@ -3057,7 +3219,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:35:31Z"
+    "actualizado_utc": "2027-01-02T04:44:00Z"
   },
   {
     "event_id": "espn_188345",
@@ -3075,7 +3237,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:39:56Z"
+    "actualizado_utc": "2027-01-02T04:47:57Z"
   },
   {
     "event_id": "espn_188074",
@@ -3093,7 +3255,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:37:57Z"
+    "actualizado_utc": "2027-01-02T04:46:07Z"
   },
   {
     "event_id": "espn_187845",
@@ -3111,7 +3273,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:39:51Z"
+    "actualizado_utc": "2027-01-02T04:47:43Z"
   },
   {
     "event_id": "espn_187929",
@@ -3129,7 +3291,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:38:59Z"
+    "actualizado_utc": "2027-01-02T04:47:00Z"
   },
   {
     "event_id": "espn_188090",
@@ -3147,7 +3309,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:42:19Z"
+    "actualizado_utc": "2027-01-02T04:50:21Z"
   },
   {
     "event_id": "espn_188146",
@@ -3165,7 +3327,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:40:40Z"
+    "actualizado_utc": "2027-01-02T04:48:41Z"
   },
   {
     "event_id": "espn_187915",
@@ -3183,7 +3345,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:39:03Z"
+    "actualizado_utc": "2027-01-02T04:47:05Z"
   },
   {
     "event_id": "espn_188100",
@@ -3201,7 +3363,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:42:23Z"
+    "actualizado_utc": "2027-01-02T04:50:25Z"
   },
   {
     "event_id": "espn_188150",
@@ -3219,7 +3381,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:40:44Z"
+    "actualizado_utc": "2027-01-02T04:48:45Z"
   },
   {
     "event_id": "espn_187911",
@@ -3237,7 +3399,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:38:47Z"
+    "actualizado_utc": "2027-01-02T04:46:48Z"
   },
   {
     "event_id": "espn_188083",
@@ -3255,7 +3417,7 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:42:08Z"
+    "actualizado_utc": "2027-01-02T04:50:09Z"
   },
   {
     "event_id": "espn_188136",
@@ -3273,6 +3435,6 @@
     "mejor_cuota_empate": null,
     "mejor_cuota_visitante": null,
     "linea_totales": null,
-    "actualizado_utc": "2027-01-01T21:40:27Z"
+    "actualizado_utc": "2027-01-02T04:48:28Z"
   }
 ]
